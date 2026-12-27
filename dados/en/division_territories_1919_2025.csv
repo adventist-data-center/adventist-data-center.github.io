@@ -1,0 +1,886 @@
+﻿country,from_year,to_year,division_code,division
+Afghanistan,1919,1927,EUR,European Division
+Afghanistan,1928,1985,SUD,Southern Asia Division
+Afghanistan,1986,1994,TED,Trans-European Division
+Afghanistan,1995,2011,EUD,Euro-Africa Division
+Afghanistan,2012,2025,ESD,Euro-Asia Division
+Albania,1919,1928,EUR,European Division
+Albania,1929,1940,CED,Central European Division
+Albania,1941,1941,GC,Attached to the General Conference
+Albania,1942,1985,EUD,Southern European Division
+Albania,1986,2025,TED,Trans-European Division
+Algeria,1919,1928,EUR,European Division
+Algeria,1929,2011,EUD,Southern European Division
+Algeria,2012,2025,GC,Attached to the General Conference
+American Samoa,1919,1921,GC,Attached to the General Conference
+American Samoa,1922,2025,SPD,Australasian Division
+Andorra,1919,1928,EUR,European Division
+Andorra,1929,2025,EUD,Southern European Division
+Angola,1919,1923,EUR,European Division
+Angola,1924,1949,AFR,African Division
+Angola,1950,2002,EUD,Southern European Division
+Angola,2003,2025,SID,Southern Africa-Indian Ocean Division
+Anguilla,1919,1921,GC,Attached to the General Conference
+Anguilla,1922,2025,IAD,Inter-American Division
+Antigua and Barbuda,1919,1921,GC,Attached to the General Conference
+Antigua and Barbuda,1922,2025,IAD,Inter-American Division
+Argentina,1919,2025,SAD,South American Division
+Armenia,1919,1928,EUR,European Division
+Armenia,1929,2025,ESD,Soviet Union
+Aruba,1919,1921,GC,Attached to the General Conference
+Aruba,1922,2025,IAD,Inter-American Division
+Ashmore and Cartier Islands,1931,2025,SPD,Australasian Division
+Australia,1919,1921,GC,Attached to the General Conference
+Australia,1922,2025,SPD,Australasian Division
+Austria,1919,1928,EUR,European Division
+Austria,1929,1944,CED,Central European Division
+Austria,1945,2025,EUD,Southern European Division
+Azerbaijan,1919,1928,EUR,European Division
+Azerbaijan,1929,2025,ESD,Soviet Union
+Bahamas,1919,1921,GC,Attached to the General Conference
+Bahamas,1922,2025,IAD,Inter-American Division
+Bahrain,1919,1928,EUR,European Division
+Bahrain,1929,1940,CED,Central European Division
+Bahrain,1941,1950,GC,Attached to the General Conference
+Bahrain,1951,1969,MED,Middle East Division
+Bahrain,1970,1981,AMD,Afro-Mideast Division
+Bahrain,1982,1994,GC,Attached to the General Conference
+Bahrain,1995,2011,TED,Trans-European Division
+Bahrain,2012,2025,GC,Attached to the General Conference
+Bangladesh,1919,1919,GC,Attached to the General Conference
+Bangladesh,1920,1985,SUD,Southern Asia Division
+Bangladesh,1986,1996,FED,Far Eastern Division
+Bangladesh,1997,2023,SSD,Southern Asia-Pacific Division
+Bangladesh,2024,2025,NSD,Northern Asia-Pacific Division
+Barbados,1919,1921,GC,Attached to the General Conference
+Barbados,1922,2025,IAD,Inter-American Division
+Belarus,1919,1928,EUR,European Division
+Belarus,1929,2025,ESD,Soviet Union
+Belgium,1919,1928,EUR,European Division
+Belgium,1929,2025,EUD,Southern European Division
+Belize,1919,1921,GC,Attached to the General Conference
+Belize,1922,2025,IAD,Inter-American Division
+Benin,1919,1928,EUR,European Division
+Benin,1929,1942,TED,Northern European Division
+Benin,1943,1950,GC,Attached to the General Conference
+Benin,1951,1980,TED,Northern European Division
+Benin,1981,2002,AIO,Africa-Indian Ocean Division
+Benin,2003,2025,WAD,West-Central Africa Division
+Bermuda,1919,2025,NAD,North American Division
+Bhutan,1919,1919,GC,Attached to the General Conference
+Bhutan,1920,2025,SUD,Southern Asia Division
+Bolivia,1919,2025,SAD,South American Division
+Bonaire,1919,1921,GC,Attached to the General Conference
+Bonaire,1922,2025,IAD,Inter-American Division
+Bosnia and Herzegovina,1919,1928,EUR,European Division
+Bosnia and Herzegovina,1929,1985,EUD,Southern European Division
+Bosnia and Herzegovina,1986,2025,TED,Trans-European Division
+Botswana,1919,1919,GC,Attached to the General Conference
+Botswana,1920,1983,AFR,African Division
+Botswana,1984,2002,ECD,Eastern Africa Division
+Botswana,2003,2025,SID,Southern Africa-Indian Ocean Division
+Brazil,1919,2025,SAD,South American Division
+British Indian Ocean Territory,1919,1928,EUR,European Division
+British Indian Ocean Territory,1929,1970,EUD,Southern European Division
+British Indian Ocean Territory,1981,2002,AIO,Africa-Indian Ocean Division
+British Indian Ocean Territory,2003,2025,SID,Southern Africa-Indian Ocean Division
+British Virgin Islands,1919,1921,GC,Attached to the General Conference
+British Virgin Islands,1922,2025,IAD,Inter-American Division
+Brunei,1919,1996,FED,Far Eastern Division
+Brunei,1997,2025,SSD,Southern Asia-Pacific Division
+Bulgaria,1919,1928,EUR,European Division
+Bulgaria,1929,1940,CED,Central European Division
+Bulgaria,1941,1941,GC,Attached to the General Conference
+Bulgaria,1942,2025,EUD,Southern European Division
+Burkina Faso,1919,1928,EUR,European Division
+Burkina Faso,1929,1942,TED,Northern European Division
+Burkina Faso,1943,1948,GC,Attached to the General Conference
+Burkina Faso,1949,1952,EUD,Southern European Division
+Burkina Faso,1953,1980,TED,Northern European Division
+Burkina Faso,1981,2002,AIO,Africa-Indian Ocean Division
+Burkina Faso,2003,2025,WAD,West-Central Africa Division
+Burundi,1919,1928,EUR,European Division
+Burundi,1929,1980,AFR,African Division
+Burundi,1981,2002,AIO,Africa-Indian Ocean Division
+Burundi,2003,2025,ECD,East-Central Africa Division
+Cabo Verde,1919,1928,EUR,European Division
+Cabo Verde,1929,1930,CED,Central European Division
+Cabo Verde,1935,1980,EUD,Southern European Division
+Cabo Verde,1981,2002,AIO,Africa-Indian Ocean Division
+Cabo Verde,2003,2025,WAD,West-Central Africa Division
+Cambodia,1919,1996,FED,Far Eastern Division
+Cambodia,1997,2025,SSD,Southern Asia-Pacific Division
+Cameroon,1919,1927,EUR,European Division
+Cameroon,1928,1928,AFR,African Division
+Cameroon,1929,1940,EUD,Southern European Division
+Cameroon,1941,1942,TED,Northern European Division
+Cameroon,1943,1948,GC,Attached to the General Conference
+Cameroon,1949,1980,EUD,Southern European Division
+Cameroon,1981,2002,AIO,Africa-Indian Ocean Division
+Cameroon,2003,2025,WAD,West-Central Africa Division
+Canada,1919,2025,NAD,North American Division
+Cayman Islands,1919,1921,GC,Attached to the General Conference
+Cayman Islands,1922,2025,IAD,Inter-American Division
+Central African Republic,1919,1925,EUR,European Division
+Central African Republic,1926,1928,AFR,African Division
+Central African Republic,1929,1940,EUD,Southern European Division
+Central African Republic,1941,1942,TED,Northern European Division
+Central African Republic,1943,1948,GC,Attached to the General Conference
+Central African Republic,1949,1980,EUD,Southern European Division
+Central African Republic,1981,2002,AIO,Africa-Indian Ocean Division
+Central African Republic,2003,2025,WAD,West-Central Africa Division
+Chad,1919,1925,EUR,European Division
+Chad,1926,1928,AFR,African Division
+Chad,1929,1942,TED,Northern European Division
+Chad,1943,1948,GC,Attached to the General Conference
+Chad,1949,1980,EUD,Southern European Division
+Chad,1981,2002,AIO,Africa-Indian Ocean Division
+Chad,2003,2025,WAD,West-Central Africa Division
+Channel Islands,1919,1928,EUR,European Division
+Channel Islands,1929,1945,TED,Northern European Division
+Channel Islands,1946,1950,GC,Attached to the General Conference
+Channel Islands,1951,2025,TED,Northern European Division
+Chile,1919,2025,SAD,South American Division
+China,1919,1930,FED,Far Eastern Division
+China,1931,1996,CHI,China Division
+China,1997,2018,NSD,Northern Asia-Pacific Division
+China,2019,2025,GC,Attached to the General Conference
+Christmas Island,1919,1921,GC,Attached to the General Conference
+Christmas Island,1922,2025,SPD,Australasian Division
+Cocos (Keeling) Islands,1919,1921,GC,Attached to the General Conference
+Cocos (Keeling) Islands,1922,2025,SPD,Australasian Division
+Cocos and Christmas Islands,1919,1957,FED,Far Eastern Division
+Cocos and Christmas Islands,1958,2025,SPD,Australasian Division
+Colombia,1919,1921,GC,Attached to the General Conference
+Colombia,1922,2025,IAD,Inter-American Division
+Comoros,1919,1928,EUR,European Division
+Comoros,1929,1980,EUD,Southern European Division
+Comoros,1981,2002,AIO,Africa-Indian Ocean Division
+Comoros,2003,2025,SID,Southern Africa-Indian Ocean Division
+Cook Islands,1919,1921,GC,Attached to the General Conference
+Cook Islands,1922,2025,SPD,Australasian Division
+Costa Rica,1919,1921,GC,Attached to the General Conference
+Costa Rica,1922,2025,IAD,Inter-American Division
+Croatia,1919,1928,EUR,European Division
+Croatia,1929,1985,EUD,Southern European Division
+Croatia,1986,2025,TED,Trans-European Division
+Cuba,1919,1921,GC,Attached to the General Conference
+Cuba,1922,2025,IAD,Inter-American Division
+Curaçao,1919,1921,GC,Attached to the General Conference
+Curaçao,1922,2025,IAD,Inter-American Division
+Cyprus,1919,1928,EUR,European Division
+Cyprus,1929,1940,CED,Central European Division
+Cyprus,1941,1950,GC,Attached to the General Conference
+Cyprus,1951,1969,MED,Middle East Division
+Cyprus,1970,1981,AMD,Afro-Mideast Division
+Cyprus,1982,1994,GC,Attached to the General Conference
+Cyprus,1995,2025,TED,Trans-European Division
+Czechia,1919,1928,EUR,European Division
+Czechia,1929,1944,CED,Central European Division
+Czechia,1945,2025,EUD,Southern European Division
+Côte d'Ivoire,1919,1928,EUR,European Division
+Côte d'Ivoire,1929,1942,TED,Northern European Division
+Côte d'Ivoire,1943,1950,GC,Attached to the General Conference
+Côte d'Ivoire,1951,1980,TED,Northern European Division
+Côte d'Ivoire,1981,2002,AIO,Africa-Indian Ocean Division
+Côte d'Ivoire,2003,2025,WAD,West-Central Africa Division
+DR Congo,1919,1919,EUR,European Division
+DR Congo,1920,1980,AFR,African Division
+DR Congo,1981,2002,AIO,Africa-Indian Ocean Division
+DR Congo,2003,2025,ECD,East-Central Africa Division
+Denmark,1919,1928,EUR,European Division
+Denmark,1929,2025,TED,Northern European Division
+Djibouti,1919,1928,EUR,European Division
+Djibouti,1929,1936,TED,Northern European Division
+Djibouti,1937,1940,EUD,Southern European Division
+Djibouti,1941,1948,GC,Attached to the General Conference
+Djibouti,1949,1969,TED,Northern European Division
+Djibouti,1970,1981,AMD,Afro-Mideast Division
+Djibouti,1982,2025,ECD,Eastern Africa Division
+Dominica,1919,1921,GC,Attached to the General Conference
+Dominica,1922,2025,IAD,Inter-American Division
+Dominican Republic,1919,1921,GC,Attached to the General Conference
+Dominican Republic,1922,2025,IAD,Inter-American Division
+Ecuador,1919,2025,SAD,South American Division
+Egypt,1919,1928,EUR,European Division
+Egypt,1929,1940,CED,Central European Division
+Egypt,1941,1950,GC,Attached to the General Conference
+Egypt,1951,1969,MED,Middle East Division
+Egypt,1970,1981,AMD,Afro-Mideast Division
+Egypt,1982,1994,GC,Attached to the General Conference
+Egypt,1995,2011,TED,Trans-European Division
+Egypt,2012,2025,GC,Attached to the General Conference
+El Salvador,1919,1921,GC,Attached to the General Conference
+El Salvador,1922,2025,IAD,Inter-American Division
+Equatorial Guinea,1919,1927,EUR,European Division
+Equatorial Guinea,1928,1928,AFR,African Division
+Equatorial Guinea,1929,1940,EUD,Southern European Division
+Equatorial Guinea,1941,1942,TED,Northern European Division
+Equatorial Guinea,1943,1948,GC,Attached to the General Conference
+Equatorial Guinea,1949,1980,EUD,Southern European Division
+Equatorial Guinea,1981,2002,AIO,Africa-Indian Ocean Division
+Equatorial Guinea,2003,2025,WAD,West-Central Africa Division
+Eritrea,1919,1928,EUR,European Division
+Eritrea,1929,1936,TED,Northern European Division
+Eritrea,1937,1940,EUD,Southern European Division
+Eritrea,1941,1948,GC,Attached to the General Conference
+Eritrea,1949,1969,TED,Northern European Division
+Eritrea,1970,1981,AMD,Afro-Mideast Division
+Eritrea,1982,2025,ECD,Eastern Africa Division
+Estonia,1919,1928,EUR,European Division
+Estonia,1929,1943,TED,Northern European Division
+Estonia,1944,1993,ESD,Soviet Union
+Estonia,1994,2025,TED,Trans-European Division
+Eswatini,1919,1919,GC,Attached to the General Conference
+Eswatini,1920,1983,AFR,African Division
+Eswatini,1984,2002,GC,Attached to the General Conference
+Eswatini,2003,2025,SID,Southern Africa-Indian Ocean Division
+Ethiopia,1919,1928,EUR,European Division
+Ethiopia,1929,1936,TED,Northern European Division
+Ethiopia,1937,1940,EUD,Southern European Division
+Ethiopia,1941,1948,GC,Attached to the General Conference
+Ethiopia,1949,1969,TED,Northern European Division
+Ethiopia,1970,1981,AMD,Afro-Mideast Division
+Ethiopia,1982,2025,ECD,Eastern Africa Division
+Falkland Islands,1919,2025,SAD,South American Division
+Faroe Islands,1919,1928,EUR,European Division
+Faroe Islands,1929,2025,TED,Northern European Division
+Fiji,1919,1921,GC,Attached to the General Conference
+Fiji,1922,2025,SPD,Australasian Division
+Finland,1919,1928,EUR,European Division
+Finland,1929,2025,TED,Northern European Division
+France,1919,1928,EUR,European Division
+France,1929,2025,EUD,Southern European Division
+French Guiana,1919,1921,GC,Attached to the General Conference
+French Guiana,1922,2025,IAD,Inter-American Division
+French Polynesia,1919,1921,GC,Attached to the General Conference
+French Polynesia,1922,2025,SPD,Australasian Division
+French Southern and Antarctic Lands,1985,1997,AIO,Africa-Indian Ocean Division
+Gabon,1919,1925,EUR,European Division
+Gabon,1926,1928,AFR,African Division
+Gabon,1929,1940,EUD,Southern European Division
+Gabon,1941,1942,TED,Northern European Division
+Gabon,1943,1948,GC,Attached to the General Conference
+Gabon,1949,1980,EUD,Southern European Division
+Gabon,1981,2002,AIO,Africa-Indian Ocean Division
+Gabon,2003,2025,WAD,West-Central Africa Division
+Gambia,1919,1928,EUR,European Division
+Gambia,1929,1942,TED,Northern European Division
+Gambia,1943,1950,GC,Attached to the General Conference
+Gambia,1951,1980,TED,Northern European Division
+Gambia,1981,2002,AIO,Africa-Indian Ocean Division
+Gambia,2003,2025,WAD,West-Central Africa Division
+Georgia,1919,1928,EUR,European Division
+Georgia,1929,2025,ESD,Soviet Union
+Germany,1919,1928,EUR,European Division
+Germany,1929,1971,CED,Central European Division
+Germany,1972,2025,EUD,Euro-Africa Division
+Ghana,1919,1928,EUR,European Division
+Ghana,1929,1942,TED,Northern European Division
+Ghana,1943,1950,GC,Attached to the General Conference
+Ghana,1951,1980,TED,Northern European Division
+Ghana,1981,2002,AIO,Africa-Indian Ocean Division
+Ghana,2003,2025,WAD,West-Central Africa Division
+Gibraltar,1919,1928,EUR,European Division
+Gibraltar,1929,2025,EUD,Southern European Division
+Greece,1919,1928,EUR,European Division
+Greece,1929,1940,CED,Central European Division
+Greece,1941,1941,GC,Attached to the General Conference
+Greece,1942,1985,EUD,Southern European Division
+Greece,1986,2025,TED,Trans-European Division
+Greenland,1919,1928,EUR,European Division
+Greenland,1929,2025,TED,Northern European Division
+Grenada,1919,1921,GC,Attached to the General Conference
+Grenada,1922,2025,IAD,Inter-American Division
+Guadeloupe,1919,1921,GC,Attached to the General Conference
+Guadeloupe,1922,2025,IAD,Inter-American Division
+Guam,1937,1996,FED,Far Eastern Division
+Guam,1997,2011,SSD,Southern Asia-Pacific Division
+Guam,2012,2025,NAD,North American Division
+Guatemala,1919,1921,GC,Attached to the General Conference
+Guatemala,1922,2025,IAD,Inter-American Division
+Guernsey,1919,1928,EUR,European Division
+Guernsey,1929,1945,TED,Northern European Division
+Guernsey,1946,1950,GC,Attached to the General Conference
+Guernsey,1951,2025,TED,Northern European Division
+Guinea,1919,1928,EUR,European Division
+Guinea,1929,1942,TED,Northern European Division
+Guinea,1943,1948,GC,Attached to the General Conference
+Guinea,1949,1980,EUD,Southern European Division
+Guinea,1981,2002,AIO,Africa-Indian Ocean Division
+Guinea,2003,2025,WAD,West-Central Africa Division
+Guinea-Bissau,1919,1928,EUR,European Division
+Guinea-Bissau,1929,1931,CED,Central European Division
+Guinea-Bissau,1932,1980,EUD,Southern European Division
+Guinea-Bissau,1981,2002,AIO,Africa-Indian Ocean Division
+Guinea-Bissau,2003,2025,WAD,West-Central Africa Division
+Guyana,1919,1921,GC,Attached to the General Conference
+Guyana,1922,2025,IAD,Inter-American Division
+Haiti,1919,1921,GC,Attached to the General Conference
+Haiti,1922,2025,IAD,Inter-American Division
+Heard and McDonald Islands,1959,1970,SPD,Australasian Division
+Heard and McDonald Islands,1985,2025,SPD,South Pacific Division
+Honduras,1919,1921,GC,Attached to the General Conference
+Honduras,1922,2025,IAD,Inter-American Division
+Hong Kong,1919,1930,FED,Far Eastern Division
+Hong Kong,1931,1950,CHI,China Division
+Hong Kong,1951,1953,GC,Attached to the General Conference
+Hong Kong,1954,1996,FED,Far Eastern Division
+Hong Kong,1997,2018,NSD,Northern Asia-Pacific Division
+Hong Kong,2019,2025,GC,Attached to the General Conference
+Hungary,1919,1928,EUR,European Division
+Hungary,1929,1939,CED,Central European Division
+Hungary,1940,1985,EUD,Southern European Division
+Hungary,1986,2025,TED,Trans-European Division
+Iceland,1919,1928,EUR,European Division
+Iceland,1929,2025,TED,Northern European Division
+India,1919,1919,GC,Attached to the General Conference
+India,1920,2025,SUD,Southern Asia Division
+Indonesia,1919,1928,FED,Far Eastern Division
+Indonesia,1929,1937,CED,Central European Division
+Indonesia,1938,1996,FED,Far Eastern Division
+Indonesia,1997,2025,SSD,Southern Asia-Pacific Division
+Iran,1919,1928,EUR,European Division
+Iran,1929,1940,CED,Central European Division
+Iran,1941,1950,GC,Attached to the General Conference
+Iran,1951,1969,MED,Middle East Division
+Iran,1970,1981,AMD,Afro-Mideast Division
+Iran,1982,1994,GC,Attached to the General Conference
+Iran,1995,2011,EUD,Euro-Africa Division
+Iran,2012,2025,GC,Attached to the General Conference
+Iraq,1919,1928,EUR,European Division
+Iraq,1929,1940,CED,Central European Division
+Iraq,1941,1950,GC,Attached to the General Conference
+Iraq,1951,1969,MED,Middle East Division
+Iraq,1970,1981,AMD,Afro-Mideast Division
+Iraq,1982,1994,GC,Attached to the General Conference
+Iraq,1995,2011,TED,Trans-European Division
+Iraq,2012,2025,GC,Attached to the General Conference
+Ireland,1919,1928,EUR,European Division
+Ireland,1929,1945,TED,Northern European Division
+Ireland,1946,1950,GC,Attached to the General Conference
+Ireland,1951,2025,TED,Northern European Division
+Isle of Man,1919,1928,EUR,European Division
+Isle of Man,1929,1945,TED,Northern European Division
+Isle of Man,1946,1950,GC,Attached to the General Conference
+Isle of Man,1951,2025,TED,Northern European Division
+Israel,1919,1928,EUR,European Division
+Israel,1929,1940,CED,Central European Division
+Israel,1941,1950,GC,Attached to the General Conference
+Israel,1951,1952,MED,Middle East Division
+Israel,1953,1954,GC,Attached to the General Conference
+Israel,1955,1985,EUD,Southern European Division
+Israel,1986,2011,TED,Trans-European Division
+Israel,2012,2025,GC,Attached to the General Conference
+Italy,1919,1928,EUR,European Division
+Italy,1929,2025,EUD,Southern European Division
+Jamaica,1919,1921,GC,Attached to the General Conference
+Jamaica,1922,2025,IAD,Inter-American Division
+Japan,1919,1996,FED,Far Eastern Division
+Japan,1997,2025,NSD,Northern Asia-Pacific Division
+Jersey,1919,1928,EUR,European Division
+Jersey,1929,1945,TED,Northern European Division
+Jersey,1946,1950,GC,Attached to the General Conference
+Jersey,1951,2025,TED,Northern European Division
+Jordan,1919,1928,EUR,European Division
+Jordan,1929,1940,CED,Central European Division
+Jordan,1941,1950,GC,Attached to the General Conference
+Jordan,1951,1969,MED,Middle East Division
+Jordan,1970,1981,AMD,Afro-Mideast Division
+Jordan,1982,1994,GC,Attached to the General Conference
+Jordan,1995,2011,TED,Trans-European Division
+Jordan,2012,2025,GC,Attached to the General Conference
+Kazakhstan,1919,1928,EUR,European Division
+Kazakhstan,1929,2025,ESD,Soviet Union
+Kenya,1919,1928,EUR,European Division
+Kenya,1929,1940,TED,Northern European Division
+Kenya,1941,1968,AFR,Southern African Division
+Kenya,1969,1969,GC,Attached to the General Conference
+Kenya,1970,1981,AMD,Afro-Mideast Division
+Kenya,1982,2025,ECD,Eastern Africa Division
+Kiribati,1931,2025,SPD,Australasian Division
+Kosovo,1919,1928,EUR,European Division
+Kosovo,1929,1985,EUD,Southern European Division
+Kosovo,1986,2025,TED,Trans-European Division
+Kuwait,1919,1928,EUR,European Division
+Kuwait,1929,1940,CED,Central European Division
+Kuwait,1941,1950,GC,Attached to the General Conference
+Kuwait,1951,1969,MED,Middle East Division
+Kuwait,1970,1981,AMD,Afro-Mideast Division
+Kuwait,1982,1994,GC,Attached to the General Conference
+Kuwait,1995,2011,TED,Trans-European Division
+Kuwait,2012,2025,GC,Attached to the General Conference
+Kyrgyzstan,1919,1928,EUR,European Division
+Kyrgyzstan,1929,2025,ESD,Soviet Union
+Laos,1919,1996,FED,Far Eastern Division
+Laos,1997,2025,SSD,Southern Asia-Pacific Division
+Latvia,1919,1928,EUR,European Division
+Latvia,1929,1943,TED,Northern European Division
+Latvia,1944,1993,ESD,Soviet Union
+Latvia,1994,2025,TED,Trans-European Division
+Lebanon,1919,1928,EUR,European Division
+Lebanon,1929,1940,CED,Central European Division
+Lebanon,1941,1950,GC,Attached to the General Conference
+Lebanon,1951,1969,MED,Middle East Division
+Lebanon,1970,1981,AMD,Afro-Mideast Division
+Lebanon,1982,1994,GC,Attached to the General Conference
+Lebanon,1995,2011,TED,Trans-European Division
+Lebanon,2012,2025,GC,Attached to the General Conference
+Lesotho,1919,1919,GC,Attached to the General Conference
+Lesotho,1920,1983,AFR,African Division
+Lesotho,1984,2002,GC,Attached to the General Conference
+Lesotho,2003,2025,SID,Southern Africa-Indian Ocean Division
+Liberia,1919,1928,EUR,European Division
+Liberia,1929,1931,CED,Central European Division
+Liberia,1932,1942,TED,Northern European Division
+Liberia,1943,1950,GC,Attached to the General Conference
+Liberia,1951,1980,TED,Northern European Division
+Liberia,1981,2002,AIO,Africa-Indian Ocean Division
+Liberia,2003,2025,WAD,West-Central Africa Division
+Libya,1919,1928,EUR,European Division
+Libya,1929,1948,EUD,Southern European Division
+Libya,1949,1950,GC,Attached to the General Conference
+Libya,1951,1969,MED,Middle East Division
+Libya,1970,1981,AMD,Afro-Mideast Division
+Libya,1982,1994,GC,Attached to the General Conference
+Libya,1995,2011,EUD,Euro-Africa Division
+Libya,2012,2025,GC,Attached to the General Conference
+Liechtenstein,1919,1928,EUR,European Division
+Liechtenstein,1929,2025,EUD,Southern European Division
+Lithuania,1919,1928,EUR,European Division
+Lithuania,1929,1943,TED,Northern European Division
+Lithuania,1944,1993,ESD,Soviet Union
+Lithuania,1994,2025,TED,Trans-European Division
+Luxembourg,1919,1928,EUR,European Division
+Luxembourg,1929,2025,EUD,Southern European Division
+Macau,1919,1930,FED,Far Eastern Division
+Macau,1931,1950,CHI,China Division
+Macau,1951,1953,GC,Attached to the General Conference
+Macau,1954,1996,FED,Far Eastern Division
+Macau,1997,2018,NSD,Northern Asia-Pacific Division
+Macau,2019,2025,GC,Attached to the General Conference
+Madagascar,1919,1928,EUR,European Division
+Madagascar,1929,1980,EUD,Southern European Division
+Madagascar,1981,2002,AIO,Africa-Indian Ocean Division
+Madagascar,2003,2025,SID,Southern Africa-Indian Ocean Division
+Malawi,1919,1919,GC,Attached to the General Conference
+Malawi,1920,1983,AFR,African Division
+Malawi,1984,2002,ECD,Eastern Africa Division
+Malawi,2003,2025,SID,Southern Africa-Indian Ocean Division
+Malaysia,1919,1996,FED,Far Eastern Division
+Malaysia,1997,2025,SSD,Southern Asia-Pacific Division
+Maldives,1919,1919,GC,Attached to the General Conference
+Maldives,1920,2025,SUD,Southern Asia Division
+Mali,1919,1928,EUR,European Division
+Mali,1929,1942,TED,Northern European Division
+Mali,1943,1948,GC,Attached to the General Conference
+Mali,1949,1980,EUD,Southern European Division
+Mali,1981,2002,AIO,Africa-Indian Ocean Division
+Mali,2003,2025,WAD,West-Central Africa Division
+Malta,1919,1928,EUR,European Division
+Malta,1959,2025,EUD,Southern European Division
+Marshall Islands,1931,1996,FED,Far Eastern Division
+Marshall Islands,1997,2011,SSD,Southern Asia-Pacific Division
+Marshall Islands,2012,2025,NAD,North American Division
+Martinique,1919,1921,GC,Attached to the General Conference
+Martinique,1922,2025,IAD,Inter-American Division
+Mauritania,1919,1928,EUR,European Division
+Mauritania,1929,1980,EUD,Southern European Division
+Mauritania,1981,2002,AIO,Africa-Indian Ocean Division
+Mauritania,2003,2025,WAD,West-Central Africa Division
+Mauritius,1919,1928,EUR,European Division
+Mauritius,1929,1980,EUD,Southern European Division
+Mauritius,1981,2002,AIO,Africa-Indian Ocean Division
+Mauritius,2003,2025,SID,Southern Africa-Indian Ocean Division
+Mayotte,1919,1928,EUR,European Division
+Mayotte,1929,1980,EUD,Southern European Division
+Mayotte,1981,1996,AIO,Africa-Indian Ocean Division
+Mayotte,1997,2025,SID,Southern Africa-Indian Ocean Division
+Mexico,1919,1921,GC,Attached to the General Conference
+Mexico,1922,2025,IAD,Inter-American Division
+Micronesia,1931,1996,FED,Far Eastern Division
+Micronesia,1997,2011,SSD,Southern Asia-Pacific Division
+Micronesia,2012,2025,NAD,North American Division
+Moldova,1919,1928,EUR,European Division
+Moldova,1929,1943,EUD,Southern European Division
+Moldova,1944,2025,ESD,Soviet Union
+Monaco,1919,1928,EUR,European Division
+Monaco,1929,2025,EUD,Southern European Division
+Mongolia,1919,1930,FED,Far Eastern Division
+Mongolia,1931,1996,CHI,China Division
+Mongolia,1997,2025,NSD,Northern Asia-Pacific Division
+Montenegro,1919,1928,EUR,European Division
+Montenegro,1929,1985,EUD,Southern European Division
+Montenegro,1986,2025,TED,Trans-European Division
+Montserrat,1919,1921,GC,Attached to the General Conference
+Montserrat,1922,2025,IAD,Inter-American Division
+Morocco,1919,1928,EUR,European Division
+Morocco,1929,2011,EUD,Southern European Division
+Morocco,2012,2025,GC,Attached to the General Conference
+Mozambique,1919,1919,EUR,European Division
+Mozambique,1920,1949,AFR,African Division
+Mozambique,1950,2002,EUD,Southern European Division
+Mozambique,2003,2025,SID,Southern Africa-Indian Ocean Division
+Myanmar,1919,1919,GC,Attached to the General Conference
+Myanmar,1920,1985,SUD,Southern Asia Division
+Myanmar,1986,1996,FED,Far Eastern Division
+Myanmar,1997,2025,SSD,Southern Asia-Pacific Division
+Namibia,1919,1923,EUR,European Division
+Namibia,1924,1983,AFR,African Division
+Namibia,1984,2002,GC,Attached to the General Conference
+Namibia,2003,2025,SID,Southern Africa-Indian Ocean Division
+Nauru,1931,2025,SPD,Australasian Division
+Nepal,1919,1919,GC,Attached to the General Conference
+Nepal,1920,2023,SUD,Southern Asia Division
+Nepal,2024,2025,NSD,Northern Asia-Pacific Division
+Netherlands,1919,1928,EUR,European Division
+Netherlands,1929,1944,CED,Central European Division
+Netherlands,1945,1945,GC,Attached to the General Conference
+Netherlands,1946,2025,TED,Northern European Division
+Netherlands Antilles,1919,1921,GC,Attached to the General Conference
+Netherlands Antilles,1922,2025,IAD,Inter-American Division
+New Caledonia,1931,2025,SPD,Australasian Division
+New Zealand,1919,1921,GC,Attached to the General Conference
+New Zealand,1922,2025,SPD,Australasian Division
+Nicaragua,1919,1921,GC,Attached to the General Conference
+Nicaragua,1922,2025,IAD,Inter-American Division
+Niger,1919,1928,EUR,European Division
+Niger,1929,1942,TED,Northern European Division
+Niger,1943,1948,GC,Attached to the General Conference
+Niger,1949,1980,EUD,Southern European Division
+Niger,1981,2002,AIO,Africa-Indian Ocean Division
+Niger,2003,2025,WAD,West-Central Africa Division
+Nigeria,1919,1928,EUR,European Division
+Nigeria,1929,1942,TED,Northern European Division
+Nigeria,1943,1950,GC,Attached to the General Conference
+Nigeria,1951,1980,TED,Northern European Division
+Nigeria,1981,2002,AIO,Africa-Indian Ocean Division
+Nigeria,2003,2025,WAD,West-Central Africa Division
+Niue,1919,1921,GC,Attached to the General Conference
+Niue,1922,2025,SPD,Australasian Division
+Norfolk Island,1919,1921,GC,Attached to the General Conference
+Norfolk Island,1922,2025,SPD,Australasian Division
+North Korea,1919,1996,FED,Far Eastern Division
+North Korea,1997,2025,NSD,Northern Asia-Pacific Division
+North Macedonia,1919,1928,EUR,European Division
+North Macedonia,1929,1985,EUD,Southern European Division
+North Macedonia,1986,2025,TED,Trans-European Division
+Northern Cyprus,1919,1928,EUR,European Division
+Northern Cyprus,1929,1940,CED,Central European Division
+Northern Cyprus,1941,1950,GC,Attached to the General Conference
+Northern Cyprus,1951,1969,MED,Middle East Division
+Northern Cyprus,1970,1981,AMD,Afro-Mideast Division
+Northern Cyprus,1982,1994,GC,Attached to the General Conference
+Northern Cyprus,1995,2025,TED,Trans-European Division
+Northern Mariana Islands,1931,1996,FED,Far Eastern Division
+Northern Mariana Islands,1997,2011,SSD,Southern Asia-Pacific Division
+Northern Mariana Islands,2012,2025,NAD,North American Division
+Norway,1919,1928,EUR,European Division
+Norway,1929,2025,TED,Northern European Division
+Oman,1919,1928,EUR,European Division
+Oman,1929,1940,CED,Central European Division
+Oman,1941,1950,GC,Attached to the General Conference
+Oman,1951,1969,MED,Middle East Division
+Oman,1970,1981,AMD,Afro-Mideast Division
+Oman,1982,1994,GC,Attached to the General Conference
+Oman,1995,2011,TED,Trans-European Division
+Oman,2012,2025,GC,Attached to the General Conference
+Pakistan,1919,1919,GC,Attached to the General Conference
+Pakistan,1920,1985,SUD,Southern Asia Division
+Pakistan,1986,2011,TED,Trans-European Division
+Pakistan,2012,2023,SSD,Southern Asia-Pacific Division
+Pakistan,2024,2025,NSD,Northern Asia-Pacific Division
+Palau,1931,1996,FED,Far Eastern Division
+Palau,1997,2011,SSD,Southern Asia-Pacific Division
+Palau,2012,2025,NAD,North American Division
+Palestine,1919,1928,EUR,European Division
+Palestine,1929,1940,CED,Central European Division
+Palestine,1941,1950,GC,Attached to the General Conference
+Palestine,1951,1969,MED,Middle East Division
+Palestine,1970,1981,AMD,Afro-Mideast Division
+Palestine,1982,1990,GC,Attached to the General Conference
+Panama,1919,1921,GC,Attached to the General Conference
+Panama,1922,2025,IAD,Inter-American Division
+Papua New Guinea,1919,1921,GC,Attached to the General Conference
+Papua New Guinea,1922,2025,SPD,Australasian Division
+Paraguay,1919,2025,SAD,South American Division
+Peru,1919,2025,SAD,South American Division
+Philippines,1919,1996,FED,Far Eastern Division
+Philippines,1997,2025,SSD,Southern Asia-Pacific Division
+Pitcairn Islands,1919,1921,GC,Attached to the General Conference
+Pitcairn Islands,1922,2025,SPD,Australasian Division
+Poland,1919,1928,EUR,European Division
+Poland,1929,1939,TED,Northern European Division
+Poland,1940,1944,CED,Central European Division
+Poland,1945,1945,GC,Attached to the General Conference
+Poland,1946,2025,TED,Northern European Division
+Portugal,1919,1928,EUR,European Division
+Portugal,1929,2025,EUD,Southern European Division
+Puerto Rico,1919,1921,GC,Attached to the General Conference
+Puerto Rico,1922,2025,IAD,Inter-American Division
+Qatar,1919,1928,EUR,European Division
+Qatar,1929,1940,CED,Central European Division
+Qatar,1941,1950,GC,Attached to the General Conference
+Qatar,1951,1969,MED,Middle East Division
+Qatar,1970,1981,AMD,Afro-Mideast Division
+Qatar,1982,1994,GC,Attached to the General Conference
+Qatar,1995,2011,TED,Trans-European Division
+Qatar,2012,2025,GC,Attached to the General Conference
+Republic of the Congo,1919,1925,EUR,European Division
+Republic of the Congo,1926,1928,AFR,African Division
+Republic of the Congo,1929,1940,EUD,Southern European Division
+Republic of the Congo,1941,1942,TED,Northern European Division
+Republic of the Congo,1943,1948,GC,Attached to the General Conference
+Republic of the Congo,1949,1980,EUD,Southern European Division
+Republic of the Congo,1981,2002,AIO,Africa-Indian Ocean Division
+Republic of the Congo,2003,2025,WAD,West-Central Africa Division
+Romania,1919,1928,EUR,European Division
+Romania,1929,2025,EUD,Southern European Division
+Russia,1919,1928,EUR,European Division
+Russia,1929,2025,ESD,Soviet Union
+Rwanda,1919,1928,EUR,European Division
+Rwanda,1929,1980,AFR,African Division
+Rwanda,1981,2002,AIO,Africa-Indian Ocean Division
+Rwanda,2003,2025,ECD,East-Central Africa Division
+Réunion,1919,1928,EUR,European Division
+Réunion,1929,1980,EUD,Southern European Division
+Réunion,1981,2002,AIO,Africa-Indian Ocean Division
+Réunion,2003,2025,SID,Southern Africa-Indian Ocean Division
+Saint Barthélemy,1919,1921,GC,Attached to the General Conference
+Saint Barthélemy,1922,2025,IAD,Inter-American Division
+Saint Helena,1939,1983,AFR,Southern African Division
+Saint Helena,1984,2002,GC,Attached to the General Conference
+Saint Helena,2003,2025,SID,Southern Africa-Indian Ocean Division
+Saint Kitts and Nevis,1919,1921,GC,Attached to the General Conference
+Saint Kitts and Nevis,1922,2025,IAD,Inter-American Division
+Saint Lucia,1919,1921,GC,Attached to the General Conference
+Saint Lucia,1922,2025,IAD,Inter-American Division
+Saint Martin,1919,1921,GC,Attached to the General Conference
+Saint Martin,1922,2025,IAD,Inter-American Division
+Saint Pierre and Miquelon,1919,2025,NAD,North American Division
+Saint Vincent and the Grenadines,1919,1921,GC,Attached to the General Conference
+Saint Vincent and the Grenadines,1922,2025,IAD,Inter-American Division
+Samoa,1919,1921,GC,Attached to the General Conference
+Samoa,1922,2025,SPD,Australasian Division
+San Marino,1919,1928,EUR,European Division
+San Marino,1929,2025,EUD,Southern European Division
+Saudi Arabia,1919,1928,EUR,European Division
+Saudi Arabia,1929,1940,CED,Central European Division
+Saudi Arabia,1941,1950,GC,Attached to the General Conference
+Saudi Arabia,1951,1969,MED,Middle East Division
+Saudi Arabia,1970,1981,AMD,Afro-Mideast Division
+Saudi Arabia,1982,1994,GC,Attached to the General Conference
+Saudi Arabia,1995,2011,TED,Trans-European Division
+Saudi Arabia,2012,2025,GC,Attached to the General Conference
+Senegal,1919,1928,EUR,European Division
+Senegal,1929,1980,EUD,Southern European Division
+Senegal,1981,2002,AIO,Africa-Indian Ocean Division
+Senegal,2003,2025,WAD,West-Central Africa Division
+Serbia,1919,1928,EUR,European Division
+Serbia,1929,1985,EUD,Southern European Division
+Serbia,1986,2025,TED,Trans-European Division
+Seychelles,1919,1928,EUR,European Division
+Seychelles,1929,1964,EUD,Southern European Division
+Seychelles,1965,1968,AFR,Trans-Africa Division
+Seychelles,1969,1969,GC,Attached to the General Conference
+Seychelles,1970,1973,AMD,Afro-Mideast Division
+Seychelles,1974,1980,EUD,Euro-Africa Division
+Seychelles,1981,2002,AIO,Africa-Indian Ocean Division
+Seychelles,2003,2025,SID,Southern Africa-Indian Ocean Division
+Siachen Glacier,1919,1919,GC,Attached to the General Conference
+Siachen Glacier,1920,2025,SUD,Southern Asia Division
+Sierra Leone,1919,1928,EUR,European Division
+Sierra Leone,1929,1942,TED,Northern European Division
+Sierra Leone,1943,1950,GC,Attached to the General Conference
+Sierra Leone,1951,1980,TED,Northern European Division
+Sierra Leone,1981,2002,AIO,Africa-Indian Ocean Division
+Sierra Leone,2003,2025,WAD,West-Central Africa Division
+Singapore,1919,1996,FED,Far Eastern Division
+Singapore,1997,2025,SSD,Southern Asia-Pacific Division
+Sint Maarten,1919,1921,GC,Attached to the General Conference
+Sint Maarten,1922,2025,IAD,Inter-American Division
+Slovakia,1919,1928,EUR,European Division
+Slovakia,1929,1944,CED,Central European Division
+Slovakia,1945,2025,EUD,Southern European Division
+Slovenia,1919,1928,EUR,European Division
+Slovenia,1929,1985,EUD,Southern European Division
+Slovenia,1986,2025,TED,Trans-European Division
+Solomon Islands,1919,1921,GC,Attached to the General Conference
+Solomon Islands,1922,2025,SPD,Australasian Division
+Somalia,1919,1928,EUR,European Division
+Somalia,1929,1937,TED,Northern European Division
+Somalia,1938,1940,EUD,Southern European Division
+Somalia,1941,1948,GC,Attached to the General Conference
+Somalia,1949,1969,TED,Northern European Division
+Somalia,1970,1981,AMD,Afro-Mideast Division
+Somalia,1982,2025,ECD,Eastern Africa Division
+Somaliland,1919,1928,EUR,European Division
+Somaliland,1929,1940,TED,Northern European Division
+Somaliland,1941,1948,GC,Attached to the General Conference
+Somaliland,1949,1969,TED,Northern European Division
+Somaliland,1970,1981,AMD,Afro-Mideast Division
+Somaliland,1982,2025,ECD,Eastern Africa Division
+South Africa,1919,1919,GC,Attached to the General Conference
+South Africa,1920,1983,AFR,African Division
+South Africa,1984,2002,GC,Attached to the General Conference
+South Africa,2003,2025,SID,Southern Africa-Indian Ocean Division
+South Georgia and the South Sandwich Islands,1931,2025,SAD,South American Division
+South Korea,1919,1996,FED,Far Eastern Division
+South Korea,1997,2025,NSD,Northern Asia-Pacific Division
+South Sudan,1919,1928,EUR,European Division
+South Sudan,1929,1940,TED,Northern European Division
+South Sudan,1941,1947,AFR,Southern African Division
+South Sudan,1948,1948,GC,Attached to the General Conference
+South Sudan,1949,1958,TED,Northern European Division
+South Sudan,1959,1969,MED,Middle East Division
+South Sudan,1970,1981,AMD,Afro-Mideast Division
+South Sudan,1982,1994,GC,Attached to the General Conference
+South Sudan,1995,2011,TED,Trans-European Division
+South Sudan,2012,2025,ECD,East-Central Africa Division
+Spain,1919,1928,EUR,European Division
+Spain,1929,2025,EUD,Southern European Division
+Sri Lanka,1919,1919,GC,Attached to the General Conference
+Sri Lanka,1920,1985,SUD,Southern Asia Division
+Sri Lanka,1986,1996,FED,Far Eastern Division
+Sri Lanka,1997,2023,SSD,Southern Asia-Pacific Division
+Sri Lanka,2024,2025,NSD,Northern Asia-Pacific Division
+Sudan,1919,1928,EUR,European Division
+Sudan,1929,1930,CED,Central European Division
+Sudan,1931,1940,TED,Northern European Division
+Sudan,1941,1950,GC,Attached to the General Conference
+Sudan,1951,1969,MED,Middle East Division
+Sudan,1970,1981,AMD,Afro-Mideast Division
+Sudan,1982,1994,GC,Attached to the General Conference
+Sudan,1995,2011,TED,Trans-European Division
+Sudan,2012,2023,GC,Attached to the General Conference
+Sudan,2024,2025,ECD,East-Central Africa Division
+Suriname,1919,1921,GC,Attached to the General Conference
+Suriname,1922,2025,IAD,Inter-American Division
+Svalbard,1919,1928,EUR,European Division
+Svalbard,1929,2025,TED,Northern European Division
+Sweden,1919,1928,EUR,European Division
+Sweden,1929,2025,TED,Northern European Division
+Switzerland,1919,1928,EUR,European Division
+Switzerland,1929,2025,EUD,Southern European Division
+Syria,1919,1928,EUR,European Division
+Syria,1929,1940,CED,Central European Division
+Syria,1941,1950,GC,Attached to the General Conference
+Syria,1951,1969,MED,Middle East Division
+Syria,1970,1981,AMD,Afro-Mideast Division
+Syria,1982,1994,GC,Attached to the General Conference
+Syria,1995,2011,TED,Trans-European Division
+Syria,2012,2025,GC,Attached to the General Conference
+São Tomé and Príncipe,1919,1927,EUR,European Division
+São Tomé and Príncipe,1928,1929,AFR,African Division
+São Tomé and Príncipe,1930,1942,EUD,Southern European Division
+São Tomé and Príncipe,1943,1944,GC,Attached to the General Conference
+São Tomé and Príncipe,1945,1980,EUD,Southern European Division
+São Tomé and Príncipe,1981,1982,AIO,Africa-Indian Ocean Division
+São Tomé and Príncipe,1983,2002,EUD,Euro-Africa Division
+São Tomé and Príncipe,2003,2025,SID,Southern Africa-Indian Ocean Division
+Taiwan,1919,1946,FED,Far Eastern Division
+Taiwan,1947,1950,CHI,China Division
+Taiwan,1951,1953,GC,Attached to the General Conference
+Taiwan,1954,1996,FED,Far Eastern Division
+Taiwan,1997,2025,NSD,Northern Asia-Pacific Division
+Tajikistan,1919,1928,EUR,European Division
+Tajikistan,1929,2025,ESD,Soviet Union
+Tanzania,1919,1928,EUR,European Division
+Tanzania,1929,1931,TED,Northern European Division
+Tanzania,1932,1939,CED,Central European Division
+Tanzania,1940,1969,AFR,Southern African Division
+Tanzania,1970,1981,AMD,Afro-Mideast Division
+Tanzania,1982,2025,ECD,Eastern Africa Division
+Thailand,1919,1996,FED,Far Eastern Division
+Thailand,1997,2025,SSD,Southern Asia-Pacific Division
+Timor-Leste,1919,1928,FED,Far Eastern Division
+Timor-Leste,1929,1930,CED,Central European Division
+Timor-Leste,1938,1996,FED,Far Eastern Division
+Timor-Leste,1997,2025,SSD,Southern Asia-Pacific Division
+Togo,1919,1928,EUR,European Division
+Togo,1929,1942,TED,Northern European Division
+Togo,1943,1950,GC,Attached to the General Conference
+Togo,1951,1980,TED,Northern European Division
+Togo,1981,2002,AIO,Africa-Indian Ocean Division
+Togo,2003,2025,WAD,West-Central Africa Division
+Tokelau,1919,1921,GC,Attached to the General Conference
+Tokelau,1922,2025,SPD,Australasian Division
+Tonga,1919,1921,GC,Attached to the General Conference
+Tonga,1922,2025,SPD,Australasian Division
+Trinidad and Tobago,1919,1921,GC,Attached to the General Conference
+Trinidad and Tobago,1922,2025,IAD,Inter-American Division
+Tunisia,1919,1928,EUR,European Division
+Tunisia,1929,2011,EUD,Southern European Division
+Tunisia,2012,2025,GC,Attached to the General Conference
+Turkey,1919,1928,EUR,European Division
+Turkey,1929,1940,CED,Central European Division
+Turkey,1941,1941,GC,Attached to the General Conference
+Turkey,1942,1942,EUD,Southern European Division
+Turkey,1943,1950,GC,Attached to the General Conference
+Turkey,1951,1969,MED,Middle East Division
+Turkey,1970,1981,AMD,Afro-Mideast Division
+Turkey,1982,1994,GC,Attached to the General Conference
+Turkey,1995,2011,EUD,Euro-Africa Division
+Turkey,2012,2025,GC,Attached to the General Conference
+Turkmenistan,1919,1928,EUR,European Division
+Turkmenistan,1929,2025,ESD,Soviet Union
+Turks and Caicos Islands,1919,1921,GC,Attached to the General Conference
+Turks and Caicos Islands,1922,2025,IAD,Inter-American Division
+Tuvalu,1931,2025,SPD,Australasian Division
+U.S. Virgin Islands,1919,1921,GC,Attached to the General Conference
+U.S. Virgin Islands,1922,2025,IAD,Inter-American Division
+Uganda,1919,1928,EUR,European Division
+Uganda,1929,1940,TED,Northern European Division
+Uganda,1941,1968,AFR,Southern African Division
+Uganda,1969,1969,GC,Attached to the General Conference
+Uganda,1970,1981,AMD,Afro-Mideast Division
+Uganda,1982,2025,ECD,Eastern Africa Division
+Ukraine,1919,1928,EUR,European Division
+Ukraine,1929,2025,ESD,Soviet Union
+United Arab Emirates,1919,1928,EUR,European Division
+United Arab Emirates,1929,1940,CED,Central European Division
+United Arab Emirates,1941,1950,GC,Attached to the General Conference
+United Arab Emirates,1951,1969,MED,Middle East Division
+United Arab Emirates,1970,1981,AMD,Afro-Mideast Division
+United Arab Emirates,1982,1994,GC,Attached to the General Conference
+United Arab Emirates,1995,2011,TED,Trans-European Division
+United Arab Emirates,2012,2025,GC,Attached to the General Conference
+United Kingdom,1919,1928,EUR,European Division
+United Kingdom,1929,1945,TED,Northern European Division
+United Kingdom,1946,1950,GC,Attached to the General Conference
+United Kingdom,1951,2025,TED,Northern European Division
+United States,1919,2025,NAD,North American Division
+Uruguay,1919,2025,SAD,South American Division
+Uzbekistan,1919,1928,EUR,European Division
+Uzbekistan,1929,2025,ESD,Soviet Union
+Vanuatu,1919,1921,GC,Attached to the General Conference
+Vanuatu,1922,2025,SPD,Australasian Division
+Vatican City,1919,1928,EUR,European Division
+Vatican City,1929,2025,EUD,Southern European Division
+Venezuela,1919,1921,GC,Attached to the General Conference
+Venezuela,1922,2025,IAD,Inter-American Division
+Vietnam,1919,1996,FED,Far Eastern Division
+Vietnam,1997,2025,SSD,Southern Asia-Pacific Division
+Wallis and Futuna,1931,2025,SPD,Australasian Division
+Western Sahara,1919,1928,EUR,European Division
+Western Sahara,1929,1931,CED,Central European Division
+Western Sahara,1932,2011,EUD,Southern European Division
+Western Sahara,2012,2025,GC,Attached to the General Conference
+Yemen,1919,1928,EUR,European Division
+Yemen,1929,1940,CED,Central European Division
+Yemen,1941,1950,GC,Attached to the General Conference
+Yemen,1951,1969,MED,Middle East Division
+Yemen,1970,1981,AMD,Afro-Mideast Division
+Yemen,1982,1994,GC,Attached to the General Conference
+Yemen,1995,2011,TED,Trans-European Division
+Yemen,2012,2025,GC,Attached to the General Conference
+Zambia,1919,1919,GC,Attached to the General Conference
+Zambia,1920,1983,AFR,African Division
+Zambia,1984,2002,ECD,Eastern Africa Division
+Zambia,2003,2025,SID,Southern Africa-Indian Ocean Division
+Zimbabwe,1919,1919,GC,Attached to the General Conference
+Zimbabwe,1920,1983,AFR,African Division
+Zimbabwe,1984,2002,ECD,Eastern Africa Division
+Zimbabwe,2003,2025,SID,Southern Africa-Indian Ocean Division
+Åland Islands,1919,1928,EUR,European Division
+Åland Islands,1929,2025,TED,Northern European Division
