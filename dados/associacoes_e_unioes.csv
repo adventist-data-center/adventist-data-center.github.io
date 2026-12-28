@@ -11134,14 +11134,14 @@
 1946;240;uniao;West German Union Conference;West German Union Conference;Divisão Centro-Europeia;188;;;834;;;;8938;;;1;não
 1946;174;campo;Haitian Mission;Antillian Union Mission;Divisão Interamericana;34;;;641;;;;6472;;;1;não
 1946;734;campo;East Cuba Conference;Antillian Union Mission;Divisão Interamericana;34;;;255;;;;1848;;;1;não
-1946;474;campo;Dominican Mission;Antillian Union Mission;Divisão Interamericana;22;;;246;;;;;;;0;não
-1946;114;campo;Puerto Rico Mission;Antillian Union Mission;Divisão Interamericana;32;;;428;;;;;;;0;não
+1946;474;campo;Dominican Mission;Antillian Union Mission;Divisão Interamericana;22;;;246;;;;1886;;;1;não
+1946;114;campo;Puerto Rico Mission;Antillian Union Mission;Divisão Interamericana;32;;;428;;;;2438;;;1;não
 1946;735;campo;West Cuba Conference;Antillian Union Mission;Divisão Interamericana;27;;;132;;;;1598;;;1;não
 1946;465;uniao;Antillian Union Mission;Antillian Union Mission;Divisão Interamericana;149;;;1702;;;;14242;;;1;não
-1946;616;campo;British Honduras Mission;British West Indies Union Mission;Divisão Interamericana;11;;;42;;;;;;;0;não
+1946;616;campo;British Honduras Mission;British West Indies Union Mission;Divisão Interamericana;11;;;42;;;;483;;;1;não
 1946;756;campo;West Jamaica Mission;British West Indies Union Mission;Divisão Interamericana;98;;;691;;;;5662;;;1;não
 1946;772;campo;Salt Cays Mission;British West Indies Union Mission;Divisão Interamericana;2;;;1;;;;16;;;1;não
-1946;755;campo;East Jamaica Mission;British West Indies Union Mission;Divisão Interamericana;80;;;787;;;;;;;0;não
+1946;755;campo;East Jamaica Mission;British West Indies Union Mission;Divisão Interamericana;80;;;787;;;;6168;;;1;não
 1946;555;campo;Cayman Islands Mission;British West Indies Union Mission;Divisão Interamericana;4;;;14;;;;97;;;1;não
 1946;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;17;;;39;;;;547;;;1;não
 1946;757;uniao;British West Indies Union Mission;British West Indies Union Mission;Divisão Interamericana;212;;;1574;;;;12973;;;1;não
@@ -11221,7 +11221,7 @@
 1946;32;campo;Iowa Conference;Northern Union Conference;Divisão Norte-Americana;68;;;179;;;;3537;;;1;não
 1946;125;uniao;Northern Union Conference;Northern Union Conference;Divisão Norte-Americana;237;;;673;;;;12394;;;1;não
 1946;321;campo;Southeastern California Conference;Pacific Union Conference;Divisão Norte-Americana;49;;;388;;;;8526;;;1;não
-1946;256;campo;Northern California Conference;Pacific Union Conference;Divisão Norte-Americana;81;;;590;;;;;;;0;não
+1946;256;campo;Northern California Conference;Pacific Union Conference;Divisão Norte-Americana;81;;;590;;;;10366;;;1;não
 1946;626;campo;Nevada-Utah Conference;Pacific Union Conference;Divisão Norte-Americana;16;;;72;;;;817;;;1;não
 1946;255;campo;Central California Conference;Pacific Union Conference;Divisão Norte-Americana;83;;;467;;;;8546;;;1;não
 1946;37;campo;Arizona Conference;Pacific Union Conference;Divisão Norte-Americana;21;;;109;;;;1558;;;1;não
@@ -11242,7 +11242,7 @@
 1946;638;campo;Arkansas-Louisiana Conference;Southwestern Union Conference;Divisão Norte-Americana;46;;;314;;;;3266;;;1;não
 1946;44;uniao;Southwestern Union Conference;Southwestern Union Conference;Divisão Norte-Americana;208;;;1508;;;;14284;;;1;não
 1946;620;campo;Finland Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;13;;;35;;;;471;;;1;não
-1946;60;campo;Finnish Conference;East Nordic Union Conference;Divisão Norte-Europeia;28;;;;;;;3068;;;1;não
+1946;60;campo;Finnish Conference;East Nordic Union Conference;Divisão Norte-Europeia;28;;;441;;;;3068;;;1;não
 1946;619;campo;North Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;32;;;57;;;;1704;;;1;não
 1946;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;26;;;86;;;;1522;;;1;não
 1946;648;uniao;East Nordic Union Conference;East Nordic Union Conference;Divisão Norte-Europeia;99;;;619;;;;6765;;;1;não
@@ -11299,7 +11299,7 @@
 1946;718;campo;Sind Mission;Northwest India Union Mission;Divisão Sul-Asiática;1;;;2;;;;46;;;1;não
 1946;744;campo;Punjab English Churches;Northwest India Union Mission;Divisão Sul-Asiática;2;;;12;;;;64;;;1;não
 1946;743;campo;West Punjab Mission;Northwest India Union Mission;Divisão Sul-Asiática;5;;;41;;;;475;;;1;não
-1946;742;campo;East Punjab Mission;Northwest India Union Mission;Divisão Sul-Asiática;3;;;;;;;211;;;1;não
+1946;742;campo;East Punjab Mission;Northwest India Union Mission;Divisão Sul-Asiática;3;;;68;;;;211;;;1;não
 1946;514;campo;United Provinces Mission;Northwest India Union Mission;Divisão Sul-Asiática;7;;;69;;;;715;;;1;não
 1946;745;campo;United Provinces English Churches;Northwest India Union Mission;Divisão Sul-Asiática;5;;;20;;;;295;;;1;não
 1946;471;uniao;Northwest India Union Mission;Northwest India Union Mission;Divisão Sul-Asiática;23;;;212;;;;1806;;;1;não
@@ -11314,7 +11314,7 @@
 1946;472;uniao;South India Union Mission;South India Union Mission;Divisão Sul-Asiática;111;;;381;;;;4116;;;1;não
 1946;779;campo;South Marathi Mission;Western India Union Mission;Divisão Sul-Asiática;5;;;8;;;;149;;;1;não
 1946;778;campo;North Marathi Mission;Western India Union Mission;Divisão Sul-Asiática;3;;;9;;;;111;;;1;não
-1946;512;campo;Gujarat Mission;Western India Union Mission;Divisão Sul-Asiática;1;;;2;;;;;;;0;não
+1946;512;campo;Gujarat Mission;Western India Union Mission;Divisão Sul-Asiática;1;;;2;;;;34;;;1;não
 1946;721;campo;Central Provinces Mission;Western India Union Mission;Divisão Sul-Asiática;1;;;;;;;17;;;1;não
 1946;777;campo;Central Marathi Mission;Western India Union Mission;Divisão Sul-Asiática;6;;;15;;;;331;;;1;não
 1946;572;uniao;Western India Union Mission;Western India Union Mission;Divisão Sul-Asiática;16;;;34;;;;642;;;1;não
@@ -11352,7 +11352,7 @@
 1946;738;campo;Kenya Mission;East African Union Mission;Divisão África Austral;63;;;1124;;;;7705;;;1;não
 1946;529;uniao;East African Union Mission;East African Union Mission;Divisão África Austral;100;;;1841;;;;12443;;;1;não
 1946;479;campo;North Bantu Mission;South African Union Conference;Divisão África Austral;40;;;264;;;;2148;;;1;não
-1946;730;campo;Indian Mission;South African Union Conference;Divisão África Austral;;;;7;;;;88;;;1;não
+1946;730;campo;Indian Mission;South African Union Conference;Divisão África Austral;2;;;7;;;;88;;;1;não
 1946;631;campo;Cape Field;South African Union Conference;Divisão África Austral;21;;;99;;;;1073;;;1;não
 1946;336;campo;South Bantu Mission;South African Union Conference;Divisão África Austral;19;;;131;;;;1295;;;1;não
 1946;113;campo;Natal-Transvaal Conference;South African Union Conference;Divisão África Austral;35;;;169;;;;2470;;;1;não
@@ -11360,7 +11360,7 @@
 1946;141;uniao;South African Union Conference;South African Union Conference;Divisão África Austral;143;;;793;;;;8977;;;1;não
 1946;480;uniao;Southeast African Union Mission;Southeast African Union Mission;Divisão África Austral;40;;;557;;;;6262;;;1;não
 1946;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;4;;;156;;;;372;;;1;não
-1946;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;22;;;998;;;;;;;0;não
+1946;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;22;;;998;;;;7640;;;1;não
 1946;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;4;;;33;;;;193;;;1;não
 1946;460;campo;Northern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;25;;;257;;;;3841;;;1;não
 1946;712;campo;Barotseland Mission;Zambesi Union Mission;Divisão África Austral;5;;;79;;;;1167;;;1;não
@@ -11382,12 +11382,12 @@
 1946;435;campo;Iraq Mission;Middle East Union Mission;Ligados à Associação Geral;3;;;26;;;;70;;;1;não
 1946;136;campo;Egypt Mission;Middle East Union Mission;Ligados à Associação Geral;11;;;64;;;;390;;;1;não
 1946;753;uniao;Middle East Union Mission;Middle East Union Mission;Ligados à Associação Geral;29;;;125;;;;1089;;;1;não
-1946;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;6;;;105;;;;;;;0;não
+1946;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;6;;;105;;;;1163;;;1;não
 1946;316;campo;Sierra Leone Mission;West African Union Mission;Ligados à Associação Geral;14;;;75;;;;518;;;1;não
 1946;630;campo;North Cameroons Mission;West African Union Mission;Ligados à Associação Geral;1;;;1;;;;117;;;1;não
 1946;547;campo;Liberian Mission;West African Union Mission;Ligados à Associação Geral;4;;;76;;;;363;;;1;não
 1946;780;campo;Ivory Coast Mission;West African Union Mission;Ligados à Associação Geral;;;;;;;;17;;;1;não
-1946;315;campo;Gold Coast Mission;West African Union Mission;Ligados à Associação Geral;18;;;113;;;;;;;0;não
+1946;315;campo;Gold Coast Mission;West African Union Mission;Ligados à Associação Geral;18;;;113;;;;1546;;;1;não
 1946;593;campo;French Equatorial African Mission;West African Union Mission;Ligados à Associação Geral;7;;;120;;;;1267;;;1;não
 1946;682;campo;East Nigerian Mission;West African Union Mission;Ligados à Associação Geral;22;;;372;;;;3031;;;1;não
 1946;752;uniao;West African Union Mission;West African Union Mission;Ligados à Associação Geral;72;;;862;;;;8022;;;1;não
@@ -11587,7 +11587,7 @@
 1947;207;campo;Bolivia Mission;Inca Union Mission;Divisão Sul-Americana;8;;;310;;;;2703;;;1;não
 1947;330;uniao;Inca Union Mission;Inca Union Mission;Divisão Sul-Americana;55;;;1152;;;;12707;;;1;não
 1947;705;campo;North Coast Mission;North Brazil Union Mission;Divisão Sul-Americana;3;;;48;;;;273;;;1;não
-1947;501;campo;Lower Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;79;;;;;;;0;não
+1947;501;campo;Lower Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;79;;;;613;;;1;não
 1947;737;campo;Central Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;2;;;12;;;;241;;;1;não
 1947;1975;uniao;North Brazil Union Mission;North Brazil Union Mission;Divisão Sul-Americana;10;;;139;;;;1127;;;1;não
 1947;447;campo;Mato Grosso Mission;South Brazil Union Conference;Divisão Sul-Americana;4;;;16;;;;288;;;1;não
@@ -11685,11 +11685,11 @@
 1947;771;campo;Far Eastern Island Mission;;Divisão do Extremo Oriente;1;;;;;;;12;;;1;não
 1947;542;campo;North Celebes Mission;Indonesia Union Mission;Divisão do Extremo Oriente;86;;;400;;;;3366;;;1;não
 1947;359;campo;East Java Mission;Indonesia Union Mission;Divisão do Extremo Oriente;13;;;24;;;;760;;;1;não
-1947;543;campo;Ambon Mission;Indonesia Union Mission;Divisão do Extremo Oriente;14;;;33;;;;266;;;1;não
+1947;543;campo;Ambon Mission;Indonesia Union Mission;Divisão do Extremo Oriente;14;;;28;;;;266;;;1;não
 1947;356;campo;North Sumatra Mission;Indonesia Union Mission;Divisão do Extremo Oriente;25;;;;;;;1200;;;1;não
 1947;402;campo;South Sumatra Mission;Indonesia Union Mission;Divisão do Extremo Oriente;9;;;11;;;;229;;;1;não
 1947;787;campo;Dutch Churches;Indonesia Union Mission;Divisão do Extremo Oriente;3;;;4;;;;243;;;1;não
-1947;358;campo;West Java Mission;Indonesia Union Mission;Divisão do Extremo Oriente;9;;;39;;;;529;;;1;não
+1947;358;campo;West Java Mission;Indonesia Union Mission;Divisão do Extremo Oriente;9;;;34;;;;529;;;1;não
 1947;610;campo;South Celebes Mission;Indonesia Union Mission;Divisão do Extremo Oriente;2;;;7;;;;75;;;1;não
 1947;544;uniao;Indonesia Union Mission;Indonesia Union Mission;Divisão do Extremo Oriente;161;;;726;;;;6668;;;1;não
 1947;400;uniao;Japan Union Mission;Japan Union Mission;Divisão do Extremo Oriente;14;;;121;;;;662;;;1;não
@@ -11701,20 +11701,20 @@
 1947;613;campo;Indo-China Mission;Malayan Union Mission;Divisão do Extremo Oriente;9;;;65;;;;413;;;1;não
 1947;548;uniao;Malayan Union Mission;Malayan Union Mission;Divisão do Extremo Oriente;44;;;290;;;;1947;;;1;não
 1947;788;campo;Chinese Church;Philippine Union Mission;Divisão do Extremo Oriente;1;;;;;;;27;;;1;não
-1947;406;campo;West Visayan Mission;Philippine Union Mission;Divisão do Extremo Oriente;86;;;1278;;;;;;;0;não
+1947;406;campo;West Visayan Mission;Philippine Union Mission;Divisão do Extremo Oriente;86;;;1278;;;;5418;;;1;não
 1947;551;campo;Southern Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;45;;;102;;;;1432;;;1;não
-1947;628;campo;South-Central Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;78;;;265;;;;;;;0;não
+1947;628;campo;South-Central Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;78;;;265;;;;2636;;;1;não
 1947;408;campo;Northern Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;97;;;315;;;;3514;;;1;não
 1947;726;campo;Mountain Province Mission;Philippine Union Mission;Divisão do Extremo Oriente;2;;;24;;;;203;;;1;não
 1947;711;campo;Mindanao Mission;Philippine Union Mission;Divisão do Extremo Oriente;49;;;643;;;;;;;0;não
 1947;407;campo;East Visayan Mission;Philippine Union Mission;Divisão do Extremo Oriente;39;;;486;;;;;;;0;não
-1947;409;campo;Central Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;75;;;468;;;;;;;0;não
+1947;409;campo;Central Luzon Mission;Philippine Union Mission;Divisão do Extremo Oriente;75;;;468;;;;4038;;;1;não
 1947;344;uniao;Philippine Union Mission;Philippine Union Mission;Divisão do Extremo Oriente;472;;;3581;;;;26209;;;1;não
 1947;482;uniao;Angola Union Mission;Angola Union Mission;Divisão África Austral;30;;;480;;;;2794;;;1;não
 1947;481;uniao;Congo Union Mission;Congo Union Mission;Divisão África Austral;57;;;1311;;;;8024;;;1;não
 1947;738;campo;Kenya Mission;East African Union Mission;Divisão África Austral;67;;;1132;;;;8553;;;1;não
 1947;563;campo;Uganda Mission;East African Union Mission;Divisão África Austral;11;;;171;;;;1031;;;1;não
-1947;652;campo;Tanganyika Mission;East African Union Mission;Divisão África Austral;26;;;490;;;;;;;0;não
+1947;652;campo;Tanganyika Mission;East African Union Mission;Divisão África Austral;26;;;490;;;;4065;;;1;não
 1947;529;uniao;East African Union Mission;East African Union Mission;Divisão África Austral;104;;;1793;;;;13649;;;1;não
 1947;631;campo;Cape Field;South African Union Conference;Divisão África Austral;23;;;125;;;;1180;;;1;não
 1947;336;campo;South Bantu Mission;South African Union Conference;Divisão África Austral;18;;;143;;;;1423;;;1;não
@@ -11726,7 +11726,7 @@
 1947;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;34;;;611;;;;7837;;;1;não
 1947;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;4;;;13;;;;208;;;1;não
 1947;460;campo;Northern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;28;;;741;;;;4276;;;1;não
-1947;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;7;;;1;;;;;;;0;não
+1947;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;7;;;1;;;;358;;;1;não
 1947;712;campo;Barotseland Mission;Zambesi Union Mission;Divisão África Austral;9;;;66;;;;1230;;;1;não
 1947;464;uniao;Zambesi Union Mission;Zambesi Union Mission;Divisão África Austral;82;;;1432;;;;13909;;;1;não
 1947;462;uniao;Baltic Union Conference;Baltic Union Conference;Ligados à Associação Geral;81;;;;;;;5098;;;1;não
@@ -11828,7 +11828,7 @@
 1948;557;campo;Nicaragua Mission;Central American Union Mission;Divisão Interamericana;9;;;18;;;;326;;;1;não
 1948;68;campo;Honduras Mission;Central American Union Mission;Divisão Interamericana;21;;;62;;;;868;;;1;não
 1948;303;campo;Guatemala Mission;Central American Union Mission;Divisão Interamericana;17;;;135;;;;1196;;;1;não
-1948;556;campo;Costa Rica Mission;Central American Union Mission;Divisão Interamericana;20;;;152;;;;;;;0;não
+1948;556;campo;Costa Rica Mission;Central American Union Mission;Divisão Interamericana;20;;;152;;;;1052;;;1;não
 1948;522;uniao;Central American Union Mission;Central American Union Mission;Divisão Interamericana;120;;;736;;;;6976;;;1;não
 1948;267;campo;Venezuela Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;12;;;67;;;;947;;;1;não
 1948;497;campo;Upper Magdalena Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;11;;;54;;;;894;;;1;não
@@ -11836,7 +11836,7 @@
 1948;498;campo;Curacao Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;3;;;30;;;;310;;;1;não
 1948;496;campo;Atlantic Colombia Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;10;;;104;;;;983;;;1;não
 1948;524;uniao;Colombia-Venezuela Union Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;42;;;342;;;;3891;;;1;não
-1948;490;campo;Central Mexican Mission;Mexican Union Mission;Divisão Interamericana;7;;;72;;;;;;;0;não
+1948;490;campo;Central Mexican Mission;Mexican Union Mission;Divisão Interamericana;7;;;72;;;;2304;;;1;não
 1948;493;campo;Inter-Oceanic Mission;Mexican Union Mission;Divisão Interamericana;23;;;199;;;;1808;;;1;não
 1948;491;campo;North Mexican Mission;Mexican Union Mission;Divisão Interamericana;31;;;141;;;;2253;;;1;não
 1948;527;campo;Southeast Mexican Mission;Mexican Union Mission;Divisão Interamericana;38;;;219;;;;1556;;;1;não
@@ -11915,13 +11915,13 @@
 1948;638;campo;Arkansas-Louisiana Conference;Southwestern Union Conference;Divisão Norte-Americana;36;;;324;;;;2711;;;1;não
 1948;44;uniao;Southwestern Union Conference;Southwestern Union Conference;Divisão Norte-Americana;213;;;1245;;;;15682;;;1;não
 1948;77;campo;Iceland Mission;;Divisão Norte-Europeia;6;;;5;;;;305;;;1;não
-1948;790;campo;West Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;13;;;232;;;;;;;0;não
-1948;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;26;;;54;;;;;;;0;não
+1948;790;campo;West Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;13;;;232;;;;1818;;;1;não
+1948;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;26;;;54;;;;1539;;;1;não
 1948;619;campo;North Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;32;;;81;;;;1778;;;1;não
-1948;620;campo;Finland Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;14;;;32;;;;;;;0;não
+1948;620;campo;Finland Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;14;;;32;;;;544;;;1;não
 1948;789;campo;East Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;19;;;232;;;;1840;;;1;não
 1948;648;uniao;East Nordic Union Conference;East Nordic Union Conference;Divisão Norte-Europeia;104;;;631;;;;7519;;;1;não
-1948;709;campo;South Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;16;;;80;;;;;;;0;não
+1948;709;campo;South Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;16;;;80;;;;937;;;1;não
 1948;708;campo;North Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;19;;;112;;;;1130;;;1;não
 1948;710;uniao;Netherland Union Conference;Netherland Union Conference;Divisão Norte-Europeia;35;;;192;;;;2067;;;1;não
 1948;382;uniao;Polish Union Conference;Polish Union Conference;Divisão Norte-Europeia;80;;;421;;;;2653;;;1;não
@@ -12043,7 +12043,7 @@
 1948;384;campo;Kiangsi Mission;Central China Union Mission;Divisão da China;6;;;56;;;;307;;;1;não
 1948;383;campo;Hupeh Mission;Central China Union Mission;Divisão da China;4;;;122;;;;521;;;1;não
 1948;361;campo;Hunan Mission;Central China Union Mission;Divisão da China;4;;;80;;;;357;;;1;não
-1948;360;campo;Honan Mission;Central China Union Mission;Divisão da China;11;;;52;;;;;;;0;não
+1948;360;campo;Honan Mission;Central China Union Mission;Divisão da China;11;;;52;;;;1356;;;1;não
 1948;343;uniao;Central China Union Mission;Central China Union Mission;Divisão da China;25;;;310;;;;2541;;;1;não
 1948;627;campo;North Kiangsu Mission;East China Union Mission;Divisão da China;17;;;58;;;;458;;;1;não
 1948;362;campo;Kiangsu Mission;East China Union Mission;Divisão da China;39;;;270;;;;2545;;;1;não
@@ -12145,14 +12145,14 @@
 1948;135;uniao;British Union Conference;British Union Conference;Ligados à Associação Geral;100;;;417;;;;6367;;;1;não
 1948;530;uniao;Ethiopian Union Mission;Ethiopian Union Mission;Ligados à Associação Geral;6;;;;;;;470;;;1;não
 1948;138;campo;Turkey Mission;Middle East Union Mission;Ligados à Associação Geral;1;;;5;;;;75;;;1;não
-1948;534;campo;Palestine-Transjordan Mission;Middle East Union Mission;Ligados à Associação Geral;;;;3;;;;75;;;1;não
-1948;137;campo;Lebanon-Syria Mission;Middle East Union Mission;Ligados à Associação Geral;;;;40;;;;250;;;1;não
-1948;435;campo;Iraq Mission;Middle East Union Mission;Ligados à Associação Geral;8;;;6;;;;63;;;1;não
+1948;534;campo;Palestine-Transjordan Mission;Middle East Union Mission;Ligados à Associação Geral;3;;;3;;;;75;;;1;não
+1948;137;campo;Lebanon-Syria Mission;Middle East Union Mission;Ligados à Associação Geral;5;;;40;;;;250;;;1;não
+1948;435;campo;Iraq Mission;Middle East Union Mission;Ligados à Associação Geral;3;;;6;;;;63;;;1;não
 1948;201;campo;Iran Mission;Middle East Union Mission;Ligados à Associação Geral;7;;;23;;;;274;;;1;não
 1948;136;campo;Egypt Mission;Middle East Union Mission;Ligados à Associação Geral;12;;;75;;;;521;;;1;não
 1948;753;uniao;Middle East Union Mission;Middle East Union Mission;Ligados à Associação Geral;31;;;152;;;;1258;;;1;não
-1948;593;campo;French Equatorial African Mission;West African Union Mission;Ligados à Associação Geral;7;;;;;;;;;;0;não
-1948;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;8;;;101;;;;;;;0;não
+1948;593;campo;French Equatorial African Mission;West African Union Mission;Ligados à Associação Geral;7;;;;;;;1330;;;1;não
+1948;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;8;;;101;;;;1186;;;1;não
 1948;316;campo;Sierra Leone Mission;West African Union Mission;Ligados à Associação Geral;3;;;11;;;;417;;;1;não
 1948;630;campo;North Cameroons Mission;West African Union Mission;Ligados à Associação Geral;1;;;12;;;;137;;;1;não
 1948;680;campo;North Nigerian Mission;West African Union Mission;Ligados à Associação Geral;1;;;9;;;;127;;;1;não
@@ -12214,7 +12214,7 @@
 1949;199;campo;Hanover Conference;West German Union Conference;Divisão Centro-Europeia;50;;;230;;;;3020;;;1;não
 1949;663;campo;Central German Conference;West German Union Conference;Divisão Centro-Europeia;31;;;101;;;;1102;;;1;não
 1949;240;uniao;West German Union Conference;West German Union Conference;Divisão Centro-Europeia;240;;;910;;;;12752;;;1;não
-1949;800;campo;Inter-American Division (igrejas ligadas à divisão);;Divisão Interamericana;1;;;;;;;;;;0;não
+1949;800;campo;Inter-American Division (igrejas ligadas à divisão);;Divisão Interamericana;1;;;;;;;30;;;1;não
 1949;735;campo;West Cuba Conference;Antillian Union Mission;Divisão Interamericana;30;;;116;;;;1825;;;1;não
 1949;114;campo;Puerto Rico Conference;Antillian Union Mission;Divisão Interamericana;38;;;366;;;;2836;;;1;não
 1949;734;campo;East Cuba Conference;Antillian Union Mission;Divisão Interamericana;35;;;160;;;;1918;;;1;não
@@ -12323,7 +12323,7 @@
 1949;22;uniao;Southern Union Conference;Southern Union Conference;Divisão Norte-Americana;340;;;2488;;;;28206;;;1;não
 1949;783;campo;Southwestern Mission;Southwestern Union Conference;Divisão Norte-Americana;35;;;223;;;;2053;;;1;não
 1949;340;campo;Texico Conference;Southwestern Union Conference;Divisão Norte-Americana;43;;;193;;;;2240;;;1;não
-1949;639;campo;Texas Conference;Southwestern Union Conference;Divisão Norte-Americana;58;;;414;;;;;;;0;não
+1949;639;campo;Texas Conference;Southwestern Union Conference;Divisão Norte-Americana;58;;;414;;;;5388;;;1;não
 1949;42;campo;Oklahoma Conference;Southwestern Union Conference;Divisão Norte-Americana;47;;;250;;;;3804;;;1;não
 1949;638;campo;Arkansas-Louisiana Conference;Southwestern Union Conference;Divisão Norte-Americana;37;;;258;;;;2831;;;1;não
 1949;44;uniao;Southwestern Union Conference;Southwestern Union Conference;Divisão Norte-Americana;220;;;1338;;;;16316;;;1;não
@@ -12545,7 +12545,7 @@
 1949;91;campo;Cape Conference;South African Union Conference;Divisão África Austral;27;;;208;;;;2132;;;1;não
 1949;141;uniao;South African Union Conference;South African Union Conference;Divisão África Austral;153;;;1065;;;;10287;;;1;não
 1949;480;uniao;Southeast African Union Mission;Southeast African Union Mission;Divisão África Austral;42;;;1456;;;;8348;;;1;não
-1949;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;7;;;38;;;;;;;0;não
+1949;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;7;;;38;;;;380;;;1;não
 1949;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;34;;;1508;;;;9617;;;1;não
 1949;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;5;;;11;;;;206;;;1;não
 1949;460;campo;Northern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;29;;;1033;;;;5432;;;1;não
@@ -12689,7 +12689,7 @@
 1950;1962;uniao;Canadian Union Conference;Canadian Union Conference;Divisão Norte-Americana;137;;;682;;;;11386;;;1;não
 1950;35;campo;Nebraska Conference;Central Union Conference;Divisão Norte-Americana;53;;;194;;;;4000;;;1;não
 1950;41;campo;Missouri Conference;Central Union Conference;Divisão Norte-Americana;55;;;209;;;;3599;;;1;não
-1950;40;campo;Kansas Conference;Central Union Conference;Divisão Norte-Americana;62;;;277;;;;;;;0;não
+1950;40;campo;Kansas Conference;Central Union Conference;Divisão Norte-Americana;62;;;277;;;;3326;;;1;não
 1950;39;campo;Colorado Conference;Central Union Conference;Divisão Norte-Americana;64;;;283;;;;5270;;;1;não
 1950;163;campo;Wyoming Conference;Central Union Conference;Divisão Norte-Americana;21;;;61;;;;906;;;1;não
 1950;782;campo;Central States Mission;Central Union Conference;Divisão Norte-Americana;17;;;110;;;;1152;;;1;não
@@ -12746,7 +12746,7 @@
 1950;77;campo;Iceland Mission;;Divisão Norte-Europeia;6;;;15;;;;324;;;1;não
 1950;790;campo;West Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;15;;;161;;;;2132;;;1;não
 1950;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;27;;;69;;;;1578;;;1;não
-1950;619;campo;North Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;32;;;100;;;;;;;0;não
+1950;619;campo;North Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;32;;;100;;;;1855;;;1;não
 1950;620;campo;Finland Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;15;;;17;;;;574;;;1;não
 1950;789;campo;East Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;22;;;190;;;;2022;;;1;não
 1950;648;uniao;East Nordic Union Conference;East Nordic Union Conference;Divisão Norte-Europeia;111;;;537;;;;8161;;;1;não
@@ -12842,7 +12842,7 @@
 1950;857;campo;Portuguese East African Mission;;Divisão Sul-Europeia;1;;;55;;;;291;;;1;não
 1950;167;campo;Greek Mission;;Divisão Sul-Europeia;5;;;7;;;;173;;;1;não
 1950;276;campo;Bulgarian Conference;;Divisão Sul-Europeia;39;;;200;;;;2051;;;1;não
-1950;844;campo;Luz Mission;Angola Union Mission;Divisão Sul-Europeia;1;;;67;;;;;;;0;não
+1950;844;campo;Luz Mission;Angola Union Mission;Divisão Sul-Europeia;1;;;67;;;;321;;;1;não
 1950;843;campo;Lucusse Mission;Angola Union Mission;Divisão Sul-Europeia;1;;;13;;;;57;;;1;não
 1950;842;campo;Cuale Mission;Angola Union Mission;Divisão Sul-Europeia;1;;;55;;;;179;;;1;não
 1950;841;campo;Bongo Mission;Angola Union Mission;Divisão Sul-Europeia;4;;;129;;;;1142;;;1;não
@@ -12898,10 +12898,10 @@
 1950;858;campo;China Division;;Divisão da China;285;;;;;;;21754;;;1;não
 1950;771;campo;Far Eastern Island Mission;;Divisão do Extremo Oriente;5;;;39;;;;148;;;1;não
 1950;787;campo;Dutch Mission;Indonesia Union Mission;Divisão do Extremo Oriente;3;;;103;;;;299;;;1;não
-1950;543;campo;Ambon Mission;Indonesia Union Mission;Divisão do Extremo Oriente;10;;;30;;;;;;;0;não
+1950;543;campo;Ambon Mission;Indonesia Union Mission;Divisão do Extremo Oriente;10;;;30;;;;352;;;1;não
 1950;831;campo;West New Guinea Mission;Indonesia Union Mission;Divisão do Extremo Oriente;1;;;19;;;;55;;;1;não
 1950;358;campo;West Java Mission;Indonesia Union Mission;Divisão do Extremo Oriente;11;;;133;;;;764;;;1;não
-1950;402;campo;South Sumatra Mission;Indonesia Union Mission;Divisão do Extremo Oriente;5;;;12;;;;;;;0;não
+1950;402;campo;South Sumatra Mission;Indonesia Union Mission;Divisão do Extremo Oriente;5;;;12;;;;243;;;1;não
 1950;610;campo;South Celebes Mission;Indonesia Union Mission;Divisão do Extremo Oriente;5;;;15;;;;170;;;1;não
 1950;356;campo;North Sumatra Mission;Indonesia Union Mission;Divisão do Extremo Oriente;58;;;173;;;;2013;;;1;não
 1950;542;campo;North Celebes Mission;Indonesia Union Mission;Divisão do Extremo Oriente;90;;;618;;;;4821;;;1;não
@@ -12957,7 +12957,7 @@
 1950;671;campo;Northern Ireland Mission;British Union Conference;Ligados à Associação Geral;2;;;13;;;;161;;;1;não
 1950;134;campo;Welsh Mission;British Union Conference;Ligados à Associação Geral;9;;;18;;;;467;;;1;não
 1950;131;campo;South England Conference;British Union Conference;Ligados à Associação Geral;48;;;226;;;;3663;;;1;não
-1950;133;campo;Scottish Mission;British Union Conference;Ligados à Associação Geral;5;;;20;;;;;;;0;não
+1950;133;campo;Scottish Mission;British Union Conference;Ligados à Associação Geral;5;;;20;;;;323;;;1;não
 1950;130;campo;North England Conference;British Union Conference;Ligados à Associação Geral;36;;;143;;;;2018;;;1;não
 1950;135;uniao;British Union Conference;British Union Conference;Ligados à Associação Geral;102;;;427;;;;6666;;;1;não
 1950;138;campo;Turkey Mission;Middle East Union Mission;Ligados à Associação Geral;1;;;4;;;;75;;;1;não
@@ -12967,12 +12967,12 @@
 1950;201;campo;Iran Mission;Middle East Union Mission;Ligados à Associação Geral;6;;;9;;;;218;;;1;não
 1950;136;campo;Egypt Mission;Middle East Union Mission;Ligados à Associação Geral;13;;;20;;;;548;;;1;não
 1950;753;uniao;Middle East Union Mission;Middle East Union Mission;Ligados à Associação Geral;33;;;72;;;;1350;;;1;não
-1950;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;10;;;189;;;;;;;0;não
-1950;316;campo;Sierra Leone Mission;West African Union Mission;Ligados à Associação Geral;17;;;99;;;;;;;0;não
+1950;781;campo;West Nigerian Mission;West African Union Mission;Ligados à Associação Geral;10;;;189;;;;1463;;;1;não
+1950;316;campo;Sierra Leone Mission;West African Union Mission;Ligados à Associação Geral;17;;;99;;;;549;;;1;não
 1950;680;campo;North Nigerian Mission;West African Union Mission;Ligados à Associação Geral;2;;;8;;;;151;;;1;não
 1950;547;campo;Liberian Mission;West African Union Mission;Ligados à Associação Geral;5;;;127;;;;393;;;1;não
 1950;780;campo;Ivory Coast Mission;West African Union Mission;Ligados à Associação Geral;;;;;;;;77;;;1;não
-1950;315;campo;Gold Coast Mission;West African Union Mission;Ligados à Associação Geral;30;;;1012;;;;;;;0;não
+1950;315;campo;Gold Coast Mission;West African Union Mission;Ligados à Associação Geral;30;;;1012;;;;3042;;;1;não
 1950;682;campo;East Nigerian Mission;West African Union Mission;Ligados à Associação Geral;27;;;315;;;;4159;;;1;não
 1950;752;uniao;West African Union Mission;West African Union Mission;Ligados à Associação Geral;91;;;1750;;;;9834;;;1;não
 1950;595;campo;U.S.S.R. (Estimated);;União Soviética;834;;;;;;;21611;;;1;não
@@ -13005,9 +13005,9 @@
 1951;816;campo;Greater Sydney Conference;Trans-Tasman Union Conference;Divisão Australasiana;28;;;121;;;;3182;;;1;não
 1951;448;campo;North New South Wales Conference;Trans-Tasman Union Conference;Divisão Australasiana;28;;;271;;;;3194;;;1;não
 1951;52;campo;North New Zealand Conference;Trans-Tasman Union Conference;Divisão Australasiana;27;;;214;;;;3070;;;1;não
-1951;53;campo;Queensland Conference;Trans-Tasman Union Conference;Divisão Australasiana;20;;;146;;;;;;;0;não
+1951;53;campo;Queensland Conference;Trans-Tasman Union Conference;Divisão Australasiana;20;;;146;;;;2113;;;1;não
 1951;165;campo;North Queensland Mission;Trans-Tasman Union Conference;Divisão Australasiana;10;;;52;;;;475;;;1;não
-1951;325;campo;South New Zealand Conference;Trans-Tasman Union Conference;Divisão Australasiana;14;;;81;;;;;;;0;não
+1951;325;campo;South New Zealand Conference;Trans-Tasman Union Conference;Divisão Australasiana;14;;;81;;;;1249;;;1;não
 1951;815;uniao;Trans-Tasman Union Conference;Trans-Tasman Union Conference;Divisão Australasiana;159;;;912;;;;13466;;;1;não
 1951;214;campo;West Saxonian Conference;East German Union Conference;Divisão Centro-Europeia;79;;;200;;;;3924;;;1;não
 1951;770;campo;Thuringian Conference;East German Union Conference;Divisão Centro-Europeia;48;;;130;;;;2408;;;1;não
@@ -13203,12 +13203,12 @@
 1951;502;campo;Amazon Mission;Inca Union Mission;Divisão Sul-Americana;12;;;75;;;;1131;;;1;não
 1951;207;campo;Bolivia Mission;Inca Union Mission;Divisão Sul-Americana;8;;;344;;;;3532;;;1;não
 1951;330;uniao;Inca Union Mission;Inca Union Mission;Divisão Sul-Americana;65;;;1586;;;;17183;;;1;não
-1951;501;campo;Lower Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;4;;;42;;;;;;;0;não
+1951;501;campo;Lower Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;4;;;42;;;;674;;;1;não
 1951;705;campo;North Coast Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;81;;;;553;;;1;não
-1951;737;campo;Central Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;62;;;;;;;0;não
+1951;737;campo;Central Amazon Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;62;;;;554;;;1;não
 1951;1975;uniao;North Brazil Union Mission;North Brazil Union Mission;Divisão Sul-Americana;14;;;185;;;;1781;;;1;não
 1951;468;campo;Goiano-Mineira Mission;South Brazil Union Conference;Divisão Sul-Americana;2;;;50;;;;515;;;1;não
-1951;447;campo;Mato Grosso Mission;South Brazil Union Conference;Divisão Sul-Americana;3;;;52;;;;;;;0;não
+1951;447;campo;Mato Grosso Mission;South Brazil Union Conference;Divisão Sul-Americana;3;;;52;;;;333;;;1;não
 1951;503;campo;Parana-Santa Catarina Conference;South Brazil Union Conference;Divisão Sul-Americana;20;;;554;;;;5149;;;1;não
 1951;187;campo;Sao Paulo Conference;South Brazil Union Conference;Divisão Sul-Americana;19;;;651;;;;7235;;;1;não
 1951;182;campo;Rio Grande do Sul Conference;South Brazil Union Conference;Divisão Sul-Americana;25;;;453;;;;4592;;;1;não
@@ -13218,8 +13218,8 @@
 1951;505;campo;Tenasserim Mission;Burma Union Mission;Divisão Sul-Asiática;6;;;37;;;;383;;;1;não
 1951;469;uniao;Burma Union Mission;Burma Union Mission;Divisão Sul-Asiática;22;;;150;;;;1661;;;1;não
 1951;840;campo;Southwest Ceylon Mission;Ceylon Union Mission;Divisão Sul-Asiática;7;;;70;;;;403;;;1;não
-1951;839;campo;Northern Ceylon Mission;Ceylon Union Mission;Divisão Sul-Asiática;1;;;1;;;;;;;0;não
-1951;838;campo;Central East Ceylon Mission;Ceylon Union Mission;Divisão Sul-Asiática;2;;;8;;;;;;;0;não
+1951;839;campo;Northern Ceylon Mission;Ceylon Union Mission;Divisão Sul-Asiática;1;;;1;;;;13;;;1;não
+1951;838;campo;Central East Ceylon Mission;Ceylon Union Mission;Divisão Sul-Asiática;2;;;8;;;;49;;;1;não
 1951;837;uniao;Ceylon Union Mission;Ceylon Union Mission;Divisão Sul-Asiática;10;;;79;;;;465;;;1;não
 1951;776;campo;Orissa Mission;Northeast India Union Mission;Divisão Sul-Asiática;1;;;14;;;;51;;;1;não
 1951;791;campo;North Central Mission;Northeast India Union Mission;Divisão Sul-Asiática;10;;;14;;;;333;;;1;não
@@ -13378,7 +13378,7 @@
 1951;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;35;;;541;;;;11051;;;1;não
 1951;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;4;;;28;;;;289;;;1;não
 1951;460;campo;Northern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;36;;;984;;;;5804;;;1;não
-1951;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;5;;;156;;;;;;;0;não
+1951;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;5;;;156;;;;658;;;1;não
 1951;712;campo;Barotseland Mission;Zambesi Union Mission;Divisão África Austral;7;;;92;;;;646;;;1;não
 1951;464;uniao;Zambesi Union Mission;Zambesi Union Mission;Divisão África Austral;87;;;1801;;;;18448;;;1;não
 1951;818;campo;Hong Kong-Macao Mission;South China Island Union Mission;Ligados à Associação Geral;5;;;72;;;;565;;;1;não
@@ -13472,7 +13472,7 @@
 1952;496;campo;Atlantic Colombia Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;19;;;246;;;;1853;;;1;não
 1952;524;uniao;Colombia-Venezuela Union Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;56;;;1025;;;;6165;;;1;não
 1952;873;campo;Western Mexican District;Mexican Union Mission;Divisão Interamericana;1;;;4;;;;57;;;1;não
-1952;527;campo;Southeast Mexican Mission;Mexican Union Mission;Divisão Interamericana;38;;;447;;;;;;;0;não
+1952;527;campo;Southeast Mexican Mission;Mexican Union Mission;Divisão Interamericana;38;;;447;;;;3913;;;1;não
 1952;758;campo;South Mexican Mission;Mexican Union Mission;Divisão Interamericana;42;;;476;;;;4139;;;1;não
 1952;494;campo;Pacific Mexican Mission;Mexican Union Mission;Divisão Interamericana;10;;;69;;;;842;;;1;não
 1952;491;campo;North Mexican Mission;Mexican Union Mission;Divisão Interamericana;34;;;144;;;;2904;;;1;não
@@ -13526,7 +13526,7 @@
 1952;124;campo;South Dakota Conference;Northern Union Conference;Divisão Norte-Americana;34;;;75;;;;1771;;;1;não
 1952;123;campo;North Dakota Conference;Northern Union Conference;Divisão Norte-Americana;56;;;104;;;;2510;;;1;não
 1952;34;campo;Minnesota Conference;Northern Union Conference;Divisão Norte-Americana;74;;;239;;;;4377;;;1;não
-1952;32;campo;Iowa Conference;Northern Union Conference;Divisão Norte-Americana;63;;;205;;;;;;;0;não
+1952;32;campo;Iowa Conference;Northern Union Conference;Divisão Norte-Americana;63;;;205;;;;3683;;;1;não
 1952;125;uniao;Northern Union Conference;Northern Union Conference;Divisão Norte-Americana;227;;;623;;;;12341;;;1;não
 1952;96;campo;Southern California Conference;Pacific Union Conference;Divisão Norte-Americana;62;;;828;;;;14833;;;1;não
 1952;321;campo;Southeastern California Conference;Pacific Union Conference;Divisão Norte-Americana;61;;;531;;;;11854;;;1;não
@@ -13588,11 +13588,11 @@
 1952;690;campo;East Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;28;;;57;;;;1980;;;1;não
 1952;649;uniao;West Nordic Union Conference;West Nordic Union Conference;Divisão Norte-Europeia;143;;;334;;;;8392;;;1;não
 1952;189;campo;Uruguay Mission;Austral Union Conference;Divisão Sul-Americana;14;;;155;;;;1840;;;1;não
-1952;836;campo;South Chile Conference;Austral Union Conference;Divisão Sul-Americana;23;;;223;;;;;;;0;não
+1952;836;campo;South Chile Conference;Austral Union Conference;Divisão Sul-Americana;23;;;223;;;;2591;;;1;não
 1952;188;campo;North Mission;Austral Union Conference;Divisão Sul-Americana;17;;;123;;;;1497;;;1;não
 1952;835;campo;Central North Chile Conference;Austral Union Conference;Divisão Sul-Americana;25;;;191;;;;2454;;;1;não
 1952;67;campo;Central Argentine Conference;Austral Union Conference;Divisão Sul-Americana;26;;;238;;;;3137;;;1;não
-1952;455;campo;Buenos Aires Conference;Austral Union Conference;Divisão Sul-Americana;20;;;269;;;;;;;0;não
+1952;455;campo;Buenos Aires Conference;Austral Union Conference;Divisão Sul-Americana;20;;;269;;;;2417;;;1;não
 1952;801;campo;Paraguay Mission;Austral Union Conference;Divisão Sul-Americana;6;;;23;;;;284;;;1;não
 1952;415;campo;Cuyo Mission;Austral Union Conference;Divisão Sul-Americana;7;;;77;;;;527;;;1;não
 1952;161;uniao;Austral Union Conference;Austral Union Conference;Divisão Sul-Americana;138;;;1299;;;;14747;;;1;não
@@ -13626,7 +13626,7 @@
 1952;866;campo;Himalayan Mission;Northeast India Union Mission;Divisão Sul-Asiática;1;;;;;;;10;;;1;não
 1952;507;campo;East Pakistan Mission;Northeast India Union Mission;Divisão Sul-Asiática;18;;;117;;;;618;;;1;não
 1952;874;campo;East India Mission;Northeast India Union Mission;Divisão Sul-Asiática;20;;;146;;;;989;;;1;não
-1952;714;campo;Assam Mission;Northeast India Union Mission;Divisão Sul-Asiática;10;;;129;;;;;;;0;não
+1952;714;campo;Assam Mission;Northeast India Union Mission;Divisão Sul-Asiática;10;;;129;;;;505;;;1;não
 1952;470;uniao;Northeast India Union Mission;Northeast India Union Mission;Divisão Sul-Asiática;49;;;392;;;;2122;;;1;não
 1952;878;campo;West Central Mission;Northwest India Union Mission;Divisão Sul-Asiática;10;;;54;;;;425;;;1;não
 1952;877;campo;Upper Ganges Mission;Northwest India Union Mission;Divisão Sul-Asiática;14;;;83;;;;616;;;1;não
@@ -13681,7 +13681,7 @@
 1952;311;campo;Mauritius Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;13;;;46;;;;899;;;1;não
 1952;853;campo;Lac Alaotra Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;5;;;;;;;70;;;1;não
 1952;852;campo;Diego-Suarez Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;;;;;6;;;1;não
-1952;851;campo;Antsirabe Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;11;;;33;;;;250;;;1;não
+1952;851;campo;Antsirabe Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;11;;;38;;;;250;;;1;não
 1952;854;campo;Majunga Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;7;;;16;;;;131;;;1;não
 1952;701;uniao;Indian Ocean Union Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;60;;;277;;;;2458;;;1;não
 1952;580;campo;South Italian Mission;Italian Union Mission;Divisão Sul-Europeia;23;;;96;;;;840;;;1;não
@@ -13850,7 +13850,7 @@
 1953;474;campo;Dominican Mission;Antillian Union Mission;Divisão Interamericana;26;;;278;;;;2430;;;1;não
 1953;465;uniao;Antillian Union Mission;Antillian Union Mission;Divisão Interamericana;180;;;2175;;;;20889;;;1;não
 1953;756;campo;West Jamaica Conference;British West Indies Union Mission;Divisão Interamericana;144;;;1490;;;;10497;;;1;não
-1953;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;19;;;55;;;;;;;0;não
+1953;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;19;;;55;;;;690;;;1;não
 1953;755;campo;East Jamaica Conference;British West Indies Union Mission;Divisão Interamericana;103;;;1040;;;;10317;;;1;não
 1953;757;uniao;British West Indies Union Mission;British West Indies Union Mission;Divisão Interamericana;266;;;2585;;;;21504;;;1;não
 1953;484;campo;British Guiana Mission;Caribbean Union Mission;Divisão Interamericana;41;;;284;;;;4244;;;1;não
@@ -13861,16 +13861,16 @@
 1953;525;uniao;Caribbean Union Mission;Caribbean Union Mission;Divisão Interamericana;219;;;1955;;;;20283;;;1;não
 1953;337;campo;Salvador Mission;Central American Union Mission;Divisão Interamericana;16;;;186;;;;1245;;;1;não
 1953;71;campo;Panama Conference;Central American Union Mission;Divisão Interamericana;39;;;189;;;;3254;;;1;não
-1953;557;campo;Nicaragua Mission;Central American Union Mission;Divisão Interamericana;12;;;160;;;;;;;0;não
+1953;557;campo;Nicaragua Mission;Central American Union Mission;Divisão Interamericana;12;;;160;;;;692;;;1;não
 1953;68;campo;Honduras Mission;Central American Union Mission;Divisão Interamericana;21;;;150;;;;1196;;;1;não
-1953;303;campo;Guatemala Mission;Central American Union Mission;Divisão Interamericana;16;;;158;;;;;;;0;não
-1953;556;campo;Costa Rica Mission;Central American Union Mission;Divisão Interamericana;19;;;82;;;;;;;0;não
-1953;616;campo;British Honduras Mission;Central American Union Mission;Divisão Interamericana;15;;;121;;;;;;;0;não
+1953;303;campo;Guatemala Mission;Central American Union Mission;Divisão Interamericana;16;;;158;;;;1833;;;1;não
+1953;556;campo;Costa Rica Mission;Central American Union Mission;Divisão Interamericana;19;;;82;;;;1287;;;1;não
+1953;616;campo;British Honduras Mission;Central American Union Mission;Divisão Interamericana;15;;;121;;;;636;;;1;não
 1953;522;uniao;Central American Union Mission;Central American Union Mission;Divisão Interamericana;138;;;1046;;;;10143;;;1;não
-1953;834;campo;West Venezuela Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;4;;;100;;;;;;;0;não
+1953;834;campo;West Venezuela Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;4;;;100;;;;554;;;1;não
 1953;497;campo;Upper Magdalena Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;11;;;346;;;;1708;;;1;não
 1953;617;campo;Pacific Colombia Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;10;;;132;;;;1444;;;1;não
-1953;833;campo;East Venezuela Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;8;;;91;;;;;;;0;não
+1953;833;campo;East Venezuela Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;8;;;91;;;;696;;;1;não
 1953;498;campo;Curacao Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;5;;;31;;;;497;;;1;não
 1953;496;campo;Atlantic Colombia Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;19;;;250;;;;2061;;;1;não
 1953;524;uniao;Colombia-Venezuela Union Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;57;;;950;;;;6960;;;1;não
@@ -13889,7 +13889,7 @@
 1953;92;campo;Bermuda Mission;Atlantic Union Conference;Divisão Norte-Americana;3;;;32;;;;622;;;1;não
 1953;12;uniao;Atlantic Union Conference;Atlantic Union Conference;Divisão Norte-Americana;221;;;1190;;;;19944;;;1;não
 1953;754;campo;St. Lawrence Mission;Canadian Union Conference;Divisão Norte-Americana;2;;;3;;;;51;;;1;não
-1953;28;campo;Ontario-Quebec Conference;Canadian Union Conference;Divisão Norte-Americana;39;;;183;;;;;;;0;não
+1953;28;campo;Ontario-Quebec Conference;Canadian Union Conference;Divisão Norte-Americana;39;;;183;;;;2723;;;1;não
 1953;6;campo;Newfoundland Mission;Canadian Union Conference;Divisão Norte-Americana;4;;;29;;;;355;;;1;não
 1953;3;campo;Maritime Conference;Canadian Union Conference;Divisão Norte-Americana;15;;;80;;;;957;;;1;não
 1953;197;campo;Manitoba-Saskatchewan Conference;Canadian Union Conference;Divisão Norte-Americana;30;;;127;;;;2201;;;1;não
@@ -13959,8 +13959,8 @@
 1953;130;campo;North England Conference;British Union Conference;Divisão Norte-Europeia;40;;;89;;;;2102;;;1;não
 1953;132;campo;Irish Mission;British Union Conference;Divisão Norte-Europeia;3;;;19;;;;215;;;1;não
 1953;135;uniao;British Union Conference;British Union Conference;Divisão Norte-Europeia;108;;;530;;;;7257;;;1;não
-1953;790;campo;West Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;16;;;172;;;;;;;0;não
-1953;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;26;;;45;;;;;;;0;não
+1953;790;campo;West Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;16;;;172;;;;2275;;;1;não
+1953;1966;campo;South Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;26;;;45;;;;1576;;;1;não
 1953;619;campo;North Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;33;;;47;;;;1765;;;1;não
 1953;620;campo;Finland Swedish Conference;East Nordic Union Conference;Divisão Norte-Europeia;15;;;40;;;;609;;;1;não
 1953;789;campo;East Finland Conference;East Nordic Union Conference;Divisão Norte-Europeia;23;;;211;;;;2265;;;1;não
@@ -13975,9 +13975,9 @@
 1953;709;campo;South Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;17;;;48;;;;1057;;;1;não
 1953;708;campo;North Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;20;;;73;;;;1183;;;1;não
 1953;710;uniao;Netherland Union Conference;Netherland Union Conference;Divisão Norte-Europeia;37;;;121;;;;2240;;;1;não
-1953;684;campo;West Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
-1953;425;campo;South Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
-1953;773;campo;East Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
+1953;684;campo;West Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
+1953;425;campo;South Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
+1953;773;campo;East Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
 1953;382;uniao;Polish Union Conference;Polish Union Conference;Divisão Norte-Europeia;81;;;;;;;3150;;;1;não
 1953;781;campo;West Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;10;;;215;;;;2099;;;1;não
 1953;316;campo;Sierra Leone Mission;West African Union Mission;Divisão Norte-Europeia;8;;;33;;;;704;;;1;não
@@ -13985,7 +13985,7 @@
 1953;547;campo;Liberian Mission;West African Union Mission;Divisão Norte-Europeia;7;;;59;;;;529;;;1;não
 1953;780;campo;Ivory Coast Mission;West African Union Mission;Divisão Norte-Europeia;2;;;8;;;;114;;;1;não
 1953;315;campo;Gold Coast Mission;West African Union Mission;Divisão Norte-Europeia;42;;;452;;;;4933;;;1;não
-1953;682;campo;East Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;30;;;675;;;;;;;0;não
+1953;682;campo;East Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;30;;;675;;;;6529;;;1;não
 1953;752;uniao;West African Union Mission;West African Union Mission;Divisão Norte-Europeia;102;;;1533;;;;15232;;;1;não
 1953;775;campo;West Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;14;;;85;;;;1363;;;1;não
 1953;691;campo;West Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;41;;;130;;;;1838;;;1;não
@@ -14064,11 +14064,11 @@
 1953;844;campo;Luz Mission;Angola Union Mission;Divisão Sul-Europeia;1;;;123;;;;638;;;1;não
 1953;482;uniao;Angola Union Mission;Angola Union Mission;Divisão Sul-Europeia;30;;;1215;;;;7263;;;1;não
 1953;1963;campo;Danube Conference;Austrian Union Conference;Divisão Sul-Europeia;22;;;126;;;;1493;;;1;não
-1953;804;campo;Alpine Conference;Austrian Union Conference;Divisão Sul-Europeia;19;;;54;;;;;;;0;não
+1953;804;campo;Alpine Conference;Austrian Union Conference;Divisão Sul-Europeia;19;;;54;;;;1118;;;1;não
 1953;794;uniao;Austrian Union Conference;Austrian Union Conference;Divisão Sul-Europeia;41;;;180;;;;2611;;;1;não
-1953;427;campo;Slovakian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;294;campo;Moravia-Silesian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;805;campo;Bohemian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1953;427;campo;Slovakian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;294;campo;Moravia-Silesian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;805;campo;Bohemian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1953;380;uniao;Czechoslovakian Union Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;114;;;400;;;;6474;;;1;não
 1953;824;campo;Southwest France Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;6;;;12;;;;203;;;1;não
 1953;574;campo;Southeast France Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;22;;;32;;;;994;;;1;não
@@ -14084,9 +14084,9 @@
 1953;869;campo;Bertoua Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;60;;;;293;;;1;não
 1953;847;campo;Batouri Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;24;;;;459;;;1;não
 1953;825;uniao;French Equatorial African Union Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;21;;;416;;;;3210;;;1;não
-1953;539;campo;West Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;538;campo;East Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;537;campo;Central Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1953;539;campo;West Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;538;campo;East Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;537;campo;Central Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1953;476;uniao;Hungarian Union Conference;Hungarian Union Conference;Divisão Sul-Europeia;155;;;115;;;;6827;;;1;não
 1953;856;campo;Tananarive Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;19;;;93;;;;733;;;1;não
 1953;855;campo;Tamatave Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;16;;;;99;;;1;não
@@ -14112,19 +14112,19 @@
 1953;698;campo;Azores Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;3;;;10;;;;108;;;1;não
 1953;723;campo;St. Thomas Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;1;;;24;;;;218;;;1;não
 1953;499;uniao;Portuguese Union Mission;Portuguese Union Mission;Divisão Sul-Europeia;23;;;213;;;;1912;;;1;não
-1953;588;campo;Muntenian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;731;campo;South Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;437;campo;Oltenia-Banat Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;257;campo;North Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;590;campo;North Moldavian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;591;campo;Dunarea Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1953;588;campo;Muntenian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;731;campo;South Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;437;campo;Oltenia-Banat Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;257;campo;North Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;590;campo;North Moldavian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;591;campo;Dunarea Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1953;381;uniao;Rumanian Union Conference;Rumanian Union Conference;Divisão Sul-Europeia;551;;;3000;;;;41140;;;1;não
 1953;110;campo;Leman Conference;Swiss Union Conference;Divisão Sul-Europeia;25;;;49;;;;1313;;;1;não
 1953;98;campo;German Swiss Conference;Swiss Union Conference;Divisão Sul-Europeia;34;;;66;;;;1909;;;1;não
 1953;592;uniao;Swiss Union Conference;Swiss Union Conference;Divisão Sul-Europeia;59;;;115;;;;3222;;;1;não
-1953;910;campo;West Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;909;campo;South Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1953;908;campo;North Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1953;910;campo;West Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;909;campo;South Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1953;908;campo;North Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1953;477;uniao;Yugoslavian Union Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;230;;;750;;;;7965;;;1;não
 1953;858;campo;China Division;;Divisão da China;278;;;;;;;21168;;;1;não
 1953;831;campo;West New Guinea Mission;;Divisão do Extremo Oriente;3;;;6;;;;96;;;1;não
@@ -14158,11 +14158,11 @@
 1953;551;campo;Southern Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;46;;;216;;;;1802;;;1;não
 1953;628;campo;South-Central Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;71;;;292;;;;3731;;;1;não
 1953;408;campo;Northern Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;72;;;284;;;;2926;;;1;não
-1953;799;campo;Northeast Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;37;;;140;;;;;;;0;não
+1953;799;campo;Northeast Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;37;;;140;;;;1923;;;1;não
 1953;726;campo;Mountain Province Mission;North Philippine Union Mission;Divisão do Extremo Oriente;5;;;115;;;;580;;;1;não
 1953;409;campo;Central Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;88;;;1156;;;;5831;;;1;não
 1953;861;uniao;North Philippine Union Mission;North Philippine Union Mission;Divisão do Extremo Oriente;320;;;2203;;;;16819;;;1;não
-1953;406;campo;West Visayan Mission;South Philippine Union Mission;Divisão do Extremo Oriente;116;;;685;;;;;;;0;não
+1953;406;campo;West Visayan Mission;South Philippine Union Mission;Divisão do Extremo Oriente;116;;;685;;;;9311;;;1;não
 1953;832;campo;Southern Mindanao Mission;South Philippine Union Mission;Divisão do Extremo Oriente;75;;;651;;;;4631;;;1;não
 1953;711;campo;Northern Mindanao Mission;South Philippine Union Mission;Divisão do Extremo Oriente;82;;;761;;;;6171;;;1;não
 1953;407;campo;East Visayan Mission;South Philippine Union Mission;Divisão do Extremo Oriente;79;;;708;;;;7321;;;1;não
@@ -14172,19 +14172,19 @@
 1953;137;campo;Lebanon-Syria Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;8;;;73;;;;476;;;1;não
 1953;534;campo;Jordan Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;3;;;24;;;;110;;;1;não
 1953;435;campo;Iraq Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;3;;;20;;;;159;;;1;não
-1953;898;campo;Cyprus Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;;;;2;;;;31;;;1;não
+1953;898;campo;Cyprus Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;1;;;2;;;;31;;;1;não
 1953;863;uniao;East Mediterranean Union Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;16;;;121;;;;847;;;1;não
 1953;899;campo;Sudan Mission;Nile Union Mission;Divisão do Oriente Médio;1;;;1;;;;3;;;1;não
 1953;136;campo;Egypt Mission;Nile Union Mission;Divisão do Oriente Médio;14;;;233;;;;733;;;1;não
 1953;864;uniao;Nile Union Mission;Nile Union Mission;Divisão do Oriente Médio;15;;;234;;;;736;;;1;não
-1953;822;campo;Ruanda-Urundi Mission;Congo Union Mission;Divisão África Austral;167;;;9959;;;;;;;0;não
-1953;821;campo;Congo Mission;Congo Union Mission;Divisão África Austral;23;;;622;;;;;;;0;não
+1953;822;campo;Ruanda-Urundi Mission;Congo Union Mission;Divisão África Austral;167;;;9959;;;;28147;;;1;não
+1953;821;campo;Congo Mission;Congo Union Mission;Divisão África Austral;23;;;622;;;;3289;;;1;não
 1953;481;uniao;Congo Union Mission;Congo Union Mission;Divisão África Austral;190;;;10581;;;;31436;;;1;não
 1953;563;campo;Uganda Mission;East African Union Mission;Divisão África Austral;16;;;387;;;;2414;;;1;não
-1953;652;campo;Tanganyika Mission;East African Union Mission;Divisão África Austral;33;;;1207;;;;;;;0;não
+1953;652;campo;Tanganyika Mission;East African Union Mission;Divisão África Austral;33;;;1207;;;;8887;;;1;não
 1953;902;campo;South Kenya Mission;East African Union Mission;Divisão África Austral;31;;;1073;;;;9100;;;1;não
 1953;901;campo;Kenya Lake Mission;East African Union Mission;Divisão África Austral;84;;;1876;;;;13513;;;1;não
-1953;900;campo;Central Kenya Mission;East African Union Mission;Divisão África Austral;19;;;247;;;;;;;0;não
+1953;900;campo;Central Kenya Mission;East African Union Mission;Divisão África Austral;19;;;247;;;;1326;;;1;não
 1953;529;uniao;East African Union Mission;East African Union Mission;Divisão África Austral;183;;;4790;;;;35240;;;1;não
 1953;336;campo;South Bantu Mission;South African Union Conference;Divisão África Austral;21;;;319;;;;1992;;;1;não
 1953;479;campo;North Bantu Mission;South African Union Conference;Divisão África Austral;51;;;622;;;;3983;;;1;não
@@ -14194,12 +14194,12 @@
 1953;903;campo;South African Union Conference (igrejas ligadas à união);South African Union Conference;Divisão África Austral;;;;;;;;73;;;1;não
 1953;141;uniao;South African Union Conference;South African Union Conference;Divisão África Austral;178;;;1688;;;;13758;;;1;não
 1953;480;uniao;Southeast African Union Mission;Southeast African Union Mission;Divisão África Austral;69;;;2056;;;;12666;;;1;não
-1953;712;campo;Barotseland Mission;Zambesi Union Mission;Divisão África Austral;8;;;179;;;;;;;0;não
-1953;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;5;;;21;;;;;;;0;não
+1953;712;campo;Barotseland Mission;Zambesi Union Mission;Divisão África Austral;8;;;179;;;;885;;;1;não
+1953;608;campo;Rhodesia-Bechuanaland Conference;Zambesi Union Mission;Divisão África Austral;5;;;21;;;;330;;;1;não
 1953;460;campo;Northern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;36;;;835;;;;6922;;;1;não
-1953;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;5;;;197;;;;;;;0;não
+1953;457;campo;Bechuanaland Mission;Zambesi Union Mission;Divisão África Austral;5;;;197;;;;981;;;1;não
 1953;904;campo;Zambesi Union Mission (igrejas ligadas à união);Zambesi Union Mission;Divisão África Austral;;;;;;;;21;;;1;não
-1953;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;36;;;1463;;;;;;;0;não
+1953;459;campo;Southern Rhodesia Mission;Zambesi Union Mission;Divisão África Austral;36;;;1463;;;;13335;;;1;não
 1953;464;uniao;Zambesi Union Mission;Zambesi Union Mission;Divisão África Austral;90;;;2695;;;;22474;;;1;não
 1953;827;campo;Israel Mission;;Ligados à Associação Geral;1;;;;;;;32;;;1;não
 1953;796;campo;Taiwan Mission;South China Island Union Mission;Ligados à Associação Geral;14;;;159;;;;450;;;1;não
@@ -14225,21 +14225,21 @@
 1954;809;campo;Gilbert and Ellice Islands Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;26;;;;88;;;1;não
 1954;859;campo;East Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;18;;;55;;;;465;;;1;não
 1954;808;uniao;Central Pacific Union Mission;Central Pacific Union Mission;Divisão Australasiana;87;;;548;;;;4279;;;1;não
-1954;895;campo;Western Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;;;;;;;;0;não
+1954;895;campo;Western Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;;;;;54;;;1;não
 1954;894;campo;Western Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;14;;;;78;;;1;não
-1954;893;campo;Sepik Mission;Coral Sea Union Mission;Divisão Australasiana;2;;;163;;;;;;;0;não
+1954;893;campo;Sepik Mission;Coral Sea Union Mission;Divisão Australasiana;2;;;163;;;;566;;;1;não
 1954;911;campo;Papuan Gulf Mission;Coral Sea Union Mission;Divisão Australasiana;7;;;160;;;;953;;;1;não
-1954;892;campo;Morobe Mission;Coral Sea Union Mission;Divisão Australasiana;2;;;;;;;;;;0;não
+1954;892;campo;Morobe Mission;Coral Sea Union Mission;Divisão Australasiana;2;;;;;;;69;;;1;não
 1954;891;campo;Madang Mission;Coral Sea Union Mission;Divisão Australasiana;4;;;37;;;;101;;;1;não
 1954;890;campo;Eastern Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;;;;;;;;29;;;1;não
-1954;889;campo;Eastern Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;7;;;98;;;;;;;0;não
+1954;889;campo;Eastern Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;7;;;98;;;;860;;;1;não
 1954;795;campo;Central Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;15;;;334;;;;1449;;;1;não
 1954;811;uniao;Coral Sea Union Mission;Coral Sea Union Mission;Divisão Australasiana;39;;;806;;;;4159;;;1;não
-1954;55;campo;West Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;27;;;;;;;2032;;;1;não
+1954;55;campo;West Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;27;;;68;;;;2032;;;1;não
 1954;327;campo;Victorian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;40;;;249;;;;3694;;;1;não
 1954;326;campo;Tasmanian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;15;;;;;;;990;;;1;não
 1954;814;campo;South New South Wales Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;25;;;86;;;;1150;;;1;não
-1954;54;campo;South Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;25;;;74;;;;1620;;;1;não
+1954;54;campo;South Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;25;;;;;;;1620;;;1;não
 1954;813;uniao;Trans-Commonwealth Union Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;132;;;531;;;;9486;;;1;não
 1954;816;campo;Greater Sydney Conference;Trans-Tasman Union Conference;Divisão Australasiana;32;;;170;;;;3439;;;1;não
 1954;149;campo;Norfolk Island Mission;Trans-Tasman Union Conference;Divisão Australasiana;1;;;;;;;40;;;1;não
@@ -14267,7 +14267,7 @@
 1954;420;campo;Baden Conference;South German Union Conference;Divisão Centro-Europeia;32;;;67;;;;1721;;;1;não
 1954;296;uniao;South German Union Conference;South German Union Conference;Divisão Centro-Europeia;235;;;398;;;;11376;;;1;não
 1954;101;campo;Hessia-Westphalian Conference;West German Union Conference;Divisão Centro-Europeia;58;;;125;;;;2893;;;1;não
-1954;239;campo;Hansa Conference;West German Union Conference;Divisão Centro-Europeia;41;;;76;;;;;;;0;não
+1954;239;campo;Hansa Conference;West German Union Conference;Divisão Centro-Europeia;41;;;76;;;;2534;;;1;não
 1954;199;campo;North Hanover Conference;West German Union Conference;Divisão Centro-Europeia;44;;;73;;;;2000;;;1;não
 1954;151;campo;Rhenish Conference;West German Union Conference;Divisão Centro-Europeia;59;;;135;;;;3664;;;1;não
 1954;663;campo;South Hanover Conference;West German Union Conference;Divisão Centro-Europeia;45;;;76;;;;1802;;;1;não
@@ -14277,7 +14277,7 @@
 1954;114;campo;Puerto Rico Conference;Antillian Union Mission;Divisão Interamericana;50;;;473;;;;3761;;;1;não
 1954;174;campo;Haitian Mission;Antillian Union Mission;Divisão Interamericana;39;;;963;;;;11526;;;1;não
 1954;734;campo;East Cuba Conference;Antillian Union Mission;Divisão Interamericana;36;;;347;;;;2533;;;1;não
-1954;474;campo;Dominican Mission;Antillian Union Mission;Divisão Interamericana;27;;;267;;;;;;;0;não
+1954;474;campo;Dominican Mission;Antillian Union Mission;Divisão Interamericana;27;;;267;;;;2646;;;1;não
 1954;465;uniao;Antillian Union Mission;Antillian Union Mission;Divisão Interamericana;188;;;2313;;;;22651;;;1;não
 1954;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;23;;;98;;;;785;;;1;não
 1954;555;campo;Cayman Islands Mission;British West Indies Union Mission;Divisão Interamericana;5;;;;;;;210;;;1;não
@@ -14312,13 +14312,13 @@
 1954;493;campo;Inter-Oceanic Mission;Mexican Union Mission;Divisão Interamericana;35;;;322;;;;3555;;;1;não
 1954;490;campo;Central Mexican Mission;Mexican Union Mission;Divisão Interamericana;11;;;53;;;;1271;;;1;não
 1954;466;uniao;Mexican Union Mission;Mexican Union Mission;Divisão Interamericana;183;;;1664;;;;17855;;;1;não
-1954;146;campo;Southern New England Conference;Atlantic Union Conference;Divisão Norte-Americana;55;;;267;;;;;;;0;não
+1954;146;campo;Southern New England Conference;Atlantic Union Conference;Divisão Norte-Americana;55;;;267;;;;5035;;;1;não
 1954;461;campo;Northern New England Conference;Atlantic Union Conference;Divisão Norte-Americana;47;;;136;;;;2629;;;1;não
-1954;5;campo;New York Conference;Atlantic Union Conference;Divisão Norte-Americana;56;;;215;;;;3980;;;1;não
+1954;5;campo;New York Conference;Atlantic Union Conference;Divisão Norte-Americana;56;;;215;;;;3986;;;1;não
 1954;115;campo;Greater New York Conference;Atlantic Union Conference;Divisão Norte-Americana;41;;;277;;;;3989;;;1;não
-1954;92;campo;Bermuda Mission;Atlantic Union Conference;Divisão Norte-Americana;3;;;76;;;;;;;0;não
+1954;92;campo;Bermuda Mission;Atlantic Union Conference;Divisão Norte-Americana;3;;;76;;;;673;;;1;não
 1954;759;campo;Northeastern Conference;Atlantic Union Conference;Divisão Norte-Americana;21;;;205;;;;4049;;;1;não
-1954;12;uniao;Atlantic Union Conference;Atlantic Union Conference;Divisão Norte-Americana;153;;;1176;;;;;;;0;não
+1954;12;uniao;Atlantic Union Conference;Atlantic Union Conference;Divisão Norte-Americana;223;;;1176;;;;20361;;;1;não
 1954;754;campo;St. Lawrence Mission;Canadian Union Conference;Divisão Norte-Americana;2;;;12;;;;67;;;1;não
 1954;28;campo;Ontario-Quebec Conference;Canadian Union Conference;Divisão Norte-Americana;39;;;202;;;;2801;;;1;não
 1954;6;campo;Newfoundland Mission;Canadian Union Conference;Divisão Norte-Americana;4;;;11;;;;329;;;1;não
@@ -14432,7 +14432,7 @@
 1954;415;campo;Cuyo Mission;Austral Union Conference;Divisão Sul-Americana;7;;;35;;;;570;;;1;não
 1954;835;campo;Central North Chile Conference;Austral Union Conference;Divisão Sul-Americana;29;;;250;;;;2801;;;1;não
 1954;67;campo;Central Argentine Conference;Austral Union Conference;Divisão Sul-Americana;26;;;197;;;;3265;;;1;não
-1954;455;campo;Buenos Aires Conference;Austral Union Conference;Divisão Sul-Americana;20;;;211;;;;;;;0;não
+1954;455;campo;Buenos Aires Conference;Austral Union Conference;Divisão Sul-Americana;20;;;211;;;;2738;;;1;não
 1954;161;uniao;Austral Union Conference;Austral Union Conference;Divisão Sul-Americana;147;;;1265;;;;16335;;;1;não
 1954;802;campo;Rio San Francisco Mission;East Brazil Union Mission;Divisão Sul-Americana;4;;;89;;;;518;;;1;não
 1954;418;campo;Rio-Minas Gerais Conference;East Brazil Union Mission;Divisão Sul-Americana;18;;;258;;;;4005;;;1;não
@@ -14451,9 +14451,9 @@
 1954;705;campo;North Coast Mission;North Brazil Union Mission;Divisão Sul-Americana;5;;;136;;;;858;;;1;não
 1954;1975;uniao;North Brazil Union Mission;North Brazil Union Mission;Divisão Sul-Americana;20;;;364;;;;2590;;;1;não
 1954;447;campo;Mato Grosso Mission;South Brazil Union Conference;Divisão Sul-Americana;3;;;85;;;;529;;;1;não
-1954;187;campo;Sao Paulo Conference;South Brazil Union Conference;Divisão Sul-Americana;22;;;855;;;;;;;0;não
-1954;182;campo;Rio Grande do Sul Conference;South Brazil Union Conference;Divisão Sul-Americana;30;;;281;;;;;;;0;não
-1954;503;campo;Parana-Santa Catarina Conference;South Brazil Union Conference;Divisão Sul-Americana;29;;;522;;;;;;;0;não
+1954;187;campo;Sao Paulo Conference;South Brazil Union Conference;Divisão Sul-Americana;22;;;855;;;;9095;;;1;não
+1954;182;campo;Rio Grande do Sul Conference;South Brazil Union Conference;Divisão Sul-Americana;30;;;281;;;;5219;;;1;não
+1954;503;campo;Parana-Santa Catarina Conference;South Brazil Union Conference;Divisão Sul-Americana;29;;;522;;;;6711;;;1;não
 1954;468;campo;Goiano-Mineira Mission;South Brazil Union Conference;Divisão Sul-Americana;2;;;174;;;;740;;;1;não
 1954;246;uniao;South Brazil Union Conference;South Brazil Union Conference;Divisão Sul-Americana;86;;;1917;;;;22294;;;1;não
 1954;505;campo;Tenasserim Mission;Burma Union Mission;Divisão Sul-Asiática;7;;;23;;;;473;;;1;não
@@ -14497,9 +14497,9 @@
 1954;804;campo;Alpine Conference;Austrian Union Conference;Divisão Sul-Europeia;19;;;68;;;;1144;;;1;não
 1954;1963;campo;Danube Conference;Austrian Union Conference;Divisão Sul-Europeia;21;;;64;;;;1492;;;1;não
 1954;794;uniao;Austrian Union Conference;Austrian Union Conference;Divisão Sul-Europeia;40;;;132;;;;2636;;;1;não
-1954;427;campo;Slovakian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;294;campo;Moravia-Silesian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;805;campo;Bohemian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1954;427;campo;Slovakian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;294;campo;Moravia-Silesian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;805;campo;Bohemian Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1954;380;uniao;Czechoslovakian Union Conference;Czechoslovakian Union Conference;Divisão Sul-Europeia;114;;;300;;;;6524;;;1;não
 1954;824;campo;Southwest France Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;7;;;16;;;;218;;;1;não
 1954;574;campo;Southeast France Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;22;;;71;;;;998;;;1;não
@@ -14507,17 +14507,17 @@
 1954;377;campo;East France Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;18;;;30;;;;516;;;1;não
 1954;157;campo;Belgian Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;14;;;74;;;;928;;;1;não
 1954;575;uniao;Franco-Belgian Union Conference;Franco-Belgian Union Conference;Divisão Sul-Europeia;79;;;261;;;;3918;;;1;não
-1954;907;campo;Yaounde Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;4;;;;;;;0;não
+1954;907;campo;Yaounde Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;4;;;;108;;;1;não
 1954;850;campo;Sangmelima Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;4;;;71;;;;450;;;1;não
-1954;849;campo;Nanga-Eboko Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;6;;;373;;;;;;;0;não
+1954;849;campo;Nanga-Eboko Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;6;;;373;;;;1783;;;1;não
 1954;630;campo;Maroua Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;26;;;;307;;;1;não
 1954;869;campo;Bertoua Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;59;;;;347;;;1;não
 1954;847;campo;Batouri Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;119;;;;576;;;1;não
-1954;848;campo;Kribi Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;51;;;;;;;0;não
+1954;848;campo;Kribi Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;51;;;;326;;;1;não
 1954;825;uniao;French Equatorial African Union Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;22;;;703;;;;3897;;;1;não
-1954;539;campo;West Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;538;campo;East Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;537;campo;Central Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1954;539;campo;West Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;538;campo;East Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;537;campo;Central Hungarian Conference;Hungarian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1954;476;uniao;Hungarian Union Conference;Hungarian Union Conference;Divisão Sul-Europeia;155;;;;;;;6827;;;1;não
 1954;856;campo;Tananarive Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;25;;;44;;;;885;;;1;não
 1954;855;campo;Tamatave Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;;;;;89;;;1;não
@@ -14525,8 +14525,8 @@
 1954;700;campo;Reunion Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;7;;;118;;;;311;;;1;não
 1954;311;campo;Mauritius Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;18;;;12;;;;951;;;1;não
 1954;854;campo;Majunga Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;9;;;18;;;;165;;;1;não
-1954;852;campo;Diego-Suarez Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;;;;;;;;0;não
-1954;851;campo;Antsirabe Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;10;;;28;;;;;;;0;não
+1954;852;campo;Diego-Suarez Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;;;;;6;;;1;não
+1954;851;campo;Antsirabe Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;10;;;28;;;;298;;;1;não
 1954;701;uniao;Indian Ocean Union Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;72;;;225;;;;2782;;;1;não
 1954;580;campo;South Italian Mission;Italian Union Mission;Divisão Sul-Europeia;27;;;79;;;;904;;;1;não
 1954;579;campo;North Italian Mission;Italian Union Mission;Divisão Sul-Europeia;15;;;34;;;;614;;;1;não
@@ -14534,7 +14534,7 @@
 1954;581;uniao;Italian Union Mission;Italian Union Mission;Divisão Sul-Europeia;54;;;146;;;;2113;;;1;não
 1954;706;campo;Tunisian Mission;North African Union Mission;Divisão Sul-Europeia;3;;;3;;;;76;;;1;não
 1954;586;campo;Moroccan Mission;North African Union Mission;Divisão Sul-Europeia;4;;;21;;;;170;;;1;não
-1954;156;campo;Algerian Mission;North African Union Mission;Divisão Sul-Europeia;12;;;50;;;;;;;0;não
+1954;156;campo;Algerian Mission;North African Union Mission;Divisão Sul-Europeia;12;;;50;;;;540;;;1;não
 1954;587;uniao;North African Union Mission;North African Union Mission;Divisão Sul-Europeia;19;;;74;;;;786;;;1;não
 1954;698;campo;Azores Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;3;;;12;;;;117;;;1;não
 1954;702;campo;Cape Verde Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;4;;;20;;;;229;;;1;não
@@ -14542,19 +14542,19 @@
 1954;723;campo;St. Thomas Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;1;;;10;;;;218;;;1;não
 1954;158;campo;Portuguese Conference;Portuguese Union Mission;Divisão Sul-Europeia;15;;;124;;;;1327;;;1;não
 1954;499;uniao;Portuguese Union Mission;Portuguese Union Mission;Divisão Sul-Europeia;24;;;182;;;;2014;;;1;não
-1954;731;campo;South Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;437;campo;Oltenia-Banat Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;257;campo;North Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;590;campo;North Moldavian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;588;campo;Muntenian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;591;campo;Dunarea Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1954;731;campo;South Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;437;campo;Oltenia-Banat Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;257;campo;North Transylvanian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;590;campo;North Moldavian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;588;campo;Muntenian Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;591;campo;Dunarea Conference;Rumanian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1954;381;uniao;Rumanian Union Conference;Rumanian Union Conference;Divisão Sul-Europeia;551;;;2500;;;;41290;;;1;não
 1954;98;campo;German Swiss Conference;Swiss Union Conference;Divisão Sul-Europeia;34;;;92;;;;1924;;;1;não
 1954;110;campo;Leman Conference;Swiss Union Conference;Divisão Sul-Europeia;25;;;75;;;;1364;;;1;não
 1954;592;uniao;Swiss Union Conference;Swiss Union Conference;Divisão Sul-Europeia;59;;;167;;;;3288;;;1;não
-1954;910;campo;West Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;909;campo;South Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
-1954;908;campo;North Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;0;não
+1954;910;campo;West Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;909;campo;South Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
+1954;908;campo;North Yugoslavian Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;;;;;;;;;;;1;não
 1954;477;uniao;Yugoslavian Union Conference;Yugoslavian Union Conference;Divisão Sul-Europeia;230;;;400;;;;7658;;;1;não
 1954;858;campo;China Division;;Divisão da China;278;;;;;;;21168;;;1;não
 1954;831;campo;West New Guinea Mission;;Divisão do Extremo Oriente;3;;;5;;;;101;;;1;não
@@ -14608,7 +14608,7 @@
 1954;898;campo;Cyprus Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;1;;;;;;;27;;;1;não
 1954;863;uniao;East Mediterranean Union Mission;East Mediterranean Union Mission;Divisão do Oriente Médio;16;;;85;;;;902;;;1;não
 1954;899;campo;Sudan Mission;Nile Union Mission;Divisão do Oriente Médio;1;;;1;;;;4;;;1;não
-1954;136;campo;Egypt Mission;Nile Union Mission;Divisão do Oriente Médio;16;;;58;;;;;;;0;não
+1954;136;campo;Egypt Mission;Nile Union Mission;Divisão do Oriente Médio;16;;;58;;;;788;;;1;não
 1954;864;uniao;Nile Union Mission;Nile Union Mission;Divisão do Oriente Médio;17;;;59;;;;792;;;1;não
 1954;916;campo;South Congo Mission;Congo Union Mission;Divisão África Austral;14;;;418;;;;2143;;;1;não
 1954;822;campo;Ruanda-Urundi Mission;Congo Union Mission;Divisão África Austral;164;;;5192;;;;23173;;;1;não
@@ -14665,7 +14665,7 @@
 1955;891;campo;Madang Mission;Coral Sea Union Mission;Divisão Australasiana;9;;;96;;;;197;;;1;não
 1955;890;campo;Eastern Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;29;;;;58;;;1;não
 1955;889;campo;Eastern Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;8;;;122;;;;932;;;1;não
-1955;795;campo;Central Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;20;;;332;;;;;;;0;não
+1955;795;campo;Central Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;20;;;332;;;;1738;;;1;não
 1955;811;uniao;Coral Sea Union Mission;Coral Sea Union Mission;Divisão Australasiana;57;;;912;;;;4911;;;1;não
 1955;814;campo;South New South Wales Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;27;;;97;;;;1208;;;1;não
 1955;54;campo;South Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;26;;;110;;;;1694;;;1;não
@@ -14691,11 +14691,11 @@
 1955;922;campo;Berlin East Conference;East German Union Conference;Divisão Centro-Europeia;52;;;104;;;;2302;;;1;não
 1955;535;campo;March Lusatian Conference;East German Union Conference;Divisão Centro-Europeia;37;;;48;;;;1519;;;1;não
 1955;235;uniao;East German Union Conference;East German Union Conference;Divisão Centro-Europeia;387;;;643;;;;18819;;;1;não
-1955;374;campo;South Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;58;;;98;;;;;;;0;não
-1955;1965;campo;North Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;45;;;59;;;;;;;0;não
+1955;374;campo;South Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;58;;;98;;;;2743;;;1;não
+1955;1965;campo;North Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;45;;;59;;;;1936;;;1;não
 1955;421;campo;Central Rhenish Conference;South German Union Conference;Divisão Centro-Europeia;49;;;70;;;;2244;;;1;não
-1955;420;campo;Baden Conference;South German Union Conference;Divisão Centro-Europeia;33;;;57;;;;;;;0;não
-1955;292;campo;Wurtemberg Conference;South German Union Conference;Divisão Centro-Europeia;50;;;93;;;;;;;0;não
+1955;420;campo;Baden Conference;South German Union Conference;Divisão Centro-Europeia;33;;;57;;;;1748;;;1;não
+1955;292;campo;Wurtemberg Conference;South German Union Conference;Divisão Centro-Europeia;50;;;93;;;;2495;;;1;não
 1955;546;campo;Marienhoehe Seminary;South German Union Conference;Divisão Centro-Europeia;1;;;19;;;;242;;;1;não
 1955;296;uniao;South German Union Conference;South German Union Conference;Divisão Centro-Europeia;236;;;396;;;;11408;;;1;não
 1955;239;campo;Hansa Conference;West German Union Conference;Divisão Centro-Europeia;40;;;69;;;;2506;;;1;não
@@ -14739,8 +14739,8 @@
 1955;926;campo;Colombian Islands Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;4;;;;;;;164;;;1;não
 1955;524;uniao;Colombia-Venezuela Union Mission;Colombia-Venezuela Union Mission;Divisão Interamericana;68;;;1341;;;;8617;;;1;não
 1955;527;campo;Southeast Mexican Mission;Mexican Union Mission;Divisão Interamericana;37;;;306;;;;4469;;;1;não
-1955;758;campo;South Mexican Mission;Mexican Union Mission;Divisão Interamericana;52;;;615;;;;;;;0;não
-1955;494;campo;Pacific Mexican Mission;Mexican Union Mission;Divisão Interamericana;12;;;81;;;;;;;0;não
+1955;758;campo;South Mexican Mission;Mexican Union Mission;Divisão Interamericana;52;;;615;;;;5830;;;1;não
+1955;494;campo;Pacific Mexican Mission;Mexican Union Mission;Divisão Interamericana;12;;;81;;;;1197;;;1;não
 1955;491;campo;North Mexican Mission;Mexican Union Mission;Divisão Interamericana;34;;;207;;;;2490;;;1;não
 1955;493;campo;Inter-Oceanic Mission;Mexican Union Mission;Divisão Interamericana;37;;;338;;;;3855;;;1;não
 1955;490;campo;Central Mexican Mission;Mexican Union Mission;Divisão Interamericana;11;;;168;;;;1295;;;1;não
@@ -14755,16 +14755,16 @@
 1955;754;campo;St. Lawrence Mission;Canadian Union Conference;Divisão Norte-Americana;2;;;1;;;;61;;;1;não
 1955;28;campo;Ontario-Quebec Conference;Canadian Union Conference;Divisão Norte-Americana;40;;;230;;;;2926;;;1;não
 1955;6;campo;Newfoundland Mission;Canadian Union Conference;Divisão Norte-Americana;5;;;31;;;;320;;;1;não
-1955;3;campo;Maritime Conference;Canadian Union Conference;Divisão Norte-Americana;16;;;31;;;;;;;0;não
+1955;3;campo;Maritime Conference;Canadian Union Conference;Divisão Norte-Americana;16;;;31;;;;930;;;1;não
 1955;197;campo;Manitoba-Saskatchewan Conference;Canadian Union Conference;Divisão Norte-Americana;29;;;142;;;;2421;;;1;não
 1955;148;campo;Alberta Conference;Canadian Union Conference;Divisão Norte-Americana;31;;;198;;;;2924;;;1;não
-1955;127;campo;British Columbia Conference;Canadian Union Conference;Divisão Norte-Americana;31;;;236;;;;;;;0;não
+1955;127;campo;British Columbia Conference;Canadian Union Conference;Divisão Norte-Americana;31;;;236;;;;3588;;;1;não
 1955;1962;uniao;Canadian Union Conference;Canadian Union Conference;Divisão Norte-Americana;154;;;869;;;;13170;;;1;não
-1955;35;campo;Nebraska Conference;Central Union Conference;Divisão Norte-Americana;59;;;214;;;;;;;0;não
+1955;35;campo;Nebraska Conference;Central Union Conference;Divisão Norte-Americana;59;;;214;;;;4883;;;1;não
 1955;41;campo;Missouri Conference;Central Union Conference;Divisão Norte-Americana;56;;;269;;;;4157;;;1;não
 1955;40;campo;Kansas Conference;Central Union Conference;Divisão Norte-Americana;57;;;204;;;;3720;;;1;não
 1955;39;campo;Colorado Conference;Central Union Conference;Divisão Norte-Americana;65;;;352;;;;6414;;;1;não
-1955;782;campo;Central States Conference;Central Union Conference;Divisão Norte-Americana;18;;;180;;;;;;;0;não
+1955;782;campo;Central States Conference;Central Union Conference;Divisão Norte-Americana;18;;;180;;;;1762;;;1;não
 1955;163;campo;Wyoming Conference;Central Union Conference;Divisão Norte-Americana;23;;;76;;;;1307;;;1;não
 1955;126;uniao;Central Union Conference;Central Union Conference;Divisão Norte-Americana;278;;;1295;;;;22243;;;1;não
 1955;760;campo;Allegheny Conference;Columbia Union Conference;Divisão Norte-Americana;56;;;518;;;;6272;;;1;não
@@ -14807,7 +14807,7 @@
 1955;636;campo;Georgia-Cumberland Conference;Southern Union Conference;Divisão Norte-Americana;65;;;388;;;;5922;;;1;não
 1955;20;campo;Florida Conference;Southern Union Conference;Divisão Norte-Americana;56;;;692;;;;7511;;;1;não
 1955;373;campo;Carolina Conference;Southern Union Conference;Divisão Norte-Americana;49;;;328;;;;4006;;;1;não
-1955;635;campo;Alabama-Mississippi Conference;Southern Union Conference;Divisão Norte-Americana;43;;;469;;;;;;;0;não
+1955;635;campo;Alabama-Mississippi Conference;Southern Union Conference;Divisão Norte-Americana;43;;;469;;;;3335;;;1;não
 1955;765;campo;South Atlantic Conference;Southern Union Conference;Divisão Norte-Americana;71;;;540;;;;6266;;;1;não
 1955;22;uniao;Southern Union Conference;Southern Union Conference;Divisão Norte-Americana;399;;;3100;;;;36805;;;1;não
 1955;340;campo;Texico Conference;Southwestern Union Conference;Divisão Norte-Americana;41;;;205;;;;2410;;;1;não
@@ -14840,9 +14840,9 @@
 1955;709;campo;South Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;20;;;76;;;;1108;;;1;não
 1955;708;campo;North Netherland Conference;Netherland Union Conference;Divisão Norte-Europeia;21;;;36;;;;1224;;;1;não
 1955;710;uniao;Netherland Union Conference;Netherland Union Conference;Divisão Norte-Europeia;41;;;112;;;;2332;;;1;não
-1955;684;campo;West Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
-1955;425;campo;South Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
-1955;773;campo;East Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;0;não
+1955;684;campo;West Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
+1955;425;campo;South Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
+1955;773;campo;East Polish Conference;Polish Union Conference;Divisão Norte-Europeia;;;;;;;;;;;1;não
 1955;382;uniao;Polish Union Conference;Polish Union Conference;Divisão Norte-Europeia;81;;;;;;;3150;;;1;não
 1955;780;campo;Ivory Coast Mission;West African Union Mission;Divisão Norte-Europeia;2;;;;;;;124;;;1;não
 1955;781;campo;West Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;10;;;142;;;;2478;;;1;não
@@ -14852,10 +14852,10 @@
 1955;315;campo;Gold Coast Mission;West African Union Mission;Divisão Norte-Europeia;44;;;457;;;;5483;;;1;não
 1955;682;campo;East Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;42;;;681;;;;7247;;;1;não
 1955;752;uniao;West African Union Mission;West African Union Mission;Divisão Norte-Europeia;119;;;1378;;;;17154;;;1;não
-1955;775;campo;West Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;15;;;50;;;;;;;0;não
-1955;691;campo;West Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;41;;;139;;;;;;;0;não
+1955;775;campo;West Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;15;;;50;;;;1395;;;1;não
+1955;691;campo;West Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;41;;;139;;;;1900;;;1;não
 1955;63;campo;East Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;36;;;56;;;;2537;;;1;não
-1955;690;campo;East Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;28;;;91;;;;;;;0;não
+1955;690;campo;East Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;28;;;91;;;;2059;;;1;não
 1955;1980;campo;North Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;21;;;20;;;;821;;;1;não
 1955;649;uniao;West Nordic Union Conference;West Nordic Union Conference;Divisão Norte-Europeia;141;;;356;;;;8712;;;1;não
 1955;189;campo;Uruguay Mission;Austral Union Conference;Divisão Sul-Americana;17;;;154;;;;2057;;;1;não
@@ -14884,7 +14884,7 @@
 1955;705;campo;North Coast Mission;North Brazil Union Mission;Divisão Sul-Americana;6;;;137;;;;983;;;1;não
 1955;1975;uniao;North Brazil Union Mission;North Brazil Union Mission;Divisão Sul-Americana;22;;;386;;;;2914;;;1;não
 1955;187;campo;Sao Paulo Conference;South Brazil Union Conference;Divisão Sul-Americana;22;;;990;;;;9858;;;1;não
-1955;182;campo;Rio Grande do Sul Conference;South Brazil Union Conference;Divisão Sul-Americana;30;;;503;;;;;;;0;não
+1955;182;campo;Rio Grande do Sul Conference;South Brazil Union Conference;Divisão Sul-Americana;30;;;503;;;;5538;;;1;não
 1955;503;campo;Parana-Santa Catarina Conference;South Brazil Union Conference;Divisão Sul-Americana;29;;;577;;;;7269;;;1;não
 1955;447;campo;Mato Grosso Mission;South Brazil Union Conference;Divisão Sul-Americana;3;;;124;;;;647;;;1;não
 1955;468;campo;Goiano-Mineira Mission;South Brazil Union Conference;Divisão Sul-Americana;3;;;121;;;;862;;;1;não
@@ -14892,17 +14892,17 @@
 1955;932;campo;Bombay State Organization;;Divisão Sul-Asiática;16;;;46;;;;1070;;;1;não
 1955;505;campo;Tenasserim Mission;Burma Union Mission;Divisão Sul-Asiática;6;;;52;;;;521;;;1;não
 1955;504;campo;Irrawaddy Delta Mission;Burma Union Mission;Divisão Sul-Asiática;14;;;66;;;;890;;;1;não
-1955;713;campo;Central and Upper Burma Mission;Burma Union Mission;Divisão Sul-Asiática;5;;;39;;;;;;;0;não
-1955;931;campo;Burma Union Mission (igrejas ligadas à união);Burma Union Mission;Divisão Sul-Asiática;1;;;4;;;;;;;0;não
+1955;713;campo;Central and Upper Burma Mission;Burma Union Mission;Divisão Sul-Asiática;5;;;39;;;;269;;;1;não
+1955;931;campo;Burma Union Mission (igrejas ligadas à união);Burma Union Mission;Divisão Sul-Asiática;1;;;4;;;;243;;;1;não
 1955;469;uniao;Burma Union Mission;Burma Union Mission;Divisão Sul-Asiática;26;;;161;;;;1923;;;1;não
 1955;837;uniao;Ceylon Union Mission;Ceylon Union Mission;Divisão Sul-Asiática;12;;;37;;;;573;;;1;não
-1955;714;campo;Assam Mission;Northeast India Union Mission;Divisão Sul-Asiática;17;;;141;;;;;;;0;não
+1955;714;campo;Assam Mission;Northeast India Union Mission;Divisão Sul-Asiática;17;;;141;;;;1015;;;1;não
 1955;874;campo;East India Mission;Northeast India Union Mission;Divisão Sul-Asiática;24;;;79;;;;1250;;;1;não
 1955;507;campo;East Pakistan Mission;Northeast India Union Mission;Divisão Sul-Asiática;18;;;112;;;;796;;;1;não
 1955;905;campo;Himalayan and Andamans Mission;Northeast India Union Mission;Divisão Sul-Asiática;1;;;4;;;;21;;;1;não
 1955;470;uniao;Northeast India Union Mission;Northeast India Union Mission;Divisão Sul-Asiática;60;;;336;;;;3082;;;1;não
 1955;877;campo;Upper Ganges Mission;Northwest India Union Mission;Divisão Sul-Asiática;14;;;58;;;;596;;;1;não
-1955;875;campo;North India Mission;Northwest India Union Mission;Divisão Sul-Asiática;6;;;21;;;;;;;0;não
+1955;875;campo;North India Mission;Northwest India Union Mission;Divisão Sul-Asiática;6;;;21;;;;340;;;1;não
 1955;919;campo;Kashmir Mission;Northwest India Union Mission;Divisão Sul-Asiática;;;;16;;;;21;;;1;não
 1955;918;campo;Central India Mission;Northwest India Union Mission;Divisão Sul-Asiática;3;;;23;;;;157;;;1;não
 1955;471;uniao;Northwest India Union Mission;Northwest India Union Mission;Divisão Sul-Asiática;23;;;118;;;;1114;;;1;não
@@ -14934,16 +14934,16 @@
 1955;630;campo;North Cameroons Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;2;;;50;;;;331;;;1;não
 1955;849;campo;Nanga-Eboko Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;5;;;408;;;;1439;;;1;não
 1955;848;campo;Kribi Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;46;;;;360;;;1;não
-1955;869;campo;Bertoua Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;47;;;;;;;0;não
+1955;869;campo;Bertoua Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;3;;;47;;;;387;;;1;não
 1955;825;uniao;French Equatorial African Union Mission;French Equatorial African Union Mission;Divisão Sul-Europeia;22;;;828;;;;4206;;;1;não
 1955;476;uniao;Hungarian Union Conference;Hungarian Union Conference;Divisão Sul-Europeia;257;;;283;;;;6748;;;1;não
-1955;856;campo;Tananarive Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;25;;;137;;;;;;;0;não
+1955;856;campo;Tananarive Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;25;;;137;;;;1033;;;1;não
 1955;855;campo;Tamatave Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;21;;;;110;;;1;não
-1955;700;campo;Reunion Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;8;;;31;;;;;;;0;não
+1955;700;campo;Reunion Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;8;;;31;;;;331;;;1;não
 1955;311;campo;Mauritius Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;13;;;62;;;;993;;;1;não
-1955;854;campo;Majunga Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;9;;;83;;;;;;;0;não
+1955;854;campo;Majunga Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;9;;;83;;;;198;;;1;não
 1955;934;campo;Fianarantsoa Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;10;;;44;;;;335;;;1;não
-1955;852;campo;Diego-Suarez Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;18;;;;;;;0;não
+1955;852;campo;Diego-Suarez Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;18;;;;19;;;1;não
 1955;699;campo;Seychelles Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;1;;;;;;;77;;;1;não
 1955;701;uniao;Indian Ocean Union Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;68;;;396;;;;3096;;;1;não
 1955;936;campo;Sardinian Mission;Italian Union Mission;Divisão Sul-Europeia;1;;;2;;;;40;;;1;não
@@ -14960,7 +14960,7 @@
 1955;844;campo;Luz Mission;Portuguese African Union Mission;Divisão Sul-Europeia;1;;;109;;;;720;;;1;não
 1955;843;campo;Lucusse Mission;Portuguese African Union Mission;Divisão Sul-Europeia;1;;;17;;;;151;;;1;não
 1955;842;campo;Cuale Mission;Portuguese African Union Mission;Divisão Sul-Europeia;1;;;151;;;;676;;;1;não
-1955;841;campo;Bongo Mission;Portuguese African Union Mission;Divisão Sul-Europeia;23;;;595;;;;;;;0;não
+1955;841;campo;Bongo Mission;Portuguese African Union Mission;Divisão Sul-Europeia;23;;;595;;;;4630;;;1;não
 1955;482;uniao;Portuguese African Union Mission;Portuguese African Union Mission;Divisão Sul-Europeia;57;;;1753;;;;9876;;;1;não
 1955;702;campo;Cape Verde Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;4;;;33;;;;249;;;1;não
 1955;698;campo;Azores Islands Mission;Portuguese Union Mission;Divisão Sul-Europeia;3;;;7;;;;118;;;1;não
@@ -14998,8 +14998,8 @@
 1955;390;uniao;Korean Union Mission;Korean Union Mission;Divisão do Extremo Oriente;50;;;796;;;;6103;;;1;não
 1955;403;campo;Thailand Mission;Malayan Union Mission;Divisão do Extremo Oriente;5;;;41;;;;374;;;1;não
 1955;614;campo;Sarawak Mission;Malayan Union Mission;Divisão do Extremo Oriente;9;;;71;;;;711;;;1;não
-1955;355;campo;North Borneo Mission;Malayan Union Mission;Divisão do Extremo Oriente;18;;;292;;;;;;;0;não
-1955;354;campo;Malay States Mission;Malayan Union Mission;Divisão do Extremo Oriente;15;;;101;;;;;;;0;não
+1955;355;campo;North Borneo Mission;Malayan Union Mission;Divisão do Extremo Oriente;18;;;292;;;;1496;;;1;não
+1955;354;campo;Malay States Mission;Malayan Union Mission;Divisão do Extremo Oriente;15;;;101;;;;1475;;;1;não
 1955;613;campo;Indo-China Mission;Malayan Union Mission;Divisão do Extremo Oriente;5;;;43;;;;337;;;1;não
 1955;548;uniao;Malayan Union Mission;Malayan Union Mission;Divisão do Extremo Oriente;52;;;548;;;;4393;;;1;não
 1955;628;campo;South-Central Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;72;;;402;;;;4372;;;1;não
@@ -15034,7 +15034,7 @@
 1955;915;campo;Northeast Congo Mission;Congo Union Mission;Divisão África Austral;85;;;2971;;;;15570;;;1;não
 1955;914;campo;Kirundu Mission;Congo Union Mission;Divisão África Austral;5;;;140;;;;644;;;1;não
 1955;481;uniao;Congo Union Mission;Congo Union Mission;Divisão África Austral;265;;;9294;;;;46950;;;1;não
-1955;865;campo;East African Union Mission (igrejas ligadas à união);East African Union Mission;Divisão África Austral;2;;;;;;;;;;0;não
+1955;865;campo;East African Union Mission (igrejas ligadas à união);East African Union Mission;Divisão África Austral;2;;;;;;;53;;;1;não
 1955;900;campo;Central Kenya Mission;East African Union Mission;Divisão África Austral;25;;;403;;;;2112;;;1;não
 1955;901;campo;Kenya Lake Mission;East African Union Mission;Divisão África Austral;97;;;1059;;;;13750;;;1;não
 1955;652;campo;Tanganyika Mission;East African Union Mission;Divisão África Austral;62;;;675;;;;10046;;;1;não
@@ -15063,28 +15063,28 @@
 1956;884;campo;Bougainville Mission;Bismarck-Solomons Union Mission;Divisão Australasiana;10;;;60;;;;793;;;1;não
 1956;883;uniao;Bismarck-Solomons Union Mission;Bismarck-Solomons Union Mission;Divisão Australasiana;97;;;404;;;;6565;;;1;não
 1956;75;campo;West Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;28;;;133;;;;984;;;1;não
-1956;89;campo;Tonga Mission;Central Pacific Union Mission;Divisão Australasiana;8;;;24;;;;;;;0;não
+1956;89;campo;Tonga Mission;Central Pacific Union Mission;Divisão Australasiana;8;;;24;;;;425;;;1;não
 1956;86;campo;Samoa Mission;Central Pacific Union Mission;Divisão Australasiana;7;;;45;;;;583;;;1;não
 1956;84;campo;Pitcairn Island Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;0;;;;111;;;1;não
 1956;273;campo;New Hebrides Mission;Central Pacific Union Mission;Divisão Australasiana;12;;;212;;;;1254;;;1;não
 1956;809;campo;Gilbert and Ellice Islands Mission;Central Pacific Union Mission;Divisão Australasiana;2;;;9;;;;110;;;1;não
-1956;87;campo;French Oceania Mission;Central Pacific Union Mission;Divisão Australasiana;5;;;51;;;;428;;;1;não
-1956;859;campo;East Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;18;;;59;;;;;;;0;não
+1956;87;campo;French Oceania Mission;Central Pacific Union Mission;Divisão Australasiana;5;;;51;;;;423;;;1;não
+1956;859;campo;East Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;18;;;59;;;;546;;;1;não
 1956;85;campo;Cook Islands Mission;Central Pacific Union Mission;Divisão Australasiana;12;;;8;;;;334;;;1;não
 1956;810;campo;New Caledonia Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;8;;;;29;;;1;não
 1956;808;uniao;Central Pacific Union Mission;Central Pacific Union Mission;Divisão Australasiana;94;;;549;;;;4799;;;1;não
 1956;892;campo;Morobe Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;;;;;60;;;1;não
 1956;891;campo;Madang Mission;Coral Sea Union Mission;Divisão Australasiana;9;;;125;;;;318;;;1;não
 1956;890;campo;Eastern Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;29;;;;83;;;1;não
-1956;889;campo;Eastern Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;10;;;350;;;;;;;0;não
-1956;795;campo;Central Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;21;;;221;;;;;;;0;não
+1956;889;campo;Eastern Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;10;;;350;;;;1163;;;1;não
+1956;795;campo;Central Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;21;;;221;;;;1958;;;1;não
 1956;911;campo;Papuan Gulf Mission;Coral Sea Union Mission;Divisão Australasiana;9;;;51;;;;900;;;1;não
 1956;893;campo;Sepik Mission;Coral Sea Union Mission;Divisão Australasiana;12;;;193;;;;958;;;1;não
 1956;894;campo;Western Highlands Mission;Coral Sea Union Mission;Divisão Australasiana;4;;;125;;;;307;;;1;não
 1956;895;campo;Western Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;1;;;95;;;;156;;;1;não
 1956;811;uniao;Coral Sea Union Mission;Coral Sea Union Mission;Divisão Australasiana;68;;;1189;;;;5903;;;1;não
 1956;55;campo;West Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;28;;;264;;;;2315;;;1;não
-1956;327;campo;Victorian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;41;;;168;;;;;;;0;não
+1956;327;campo;Victorian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;41;;;168;;;;3839;;;1;não
 1956;326;campo;Tasmanian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;14;;;42;;;;1071;;;1;não
 1956;814;campo;South New South Wales Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;27;;;75;;;;1264;;;1;não
 1956;54;campo;South Australian Conference;Trans-Commonwealth Union Conference;Divisão Australasiana;25;;;85;;;;1744;;;1;não
@@ -15129,7 +15129,7 @@
 1956;465;uniao;Antillian Union Mission;Antillian Union Mission;Divisão Interamericana;201;;;2872;;;;26075;;;1;não
 1956;755;campo;East Jamaica Conference;British West Indies Union Mission;Divisão Interamericana;112;;;1129;;;;11948;;;1;não
 1956;555;campo;Cayman Islands Mission;British West Indies Union Mission;Divisão Interamericana;4;;;28;;;;182;;;1;não
-1956;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;;;;70;;;;794;;;1;não
+1956;254;campo;Bahamas Mission;British West Indies Union Mission;Divisão Interamericana;25;;;70;;;;794;;;1;não
 1956;756;campo;West Jamaica Conference;British West Indies Union Mission;Divisão Interamericana;161;;;1589;;;;13119;;;1;não
 1956;757;uniao;British West Indies Union Mission;British West Indies Union Mission;Divisão Interamericana;302;;;2816;;;;26043;;;1;não
 1956;763;campo;Surinam Mission;Caribbean Union Mission;Divisão Interamericana;2;;;41;;;;290;;;1;não
@@ -15223,7 +15223,7 @@
 1956;637;campo;Kentucky-Tennessee Conference;Southern Union Conference;Divisão Norte-Americana;71;;;386;;;;5338;;;1;não
 1956;636;campo;Georgia-Cumberland Conference;Southern Union Conference;Divisão Norte-Americana;63;;;332;;;;5976;;;1;não
 1956;373;campo;Carolina Conference;Southern Union Conference;Divisão Norte-Americana;53;;;239;;;;3950;;;1;não
-1956;635;campo;Alabama-Mississippi Conference;Southern Union Conference;Divisão Norte-Americana;;;;399;;;;3656;;;1;não
+1956;635;campo;Alabama-Mississippi Conference;Southern Union Conference;Divisão Norte-Americana;52;;;399;;;;3656;;;1;não
 1956;20;campo;Florida Conference;Southern Union Conference;Divisão Norte-Americana;59;;;610;;;;7873;;;1;não
 1956;22;uniao;Southern Union Conference;Southern Union Conference;Divisão Norte-Americana;419;;;2908;;;;37152;;;1;não
 1956;340;campo;Texico Conference;Southwestern Union Conference;Divisão Norte-Americana;41;;;163;;;;2486;;;1;não
@@ -15241,14 +15241,14 @@
 1956;134;campo;Welsh Mission;British Union Conference;Divisão Norte-Europeia;10;;;25;;;;547;;;1;não
 1956;135;uniao;British Union Conference;British Union Conference;Divisão Norte-Europeia;108;;;483;;;;8081;;;1;não
 1956;679;campo;Wollo Mission;Ethiopian Union Mission;Divisão Norte-Europeia;1;;;7;;;;81;;;1;não
-1956;567;campo;Wollega Mission;Ethiopian Union Mission;Divisão Norte-Europeia;2;;;27;;;;;;;0;não
+1956;567;campo;Wollega Mission;Ethiopian Union Mission;Divisão Norte-Europeia;2;;;27;;;;259;;;1;não
 1956;678;campo;Shoa Mission;Ethiopian Union Mission;Divisão Norte-Europeia;2;;;13;;;;282;;;1;não
 1956;565;campo;Eritrean Mission;Ethiopian Union Mission;Divisão Norte-Europeia;3;;;0;;;;117;;;1;não
-1956;677;campo;Begemder Mission;Ethiopian Union Mission;Divisão Norte-Europeia;4;;;14;;;;;;;0;não
-1956;566;campo;Arussi Mission;Ethiopian Union Mission;Divisão Norte-Europeia;1;;;205;;;;;;;0;não
+1956;677;campo;Begemder Mission;Ethiopian Union Mission;Divisão Norte-Europeia;4;;;14;;;;377;;;1;não
+1956;566;campo;Arussi Mission;Ethiopian Union Mission;Divisão Norte-Europeia;1;;;205;;;;380;;;1;não
 1956;530;uniao;Ethiopian Union Mission;Ethiopian Union Mission;Divisão Norte-Europeia;13;;;266;;;;1496;;;1;não
 1956;790;campo;West Finland Conference;Finland Union Conference;Divisão Norte-Europeia;18;;;85;;;;2271;;;1;não
-1956;789;campo;East Finland Conference;Finland Union Conference;Divisão Norte-Europeia;;;;167;;;;2412;;;1;não
+1956;789;campo;East Finland Conference;Finland Union Conference;Divisão Norte-Europeia;25;;;167;;;;2412;;;1;não
 1956;941;uniao;Finland Union Conference;Finland Union Conference;Divisão Norte-Europeia;43;;;252;;;;4683;;;1;não
 1956;709;campo;South Netherlands Conference;Netherlands Union Conference;Divisão Norte-Europeia;20;;;69;;;;1166;;;1;não
 1956;708;campo;North Netherlands Conference;Netherlands Union Conference;Divisão Norte-Europeia;22;;;61;;;;1270;;;1;não
@@ -15282,13 +15282,13 @@
 1956;188;campo;North Argentine Mission;Austral Union Conference;Divisão Sul-Americana;17;;;220;;;;1899;;;1;não
 1956;161;uniao;Austral Union Conference;Austral Union Conference;Divisão Sul-Americana;155;;;1502;;;;18187;;;1;não
 1956;334;campo;Northeast Brazil Mission;East Brazil Union Mission;Divisão Sul-Americana;12;;;177;;;;2159;;;1;não
-1956;417;campo;Espirito Santo Conference;East Brazil Union Mission;Divisão Sul-Americana;39;;;581;;;;;;;0;não
-1956;943;campo;Minas Mission;East Brazil Union Mission;Divisão Sul-Americana;12;;;139;;;;;;;0;não
+1956;417;campo;Espirito Santo Conference;East Brazil Union Mission;Divisão Sul-Americana;39;;;581;;;;4542;;;1;não
+1956;943;campo;Minas Mission;East Brazil Union Mission;Divisão Sul-Americana;12;;;139;;;;1350;;;1;não
 1956;245;campo;Bahia and Sergipe Mission;East Brazil Union Mission;Divisão Sul-Americana;13;;;328;;;;2211;;;1;não
 1956;418;campo;Rio-Minas Conference;East Brazil Union Mission;Divisão Sul-Americana;14;;;275;;;;2751;;;1;não
 1956;1981;uniao;East Brazil Union Mission;East Brazil Union Mission;Divisão Sul-Americana;90;;;1500;;;;13013;;;1;não
 1956;207;campo;Bolivia Mission;Inca Union Mission;Divisão Sul-Americana;10;;;1524;;;;6974;;;1;não
-1956;502;campo;Amazon Mission of Peru;Inca Union Mission;Divisão Sul-Americana;;;;184;;;;1820;;;1;não
+1956;502;campo;Amazon Mission of Peru;Inca Union Mission;Divisão Sul-Americana;13;;;184;;;;1820;;;1;não
 1956;186;campo;Peru Mission;Inca Union Mission;Divisão Sul-Americana;30;;;460;;;;5816;;;1;não
 1956;335;campo;Lake Titicaca Mission;Inca Union Mission;Divisão Sul-Americana;34;;;985;;;;9910;;;1;não
 1956;184;campo;Ecuador Mission;Inca Union Mission;Divisão Sul-Americana;6;;;111;;;;832;;;1;não
@@ -15314,7 +15314,7 @@
 1956;874;campo;East India Section;Northeast India Union;Divisão Sul-Asiática;24;;;74;;;;1309;;;1;não
 1956;905;campo;Himalayan and Andaman Churches;Northeast India Union;Divisão Sul-Asiática;1;;;10;;;;31;;;1;não
 1956;470;uniao;Northeast India Union;Northeast India Union;Divisão Sul-Asiática;45;;;284;;;;2540;;;1;não
-1956;877;campo;Upper Ganges Section;Northwestern India Union;Divisão Sul-Asiática;;;;56;;;;580;;;1;não
+1956;877;campo;Upper Ganges Section;Northwestern India Union;Divisão Sul-Asiática;14;;;56;;;;580;;;1;não
 1956;875;campo;North India Section;Northwestern India Union;Divisão Sul-Asiática;6;;;42;;;;394;;;1;não
 1956;918;campo;Central India Section;Northwestern India Union;Divisão Sul-Asiática;4;;;28;;;;179;;;1;não
 1956;471;uniao;Northwestern India Union;Northwestern India Union;Divisão Sul-Asiática;24;;;126;;;;1153;;;1;não
@@ -15405,10 +15405,10 @@
 1956;860;campo;Okinawa Mission;Japan Union Mission;Divisão do Extremo Oriente;2;;;36;;;;156;;;1;não
 1956;397;campo;South Japan Mission;Japan Union Mission;Divisão do Extremo Oriente;20;;;104;;;;1109;;;1;não
 1956;400;uniao;Japan Union Mission;Japan Union Mission;Divisão do Extremo Oriente;45;;;319;;;;3392;;;1;não
-1956;872;campo;Southwest Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;16;;;74;;;;1066;;;1;não
+1956;872;campo;Southwest Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;15;;;74;;;;1066;;;1;não
 1956;871;campo;Southeast Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;15;;;238;;;;1463;;;1;não
 1956;665;campo;North Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;1;;;0;;;;750;;;1;não
-1956;388;campo;Central Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;;;;441;;;;3579;;;1;não
+1956;388;campo;Central Korean Mission;Korean Union Mission;Divisão do Extremo Oriente;22;;;441;;;;3579;;;1;não
 1956;390;uniao;Korean Union Mission;Korean Union Mission;Divisão do Extremo Oriente;53;;;753;;;;6858;;;1;não
 1956;628;campo;South-Central Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;81;;;325;;;;4392;;;1;não
 1956;408;campo;Northern Luzon Mission;North Philippine Union Mission;Divisão do Extremo Oriente;77;;;280;;;;3389;;;1;não
@@ -15728,7 +15728,7 @@
 1957;469;uniao;Burma Union;Burma Union;Divisão Sul-Asiática;30;;;162;;;;2190;;;1;não
 1957;837;uniao;Ceylon Union;Ceylon Union;Divisão Sul-Asiática;11;;;44;;;;574;;;1;não
 1957;714;campo;Assam Section;Northeast India Union;Divisão Sul-Asiática;22;;;172;;;;1368;;;1;não
-1957;874;campo;East India Section;Northeast India Union;Divisão Sul-Asiática;27;;;119;;;;1388;;;1;não
+1957;874;campo;East India Section;Northeast India Union;Divisão Sul-Asiática;27;;;120;;;;1388;;;1;não
 1957;905;campo;Himalayan and Andaman Churches;Northeast India Union;Divisão Sul-Asiática;1;;;;;;;31;;;1;não
 1957;470;uniao;Northeast India Union;Northeast India Union;Divisão Sul-Asiática;50;;;292;;;;2787;;;1;não
 1957;918;campo;Central India Section;Northwestern India Union;Divisão Sul-Asiática;1;;;9;;;;21;;;1;não
@@ -15847,9 +15847,9 @@
 1957;613;campo;Vietnam Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;6;;;121;;;;505;;;1;não
 1957;403;campo;Thailand Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;5;;;48;;;;473;;;1;não
 1957;949;campo;Sidang Advent Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;2;;;6;;;;75;;;1;não
-1957;354;campo;Malaya Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;15;;;122;;;;1614;;;1;não
+1957;354;campo;Malaya Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;15;;;126;;;;1614;;;1;não
 1957;948;campo;Cambodia-Laos Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;;;;;;;;;;;1;não
-1957;355;campo;Borneo-Brunei-Sarawak Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;28;;;323;;;;2619;;;1;não
+1957;355;campo;Borneo-Brunei-Sarawak Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;28;;;324;;;;2619;;;1;não
 1957;548;uniao;Southeast Asia Union Mission;Southeast Asia Union Mission;Divisão do Extremo Oriente;56;;;625;;;;5286;;;1;não
 1957;201;campo;Iran Mission;;Divisão do Oriente Médio;7;;;12;;;;236;;;1;não
 1957;138;campo;Turkey Mission;East Mediterranean Union;Divisão do Oriente Médio;1;;;3;;;;65;;;1;não
@@ -15946,7 +15946,7 @@
 1958;292;campo;Wurttemberg Conference;South German Union Conference;Divisão Centro-Europeia;54;;;90;;;;2676;;;1;não
 1958;374;campo;South Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;59;;;86;;;;2724;;;1;não
 1958;1965;campo;North Bavarian Conference;South German Union Conference;Divisão Centro-Europeia;44;;;56;;;;1914;;;1;não
-1958;420;campo;Baden Conference;South German Union Conference;Divisão Centro-Europeia;37;;;76;;;;;;;0;não
+1958;420;campo;Baden Conference;South German Union Conference;Divisão Centro-Europeia;37;;;76;;;;1908;;;1;não
 1958;421;campo;Central Rhenish Conference;South German Union Conference;Divisão Centro-Europeia;49;;;94;;;;2574;;;1;não
 1958;296;uniao;South German Union Conference;South German Union Conference;Divisão Centro-Europeia;243;;;402;;;;11736;;;1;não
 1958;101;campo;Westphalian Conference;West German Union Conference;Divisão Centro-Europeia;58;;;108;;;;2910;;;1;não
@@ -16324,13 +16324,13 @@
 1959;75;campo;West Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;30;;;121;;;;1127;;;1;não
 1959;89;campo;Tonga Mission;Central Pacific Union Mission;Divisão Australasiana;9;;;39;;;;514;;;1;não
 1959;86;campo;Samoa Mission;Central Pacific Union Mission;Divisão Australasiana;8;;;83;;;;637;;;1;não
-1959;84;campo;Pitcairn Island Mission;Central Pacific Union Mission;Divisão Australasiana;;;;;;;;99;;;1;não
+1959;84;campo;Pitcairn Island Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;;;;;99;;;1;não
 1959;273;campo;New Hebrides Mission;Central Pacific Union Mission;Divisão Australasiana;12;;;94;;;;1447;;;1;não
 1959;810;campo;New Caledonia Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;5;;;;40;;;1;não
 1959;87;campo;French Polynesia Mission;Central Pacific Union Mission;Divisão Australasiana;6;;;27;;;;453;;;1;não
 1959;859;campo;East Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;11;;;39;;;;542;;;1;não
 1959;85;campo;Cook Islands Mission;Central Pacific Union Mission;Divisão Australasiana;14;;;25;;;;398;;;1;não
-1959;809;campo;Gilbert and Ellice Islands Mission;Central Pacific Union Mission;Divisão Australasiana;;;;19;;;;119;;;1;não
+1959;809;campo;Gilbert and Ellice Islands Mission;Central Pacific Union Mission;Divisão Australasiana;1;;;19;;;;119;;;1;não
 1959;808;uniao;Central Pacific Union Mission;Central Pacific Union Mission;Divisão Australasiana;93;;;452;;;;5376;;;1;não
 1959;891;campo;Madang Mission;Coral Sea Union Mission;Divisão Australasiana;10;;;137;;;;523;;;1;não
 1959;890;campo;Eastern Papuan Mission;Coral Sea Union Mission;Divisão Australasiana;3;;;38;;;;121;;;1;não
@@ -17120,20 +17120,20 @@
 1960;137;campo;Lebanon Section;East Mediterranean Union;Divisão do Oriente Médio;5;;;32;;;;458;;;1;não
 1960;534;campo;Jordan Section;East Mediterranean Union;Divisão do Oriente Médio;3;;;21;;;;159;;;1;não
 1960;435;campo;Iraq Section;East Mediterranean Union;Divisão do Oriente Médio;4;;;4;;;;163;;;1;não
-1960;898;campo;Cyprus Section;East Mediterranean Union;Divisão do Oriente Médio;;;;1;;;;26;;;1;não
+1960;898;campo;Cyprus Section;East Mediterranean Union;Divisão do Oriente Médio;1;;;1;;;;26;;;1;não
 1960;863;uniao;East Mediterranean Union;East Mediterranean Union;Divisão do Oriente Médio;18;;;63;;;;1029;;;1;não
 1960;899;campo;Sudan Station;Nile Union;Divisão do Oriente Médio;;;;;;;;2;;;1;não
 1960;940;campo;Libya Station;Nile Union;Divisão do Oriente Médio;1;;;;;;;20;;;1;não
 1960;136;campo;Egypt Section;Nile Union;Divisão do Oriente Médio;20;;;89;;;;815;;;1;não
 1960;864;uniao;Nile Union;Nile Union;Divisão do Oriente Médio;21;;;89;;;;837;;;1;não
-1960;976;campo;West Rwanda Field;Congo Union;Divisão África Austral;61;;;1051;;;;11106;;;1;não
-1960;975;campo;Urundi Field;Congo Union;Divisão África Austral;40;;;538;;;;;;;0;não
+1960;976;campo;West Rwanda Field;Congo Union;Divisão África Austral;64;;;1051;;;;11106;;;1;não
+1960;975;campo;Urundi Field;Congo Union;Divisão África Austral;40;;;538;;;;6201;;;1;não
 1960;974;campo;South Rwanda Field;Congo Union;Divisão África Austral;115;;;2182;;;;25476;;;1;não
 1960;916;campo;South Congo Field;Congo Union;Divisão África Austral;27;;;152;;;;3437;;;1;não
-1960;973;campo;North Rwanda Field;Congo Union;Divisão África Austral;100;;;1056;;;;;;;0;não
+1960;973;campo;North Rwanda Field;Congo Union;Divisão África Austral;100;;;1056;;;;13054;;;1;não
 1960;944;campo;North Congo Field;Congo Union;Divisão África Austral;27;;;286;;;;2211;;;1;não
 1960;972;campo;Central Kivu Field;Congo Union;Divisão África Austral;21;;;401;;;;2902;;;1;não
-1960;945;campo;Bas-Congo Mission Station;Congo Union;Divisão África Austral;;;;11;;;;106;;;1;não
+1960;945;campo;Bas-Congo Mission Station;Congo Union;Divisão África Austral;1;;;11;;;;106;;;1;não
 1960;481;uniao;Congo Union;Congo Union;Divisão África Austral;395;;;5677;;;;64493;;;1;não
 1960;902;campo;South Kenya Field;East African Union;Divisão África Austral;55;;;2223;;;;15476;;;1;não
 1960;901;campo;Kenya Lake Field;East African Union;Divisão África Austral;107;;;1282;;;;15571;;;1;não
@@ -17565,7 +17565,7 @@
 1961;944;campo;North Congo Field;Congo Union;Divisão África Austral;27;;;323;;;;2377;;;1;não
 1961;986;campo;Fizi District;Congo Union;Divisão África Austral;;;;2;;;;37;;;1;não
 1961;972;campo;Central Kivu Field;Congo Union;Divisão África Austral;34;;;739;;;;5103;;;1;não
-1961;945;campo;Bas-Congo Mission Station;Congo Union;Divisão África Austral;;;;5;;;;106;;;1;não
+1961;945;campo;Bas-Congo Mission Station;Congo Union;Divisão África Austral;1;;;5;;;;106;;;1;não
 1961;481;uniao;Congo Union;Congo Union;Divisão África Austral;89;;;1202;;;;11092;;;1;não
 1961;563;campo;Uganda Field;East African Union;Divisão África Austral;30;;;793;;;;4609;;;1;não
 1961;987;campo;Ranen Field;East African Union;Divisão África Austral;48;;;1127;;;;7668;;;1;não
@@ -17796,7 +17796,7 @@
 1962;132;campo;Irish Mission;British Union Conference;Divisão Norte-Europeia;4;;269;7;;;;277;;;1;não
 1962;131;campo;South England Conference;British Union Conference;Divisão Norte-Europeia;54;;5261;236;;;;5371;;;1;não
 1962;135;uniao;British Union Conference;British Union Conference;Divisão Norte-Europeia;115;;9561;497;;;;9882;;;1;não
-1962;567;campo;West Ethiopian Mission;Ethiopian Union Mission;Divisão Norte-Europeia;;;1098;517;;;;1615;;;1;não
+1962;567;campo;West Ethiopian Mission;Ethiopian Union Mission;Divisão Norte-Europeia;6;;1098;517;;;;1615;;;1;não
 1962;566;campo;South Ethiopian Mission;Ethiopian Union Mission;Divisão Norte-Europeia;32;;2217;595;;;;2807;;;1;não
 1962;677;campo;Northwest Ethiopian Mission;Ethiopian Union Mission;Divisão Norte-Europeia;4;;643;18;;;;799;;;1;não
 1962;679;campo;Northeast Ethiopian Mission;Ethiopian Union Mission;Divisão Norte-Europeia;1;;167;10;;;;34;;;1;não
@@ -18039,7 +18039,7 @@
 1962;996;campo;Transkeian Field;South African Union;Divisão África Austral;13;;1382;173;;;;1406;;;1;não
 1962;994;campo;Southern Transvaal Field;South African Union;Divisão África Austral;24;;1330;174;;;;1499;;;1;não
 1962;993;campo;South Sotho Field;South African Union;Divisão África Austral;11;;940;70;;;;990;;;1;não
-1962;992;campo;Northern Transvaal Field;South African Union;Divisão África Austral;;;580;27;;;;592;;;1;não
+1962;992;campo;Northern Transvaal Field;South African Union;Divisão África Austral;11;;580;27;;;;592;;;1;não
 1962;991;campo;Natal-Zululand Field;South African Union;Divisão África Austral;17;;1130;65;;;;1169;;;1;não
 1962;990;campo;Eastern Province Field;South African Union;Divisão África Austral;17;;1514;124;;;;1513;;;1;não
 1962;1005;campo;South African Union (igrejas diretas);South African Union;Divisão África Austral;;;;0;;;;8;;;1;não
@@ -18268,9 +18268,9 @@
 1963;316;campo;Sierra Leone Mission;West African Union Mission;Divisão Norte-Europeia;18;;1713;;;;;1711;;;1;não
 1963;680;campo;North Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;10;;1117;133;;;;1238;;;1;não
 1963;547;campo;Liberian Mission;West African Union Mission;Divisão Norte-Europeia;12;;1835;189;;;;2024;;;1;não
-1963;780;campo;Ivory Coast Mission;West African Union Mission;Divisão Norte-Europeia;4;;214;21;;;;230;;;1;não
-1963;315;campo;Ghana Mission;West African Union Mission;Divisão Norte-Europeia;55;;8654;906;;;;9464;;;1;não
-1963;682;campo;East Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;90;;11881;765;;;;12374;;;1;não
+1963;780;campo;Ivory Coast Mission;West African Union Mission;Divisão Norte-Europeia;4;;214;;;;;230;;;1;não
+1963;315;campo;Ghana Mission;West African Union Mission;Divisão Norte-Europeia;55;;8654;;;;;9464;;;1;não
+1963;682;campo;East Nigerian Mission;West African Union Mission;Divisão Norte-Europeia;90;;11881;;;;;12374;;;1;não
 1963;752;uniao;West African Union Mission;West African Union Mission;Divisão Norte-Europeia;209;;28825;2533;;;;30941;;;1;não
 1963;775;campo;West Norway Conference;West Nordic Union Conference;Divisão Norte-Europeia;15;;1485;53;;;;1499;;;1;não
 1963;691;campo;West Denmark Conference;West Nordic Union Conference;Divisão Norte-Europeia;39;;1789;64;;;;1742;;;1;não
@@ -18811,7 +18811,7 @@
 1964;1007;campo;Central Nyong Mission;Equatorial African Union Mission;Divisão Sul-Europeia;3;;1005;94;;;;1102;;;1;não
 1964;630;campo;North Cameroun Mission;Equatorial African Union Mission;Divisão Sul-Europeia;2;;688;121;;;;804;;;1;não
 1964;849;campo;Nanga-Eboko Mission;Equatorial African Union Mission;Divisão Sul-Europeia;12;;3467;305;;;;3681;;;1;não
-1964;1015;campo;Kribi Mission District;Equatorial African Union Mission;Divisão Sul-Europeia;;;370;21;;;;337;;;1;não
+1964;1015;campo;Kribi Mission District;Equatorial African Union Mission;Divisão Sul-Europeia;5;;370;21;;;;337;;;1;não
 1964;1028;campo;Fernando Po Mission Station;Equatorial African Union Mission;Divisão Sul-Europeia;;;;7;;;;7;;;1;não
 1964;1014;campo;Douala Mission District;Equatorial African Union Mission;Divisão Sul-Europeia;2;;101;8;;;;107;;;1;não
 1964;1006;campo;Bertoua-Ndoumbi Mission;Equatorial African Union Mission;Divisão Sul-Europeia;4;;673;34;;;;693;;;1;não
@@ -18830,7 +18830,7 @@
 1964;700;campo;Reunion Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;9;;537;28;;;;551;;;1;não
 1964;311;campo;Mauritius Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;14;;1332;61;;;;1370;;;1;não
 1964;854;campo;Majunga Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;11;;555;76;;;;618;;;1;não
-1964;934;campo;Fianarantsoa Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;;;348;3;;;;348;;;1;não
+1964;934;campo;Fianarantsoa Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;11;;348;3;;;;348;;;1;não
 1964;851;campo;Antsirabe Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;;;270;0;;;;;;;1;não
 1964;701;uniao;Indian Ocean Union Mission;Indian Ocean Union Mission;Divisão Sul-Europeia;106;;5371;478;;;;5737;;;1;não
 1964;936;campo;Sardinia Mission Station;Italian Union Mission;Divisão Sul-Europeia;2;;49;12;;;;61;;;1;não
@@ -19061,7 +19061,7 @@
 1965;1002;campo;Central Jamaica Conference;West Indies Union Mission;Divisão Interamericana;144;;12277;1332;;;;13130;;;1;não
 1965;555;campo;Cayman Islands Mission;West Indies Union Mission;Divisão Interamericana;6;;260;14;;;;265;;;1;não
 1965;254;campo;Bahamas Mission;West Indies Union Mission;Divisão Interamericana;29;;1172;172;;;;1274;;;1;não
-1965;755;campo;East Jamaica Conference;West Indies Union Mission;Divisão Interamericana;71;;13379;966;;;;14079;;;1;não
+1965;755;campo;East Jamaica Conference;West Indies Union Mission;Divisão Interamericana;71;;13379;976;;;;14079;;;1;não
 1965;757;uniao;West Indies Union Mission;West Indies Union Mission;Divisão Interamericana;353;;39913;3492;;;;42422;;;1;não
 1965;146;campo;Southern New England Conference;Atlantic Union Conference;Divisão Norte-Americana;58;;6081;286;;;;6255;;;1;não
 1965;461;campo;Northern New England Conference;Atlantic Union Conference;Divisão Norte-Americana;47;;2751;153;;;;2796;;;1;não
@@ -22713,7 +22713,7 @@
 1973;630;campo;North Cameroun Mission;Equatorial African Union Mission;Divisão Euro-África;7;;2203;226;;;15;2337;;;1;não
 1973;1115;campo;Congo (Brazzaville) Mission;Equatorial African Union Mission;Divisão Euro-África;;;;10;;;;22;;;1;não
 1973;1143;campo;Chad Mission;Equatorial African Union Mission;Divisão Euro-África;1;;;17;;;;88;;;1;não
-1973;1142;campo;Central-South Cameroun Mission;Equatorial African Union Mission;Divisão Euro-África;17;;3063;203;;;6;3240;;;1;não
+1973;1142;campo;Central-South Cameroun Mission;Equatorial African Union Mission;Divisão Euro-África;17;;3063;203;;;8;3240;;;1;não
 1973;1057;campo;Central African Republic Mission;Equatorial African Union Mission;Divisão Euro-África;5;;584;56;;;31;604;;;1;não
 1973;1058;campo;East Cameroun Mission;Equatorial African Union Mission;Divisão Euro-África;22;;8416;592;;;162;8713;;;1;não
 1973;825;uniao;Equatorial African Union Mission;Equatorial African Union Mission;Divisão Euro-África;62;;15245;1194;;;218;16067;;;1;não
@@ -26317,14 +26317,14 @@
 1981;1041;campo;Fiji Mission;Central Pacific Union Mission;Divisão Australasiana;64;;7562;570;;;246;7813;;;1;não
 1981;85;campo;Cook Islands Mission;Central Pacific Union Mission;Divisão Australasiana;12;;865;58;;;121;595;;;1;não
 1981;808;uniao;Central Pacific Union Mission;Central Pacific Union Mission;Divisão Australasiana;124;;16352;1154;;;524;16688;;;1;não
-1981;892;campo;Morobe Mission;Papua New Guinea Union Mission;Divisão Australasiana;12;;2293;466;;;;2723;;;1;não
+1981;892;campo;Morobe Mission;Papua New Guinea Union Mission;Divisão Australasiana;12;;2293;466;;;64;2723;;;1;não
 1981;891;campo;Madang-Manus Mission;Papua New Guinea Union Mission;Divisão Australasiana;31;;2957;216;;;7;3166;;;1;não
 1981;889;campo;Eastern Highlands Mission;Papua New Guinea Union Mission;Divisão Australasiana;84;;14795;1383;;;80;16083;;;1;não
 1981;795;campo;Central Papua Mission;Papua New Guinea Union Mission;Divisão Australasiana;65;;9939;673;;;146;10378;;;1;não
 1981;1106;campo;New Britain-New Ireland Mission;Papua New Guinea Union Mission;Divisão Australasiana;55;;6519;262;;;118;6644;;;1;não
 1981;1139;campo;North East Papua Mission;Papua New Guinea Union Mission;Divisão Australasiana;24;;1558;69;;;1;1611;;;1;não
 1981;893;campo;Sepik Mission;Papua New Guinea Union Mission;Divisão Australasiana;31;;4128;137;;;0;4147;;;1;não
-1981;894;campo;Western Highlands Mission;Papua New Guinea Union Mission;Divisão Australasiana;71;;10623;967;;;;11577;;;1;não
+1981;894;campo;Western Highlands Mission;Papua New Guinea Union Mission;Divisão Australasiana;71;;10623;967;;;51;11577;;;1;não
 1981;911;campo;South West Papua Mission;Papua New Guinea Union Mission;Divisão Australasiana;18;;3315;104;;;217;3204;;;1;não
 1981;1105;campo;North Solomon Mission;Papua New Guinea Union Mission;Divisão Australasiana;31;;2802;331;;;0;3157;;;1;não
 1981;811;uniao;Papua New Guinea Union Mission;Papua New Guinea Union Mission;Divisão Australasiana;422;;58929;4608;;;684;62690;;;1;não
@@ -32091,7 +32091,7 @@
 1992;24;campo;Indiana Conference;Lake Union Conference;Divisão Norte-Americana;67;;5520;116;;;104;5480;;;1;não
 1992;352;campo;Illinois Conference;Lake Union Conference;Divisão Norte-Americana;93;;11731;395;;;480;11515;;;1;não
 1992;30;uniao;Lake Union Conference;Lake Union Conference;Divisão Norte-Americana;473;;66414;2006;;;1332;66497;;;1;não
-1992;1221;campo;Rocky Mountain Conference;Mid-America Union Conference;Divisão Norte-Americana;98;;13955;385;;;;13826;;;1;não
+1992;1221;campo;Rocky Mountain Conference;Mid-America Union Conference;Divisão Norte-Americana;98;;13955;385;;;482;13826;;;1;não
 1992;1220;campo;Kansas-Nebraska Conference;Mid-America Union Conference;Divisão Norte-Americana;104;;10899;351;;;165;10945;;;1;não
 1992;34;campo;Minnesota Conference;Mid-America Union Conference;Divisão Norte-Americana;61;;5218;189;;;79;5233;;;1;não
 1992;1203;campo;Iowa-Missouri Conference;Mid-America Union Conference;Divisão Norte-Americana;118;;10242;406;;;;10106;;;1;não

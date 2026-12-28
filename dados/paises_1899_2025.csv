@@ -69,6 +69,7 @@
 1902;Canadá;Canada;;55;;1751;sim;soma dos campos;5660
 1902;Dinamarca;Denmark;;20;;646;sim;soma dos campos;2626
 1902;Egito;Egypt;;2;;20;sim;soma dos campos;10215
+1902;Estados Unidos;United States of America;;;;56521;sim;soma dos campos;77698
 1902;Fiji;Fiji;;1;;136;sim;soma dos campos;129
 1902;Finlândia;Finland;;1;;66;sim;soma dos campos;2698
 1902;Ilhas Cook;Cook Is.;;1;;50;sim;soma dos campos;8
@@ -99,6 +100,7 @@
 1903;Dinamarca;Denmark;;19;;697;sim;soma dos campos;2657
 1903;Egito;Egypt;;1;;26;sim;soma dos campos;10354
 1903;Espanha;Spain;;;;8;sim;soma dos campos;18946
+1903;Estados Unidos;United States of America;;;;58636;sim;soma dos campos;79188
 1903;Fiji;Fiji;;4;;131;sim;soma dos campos;132
 1903;Finlândia;Finland;;1;;64;sim;soma dos campos;2725
 1903;Gana;Ghana;;;;7;sim;soma dos campos;2785
@@ -237,6 +239,7 @@
 1906;Zimbábue;Zimbabwe;;;;104;sim;soma dos campos;1222
 1906;Zâmbia;Zambia;;;;20;sim;soma dos campos;1554
 1906;África do Sul;South Africa;;16;;582;sim;soma dos campos;5697
+1907;Austrália;Australia;;75;;3138;sim;soma dos campos;4121
 1907;Bermudas;Bermuda;;1;;48;sim;soma dos campos;
 1907;Bolívia;Bolivia;;;;2;sim;soma dos campos;1953
 1907;Brasil;Brazil;;27;;1269;sim;soma dos campos;20983
@@ -312,6 +315,7 @@
 1908;Suíça;Switzerland;;28;;1041;sim;soma dos campos;3638
 1908;Tanzânia;Tanzania;;1;;15;sim;soma dos campos;4802
 1908;Tonga;Tonga;;1;;14;sim;soma dos campos;24
+1908;Zimbábue;Zimbabwe;;2;;99;sim;soma dos campos;1263
 1908;Zâmbia;Zambia;;1;;19;sim;soma dos campos;1533
 1908;África do Sul;South Africa;;;;680;sim;soma dos campos;5894
 1909;Argélia;Algeria;;;;9;sim;soma dos campos;5434
@@ -770,6 +774,7 @@
 1919;Haiti;Haiti;GC;14;;587;sim;soma dos campos;2183
 1919;Indonésia;Indonesia;FED;4;;158;sim;soma dos campos;46707
 1919;Itália;Italy;EUR;8;;123;sim;soma dos campos;36789
+1919;Japão;Japan;FED;14;;305;sim;soma dos campos;55612
 1919;Lesoto;Lesotho;GC;1;;55;sim;soma dos campos;315
 1919;Malaui;Malawi;GC;2;;629;sim;soma dos campos;1861
 1919;Mianmar;Myanmar;GC;4;;162;sim;soma dos campos;11809
@@ -787,6 +792,7 @@
 1919;Zâmbia;Zambia;GC;2;;56;sim;soma dos campos;1458
 1919;África do Sul;South Africa;GC;32;;1059;sim;soma dos campos;7043
 1920;Argélia;Algeria;EUR;4;;63;sim;soma dos campos;5846
+1920;Austrália;Australia;GC;123;;6010;sim;soma dos campos;5274
 1920;Bahamas;Bahamas;GC;2;;54;sim;soma dos campos;60
 1920;Bermudas;Bermuda;NAD;1;;58;sim;soma dos campos;
 1920;Bolívia;Bolivia;SAD;1;;25;sim;soma dos campos;2354
@@ -815,6 +821,7 @@
 1920;Irã;Iran;EUR;1;;20;sim;soma dos campos;9456
 1920;Islândia;Iceland;EUR;5;;137;sim;soma dos campos;98
 1920;Itália;Italy;EUR;8;;118;sim;soma dos campos;36968
+1920;Japão;Japan;FED;15;;286;sim;soma dos campos;56328
 1920;Letônia;Latvia;EUR;20;;1176;sim;soma dos campos;1861
 1920;Maurício;Mauritius;EUR;2;;110;sim;soma dos campos;406
 1920;México;Mexico;GC;7;;280;sim;soma dos campos;14580
@@ -1139,6 +1146,7 @@
 1929;Uruguai;Uruguay;SAD;7;;350;sim;soma dos campos;1700
 1929;Vanuatu;Vanuatu;SPD;4;;90;sim;soma dos campos;59
 1929;Áustria;Austria;CED;24;;1112;sim;soma dos campos;6665
+1930;Angola;Angola;AFR;;;251;sim;soma dos campos;3256
 1930;Austrália;Australia;SPD;157;;8096;sim;soma dos campos;6333
 1930;Bahamas;Bahamas;IAD;9;;242;sim;soma dos campos;68
 1930;Bermudas;Bermuda;NAD;2;;103;sim;soma dos campos;
@@ -1603,6 +1611,7 @@
 1937;Belize;Belize;IAD;8;;354;sim;soma dos campos;59
 1937;Bermudas;Bermuda;NAD;3;;173;sim;soma dos campos;
 1937;Bolívia;Bolivia;SAD;20;;1905;sim;soma dos campos;2870
+1937;Brasil;Brazil;SAD;79;;11221;sim;soma dos campos;38970
 1937;Bélgica;Belgium;EUD;15;;556;sim;soma dos campos;8233
 1937;Cabo Verde;Cabo Verde;EUD;1;;18;sim;soma dos campos;209
 1937;Canadá;Canada;NAD;146;;8285;sim;soma dos campos;11038
@@ -1655,6 +1664,7 @@
 1937;Serra Leoa;Sierra Leone;TED;2;;431;sim;soma dos campos;1608
 1937;Suécia;Sweden;TED;56;;2699;sim;soma dos campos;6301
 1937;Suíça;Switzerland;EUD;56;;2450;sim;soma dos campos;4164
+1937;Tailândia;Thailand;FED;3;;127;sim;soma dos campos;14711
 1937;Tanzânia;Tanzania;CED;7;;2102;sim;soma dos campos, aproximada;6087
 1937;Tchéquia;Czechia;CED;98;;2929;sim;soma dos campos;10889
 1937;Tonga;Tonga;SPD;4;;82;sim;soma dos campos;35
@@ -2068,6 +2078,7 @@
 1946;Angola;Angola;AFR;30;;2368;sim;soma dos campos;4167
 1946;Austrália;Australia;SPD;215;;14622;sim;soma dos campos;7638
 1946;Bangladesh;Bangladesh;SUD;12;;343;sim;soma dos campos;38193
+1946;Belize;Belize;IAD;11;;483;sim;soma dos campos;65
 1946;Bermudas;Bermuda;NAD;3;;232;sim;soma dos campos;
 1946;Bolívia;Bolivia;SAD;8;;2437;sim;soma dos campos;3021
 1946;Brasil;Brazil;SAD;132;;20654;sim;soma dos campos;48486
@@ -2082,10 +2093,12 @@
 1946;Equador;Ecuador;SAD;4;;257;sim;soma dos campos;3114
 1946;Eritreia;Eritrea;GC;1;;25;sim;soma dos campos;772
 1946;Espanha;Spain;EUD;10;;495;sim;soma dos campos;27120
+1946;Estados Unidos;United States of America;NAD;2595;;209746;sim;soma dos campos;140031
 1946;Etiópia;Ethiopia;GC;5;;305;sim;soma dos campos;17476
 1946;Fiji;Fiji;SPD;71;;1189;sim;soma dos campos;292
 1946;Filipinas;Philippines;FED;397;;27600;sim;soma dos campos;16703
 1946;Finlândia;Finland;TED;41;;3539;sim;soma dos campos;3876
+1946;Gana;Ghana;GC;18;;1546;sim;soma dos campos;4690
 1946;Grécia;Greece;EUD;5;;139;sim;soma dos campos;7526
 1946;Guatemala;Guatemala;IAD;15;;990;sim;soma dos campos;2746
 1946;Guiana;Guyana;IAD;41;;2943;sim;soma dos campos;382
@@ -2103,6 +2116,7 @@
 1946;Iraque;Iraq;GC;3;;70;sim;soma dos campos;4968
 1946;Irã;Iran;GC;7;;260;sim;soma dos campos;16072
 1946;Itália;Italy;EUD;37;;1290;sim;soma dos campos;45275
+1946;Jamaica;Jamaica;IAD;178;;11830;sim;soma dos campos;1332
 1946;Japão;Japan;FED;27;;600;sim;soma dos campos;79919
 1946;Libéria;Liberia;GC;4;;363;sim;soma dos campos;849
 1946;Mianmar;Myanmar;SUD;16;;697;sim;soma dos campos;16630
@@ -2115,7 +2129,9 @@
 1946;Peru;Peru;SAD;40;;9106;sim;soma dos campos;7133
 1946;Polinésia Francesa;Fr. Polynesia;SPD;2;;152;sim;soma dos campos;55
 1946;Polônia;Poland;TED;;;1966;sim;soma dos campos;26171
+1946;Porto Rico;Puerto Rico;IAD;32;;2438;sim;soma dos campos;
 1946;Reino Unido;United Kingdom;GC;98;;6268;sim;soma dos campos, aproximada;49272
+1946;República Dominicana;Dominican Rep.;IAD;22;;1886;sim;soma dos campos;2082
 1946;Romênia;Romania;EUD;551;;19000;sim;soma dos campos;16136
 1946;Serra Leoa;Sierra Leone;GC;14;;518;sim;soma dos campos;1866
 1946;Sri Lanka;Sri Lanka;SUD;5;;217;sim;soma dos campos;7288
@@ -2135,6 +2151,7 @@
 1947;Belize;Belize;IAD;12;;507;sim;soma dos campos;66
 1947;Bermudas;Bermuda;NAD;3;;242;sim;soma dos campos;
 1947;Bolívia;Bolivia;SAD;8;;2703;sim;soma dos campos;3029
+1947;Brasil;Brazil;SAD;138;;22119;sim;soma dos campos;49774
 1947;Bulgária;Bulgaria;EUD;39;;1751;sim;soma dos campos;6980
 1947;Canadá;Canada;NAD;136;;10515;sim;soma dos campos;12948
 1947;Chile;Chile;SAD;45;;3793;sim;soma dos campos;6251
@@ -2148,6 +2165,7 @@
 1947;Estados Unidos;United States of America;NAD;2611;;217422;sim;soma dos campos;141978
 1947;Etiópia;Ethiopia;GC;5;;305;sim;soma dos campos;17476
 1947;Fiji;Fiji;SPD;71;;758;sim;soma dos campos;295
+1947;Filipinas;Philippines;FED;472;;26209;sim;soma dos campos;17113
 1947;Finlândia;Finland;TED;45;;3789;sim;soma dos campos;3908
 1947;Gana;Ghana;GC;18;;1701;sim;soma dos campos;4775
 1947;Grécia;Greece;EUD;5;;146;sim;soma dos campos;7555
@@ -2219,6 +2237,7 @@
 1948;Estados Unidos;United States of America;NAD;2653;;224584;sim;soma dos campos;143951
 1948;Fiji;Fiji;SPD;71;;783;sim;soma dos campos;298
 1948;Filipinas;Philippines;FED;448;;29197;sim;soma dos campos;17533
+1948;Finlândia;Finland;TED;46;;4202;sim;soma dos campos;3940
 1948;França;France;EUD;57;;2481;sim;soma dos campos;41401
 1948;Gana;Ghana;GC;20;;1947;sim;soma dos campos;4861
 1948;Grécia;Greece;EUD;5;;158;sim;soma dos campos;7584
@@ -2226,6 +2245,7 @@
 1948;Guiana;Guyana;IAD;40;;3100;sim;soma dos campos;399
 1948;Guiana Francesa;French Guiana;IAD;;;6;sim;soma dos campos;
 1948;Haiti;Haiti;IAD;37;;7243;sim;soma dos campos;3161
+1948;Holanda;Netherlands;TED;35;;2067;sim;soma dos campos;9836
 1948;Honduras;Honduras;IAD;21;;868;sim;soma dos campos;1483
 1948;Hungria;Hungary;EUD;145;;5482;sim;soma dos campos;9293
 1948;Ilha Norfolk;Norfolk Island;SPD;1;;32;sim;soma dos campos;
@@ -2234,7 +2254,7 @@
 1948;Ilhas Pitcairn;Pitcairn Is.;SPD;1;;87;sim;soma dos campos;
 1948;Ilhas Salomão;Solomon Is.;SPD;30;;1597;sim;soma dos campos;102
 1948;Indonésia;Indonesia;FED;206;;8191;sim;soma dos campos;67261
-1948;Iraque;Iraq;GC;8;;63;sim;soma dos campos;5310
+1948;Iraque;Iraq;GC;3;;63;sim;soma dos campos;5310
 1948;Irã;Iran;GC;7;;274;sim;soma dos campos;16353
 1948;Islândia;Iceland;TED;6;;305;sim;soma dos campos;138
 1948;Itália;Italy;EUD;43;;1510;sim;soma dos campos;45826
@@ -2245,6 +2265,7 @@
 1948;Marrocos;Morocco;EUD;4;;125;sim;soma dos campos;8623
 1948;Maurício;Mauritius;EUD;13;;842;sim;soma dos campos;505
 1948;Mianmar;Myanmar;SUD;22;;1292;sim;soma dos campos;17173
+1948;México;Mexico;IAD;142;;10957;sim;soma dos campos;25866
 1948;Nicarágua;Nicaragua;IAD;9;;326;sim;soma dos campos;1256
 1948;Noruega;Norway;TED;75;;4396;sim;soma dos campos;3221
 1948;Nova Zelândia;New Zealand;SPD;49;;3936;sim;soma dos campos;1846
@@ -2264,6 +2285,7 @@
 1948;Serra Leoa;Sierra Leone;GC;3;;417;sim;soma dos campos;1934
 1948;Sri Lanka;Sri Lanka;SUD;8;;301;sim;soma dos campos;7593
 1948;Suriname;Suriname;IAD;2;;184;sim;soma dos campos;189
+1948;Suécia;Sweden;TED;58;;3317;sim;soma dos campos;6892
 1948;Suíça;Switzerland;EUD;56;;3048;sim;soma dos campos;4587
 1948;São Tomé e Príncipe;São Tomé and Principe;EUD;1;;129;sim;soma dos campos;61
 1948;Tailândia;Thailand;FED;2;;163;sim;soma dos campos;19319
@@ -2300,6 +2322,7 @@
 1949;El Salvador;El Salvador;IAD;9;;831;sim;soma dos campos;2135
 1949;Equador;Ecuador;SAD;3;;262;sim;soma dos campos;3417
 1949;Espanha;Spain;EUD;10;;660;sim;soma dos campos;27828
+1949;Estados Unidos;United States of America;NAD;2696;;231981;sim;soma dos campos;146052
 1949;Fiji;Fiji;SPD;58;;838;sim;soma dos campos;303
 1949;Filipinas;Philippines;FED;520;;31949;sim;soma dos campos;17984
 1949;Finlândia;Finland;TED;50;;4540;sim;soma dos campos;3973
@@ -2336,6 +2359,7 @@
 1949;México;Mexico;IAD;152;;11895;sim;soma dos campos;26728
 1949;Nicarágua;Nicaragua;IAD;9;;383;sim;soma dos campos;1292
 1949;Niue;Niue;SPD;;;1;sim;soma dos campos;
+1949;Noruega;Norway;TED;73;;4509;sim;soma dos campos;3251
 1949;Nova Caledônia;New Caledonia;SPD;;;9;sim;soma dos campos;
 1949;Nova Zelândia;New Zealand;SPD;48;;4135;sim;soma dos campos;1878
 1949;Papua-Nova Guiné;Papua New Guinea;SPD;72;;2317;sim;soma dos campos;1486
@@ -2369,6 +2393,8 @@
 1949;Venezuela;Venezuela;IAD;12;;1017;sim;soma dos campos;5308
 1949;Áustria;Austria;EUD;37;;2515;sim;soma dos campos;6918
 1949;Índia;India;SUD;155;;7280;sim;soma dos campos;355893
+1950;Alemanha;Germany;CED;856;;44226;sim;soma dos campos;69848
+1950;Angola;Angola;EUD;31;;4426;sim;soma dos campos;4552
 1950;Argentina;Argentina;SAD;67;;6754;sim;soma dos campos;17018
 1950;Argélia;Algeria;EUD;10;;412;sim;soma dos campos;9018
 1950;Austrália;Australia;SPD;227;;16917;sim;soma dos campos;8177
@@ -2392,11 +2418,13 @@
 1950;Equador;Ecuador;SAD;2;;395;sim;soma dos campos;3517
 1950;Eritreia;Eritrea;TED;1;;100;sim;soma dos campos;815
 1950;Espanha;Spain;EUD;10;;705;sim;soma dos campos;28077
+1950;Estados Unidos;United States of America;NAD;2739;;239294;sim;soma dos campos;154203
 1950;Etiópia;Ethiopia;TED;8;;554;sim;soma dos campos;17670
 1950;Fiji;Fiji;SPD;58;;863;sim;soma dos campos;310
 1950;Filipinas;Philippines;FED;557;;34611;sim;soma dos campos;18850
 1950;Finlândia;Finland;TED;52;;4728;sim;soma dos campos;4008
 1950;França;France;EUD;62;;2684;sim;soma dos campos;41883
+1950;Gana;Ghana;GC;30;;3042;sim;soma dos campos;5081
 1950;Grécia;Greece;EUD;5;;173;sim;soma dos campos;7651
 1950;Guatemala;Guatemala;IAD;17;;1398;sim;soma dos campos;3097
 1950;Guiana;Guyana;IAD;43;;3446;sim;soma dos campos;418
@@ -2411,6 +2439,7 @@
 1950;Ilhas Pitcairn;Pitcairn Is.;SPD;1;;91;sim;soma dos campos;
 1950;Ilhas Salomão;Solomon Is.;SPD;29;;1975;sim;soma dos campos;109
 1950;Ilhas Turcas e Caicos;Turks and Caicos Is.;IAD;2;;44;sim;soma dos campos;5
+1950;Indonésia;Indonesia;FED;197;;9500;sim;soma dos campos;68799
 1950;Iraque;Iraq;GC;3;;86;sim;soma dos campos;5653
 1950;Irlanda;Ireland;GC;2;;34;sim;soma dos campos;2913
 1950;Irã;Iran;GC;6;;218;sim;soma dos campos;16511
@@ -2438,12 +2467,15 @@
 1950;Porto Rico;Puerto Rico;IAD;40;;3067;sim;soma dos campos;2229
 1950;Portugal;Portugal;EUD;22;;1257;sim;soma dos campos;8419
 1950;Quiribati;Kiribati;SPD;;;30;sim;soma dos campos;38
+1950;Reino Unido;United Kingdom;GC;100;;6632;sim;soma dos campos;50121
 1950;República Dominicana;Dominican Rep.;IAD;25;;2019;sim;soma dos campos;2380
 1950;Reunião;Réunion;EUD;6;;226;sim;soma dos campos;249
 1950;Romênia;Romania;EUD;551;;33750;sim;soma dos campos;16397
 1950;Seicheles;Seychelles;EUD;1;;79;sim;soma dos campos;38
+1950;Serra Leoa;Sierra Leone;GC;17;;549;sim;soma dos campos;2000
 1950;Sri Lanka;Sri Lanka;SUD;10;;400;sim;soma dos campos;7811
 1950;Suriname;Suriname;IAD;2;;224;sim;soma dos campos;196
+1950;Suécia;Sweden;TED;59;;3433;sim;soma dos campos;7017
 1950;Suíça;Switzerland;EUD;57;;3088;sim;soma dos campos;4693
 1950;São Tomé e Príncipe;São Tomé and Principe;EUD;1;;174;sim;soma dos campos;61
 1950;Tailândia;Thailand;FED;2;;206;sim;soma dos campos;20428
@@ -2459,11 +2491,13 @@
 1951;Angola;Angola;EUD;29;;5049;sim;soma dos campos;4603
 1951;Argentina;Argentina;SAD;67;;7116;sim;soma dos campos;17356
 1951;Argélia;Algeria;EUD;11;;477;sim;soma dos campos;9270
+1951;Austrália;Australia;SPD;209;;17587;sim;soma dos campos;8419
 1951;Bahamas;Bahamas;IAD;19;;790;sim;soma dos campos;85
 1951;Bangladesh;Bangladesh;SUD;14;;509;sim;soma dos campos;42022
 1951;Belize;Belize;IAD;15;;436;sim;soma dos campos;71
 1951;Bermudas;Bermuda;NAD;3;;463;sim;soma dos campos;38
 1951;Bolívia;Bolivia;SAD;8;;3532;sim;soma dos campos;3137
+1951;Brasil;Brazil;SAD;145;;29104;sim;soma dos campos;55019
 1951;Bulgária;Bulgaria;EUD;39;;2201;sim;soma dos campos;7314
 1951;Bélgica;Belgium;EUD;14;;921;sim;soma dos campos;8656
 1951;Cabo Verde;Cabo Verde;EUD;3;;152;sim;soma dos campos;187
@@ -2518,6 +2552,7 @@
 1951;Nicarágua;Nicaragua;IAD;9;;410;sim;soma dos campos;1370
 1951;Noruega;Norway;TED;74;;4620;sim;soma dos campos;3296
 1951;Nova Caledônia;New Caledonia;SPD;;;9;sim;soma dos campos;65
+1951;Nova Zelândia;New Zealand;SPD;41;;4319;sim;soma dos campos;1951
 1951;Papua-Nova Guiné;Papua New Guinea;SPD;89;;3400;sim;soma dos campos;1575
 1951;Paquistão;Pakistan;SUD;13;;954;sim;soma dos campos;36582
 1951;Paraguai;Paraguay;SAD;6;;272;sim;soma dos campos;1538
@@ -2533,6 +2568,7 @@
 1951;Romênia;Romania;EUD;551;;36790;sim;soma dos campos;16626
 1951;Seicheles;Seychelles;EUD;1;;79;sim;soma dos campos;39
 1951;Serra Leoa;Sierra Leone;TED;20;;520;sim;soma dos campos;2023
+1951;Sri Lanka;Sri Lanka;SUD;10;;465;sim;soma dos campos;7956
 1951;Suriname;Suriname;IAD;2;;213;sim;soma dos campos;201
 1951;Suécia;Sweden;TED;60;;3406;sim;soma dos campos;7073
 1951;Suíça;Switzerland;EUD;57;;3151;sim;soma dos campos;4748
@@ -2541,6 +2577,7 @@
 1951;Taiwan;Taiwan;GC;2;;130;sim;soma dos campos;7863
 1951;Tunísia;Tunisia;EUD;2;;78;sim;soma dos campos;3682
 1951;Turquia;Turkey;MED;1;;78;sim;soma dos campos;21644
+1951;Uganda;Uganda;AFR;46;;1673;sim;soma dos campos;5911
 1951;Uruguai;Uruguay;SAD;14;;1732;sim;soma dos campos;2256
 1951;Vanuatu;Vanuatu;SPD;6;;579;sim;soma dos campos;52
 1951;Venezuela;Venezuela;IAD;11;;888;sim;soma dos campos;5733
@@ -2548,6 +2585,7 @@
 1951;Índia;India;SUD;;;8226;sim;soma dos campos;353870
 1952;Alemanha;Germany;CED;867;;44296;sim;soma dos campos;69827
 1952;Angola;Angola;EUD;30;;6077;sim;soma dos campos;4652
+1952;Argentina;Argentina;SAD;70;;7578;sim;soma dos campos;17699
 1952;Argélia;Algeria;EUD;12;;494;sim;soma dos campos;9521
 1952;Austrália;Australia;SPD;235;;18439;sim;soma dos campos;8631
 1952;Bangladesh;Bangladesh;SUD;18;;618;sim;soma dos campos;42893
@@ -2559,6 +2597,7 @@
 1952;Bélgica;Belgium;EUD;14;;923;sim;soma dos campos;8697
 1952;Cabo Verde;Cabo Verde;EUD;2;;160;sim;soma dos campos, aproximada;189
 1952;Canadá;Canada;NAD;150;;11950;sim;soma dos campos;14483
+1952;Chile;Chile;SAD;48;;5045;sim;soma dos campos;6892
 1952;China;China;CHI;278;;21168;sim;soma dos campos;565131
 1952;Colômbia;Colombia;IAD;40;;4662;sim;soma dos campos;12406
 1952;Congo (Rep. Democrática);Dem. Rep. Congo;AFR;21;;2924;sim;soma dos campos;12804
@@ -2571,6 +2610,7 @@
 1952;Equador;Ecuador;SAD;4;;510;sim;soma dos campos;3702
 1952;Eritreia;Eritrea;TED;2;;154;sim;soma dos campos;840
 1952;Espanha;Spain;EUD;13;;820;sim;soma dos campos;28406
+1952;Estados Unidos;United States of America;NAD;;;256000;sim;soma dos campos;158794
 1952;Etiópia;Ethiopia;TED;7;;704;sim;soma dos campos;18326
 1952;Fiji;Fiji;SPD;40;;1063;sim;soma dos campos;323
 1952;Filipinas;Philippines;FED;617;;40849;sim;soma dos campos;20329
@@ -2603,6 +2643,7 @@
 1952;Maurício;Mauritius;EUD;13;;899;sim;soma dos campos;557
 1952;Mianmar;Myanmar;SUD;27;;1682;sim;soma dos campos;18418
 1952;Moçambique;Mozambique;EUD;5;;397;sim;soma dos campos;6051
+1952;México;Mexico;IAD;168;;15927;sim;soma dos campos;29090
 1952;Nicarágua;Nicaragua;IAD;9;;543;sim;soma dos campos;1409
 1952;Noruega;Norway;TED;74;;4628;sim;soma dos campos;3328
 1952;Nova Caledônia;New Caledonia;SPD;;;9;sim;soma dos campos;66
@@ -2636,21 +2677,25 @@
 1952;Vanuatu;Vanuatu;SPD;3;;623;sim;soma dos campos;53
 1952;Venezuela;Venezuela;IAD;11;;1031;sim;soma dos campos;5981
 1952;Áustria;Austria;EUD;40;;2619;sim;soma dos campos;6927
+1952;Índia;India;SUD;191;;9046;sim;soma dos campos;361875
 1953;Alemanha;Germany;CED;871;;43713;sim;soma dos campos;69935
 1953;Angola;Angola;EUD;30;;7263;sim;soma dos campos;4706
 1953;Argentina;Argentina;SAD;70;;7922;sim;soma dos campos;18041
 1953;Argélia;Algeria;EUD;12;;514;sim;soma dos campos;9773
 1953;Austrália;Australia;SPD;244;;19062;sim;soma dos campos;8816
 1953;Bangladesh;Bangladesh;SUD;18;;788;sim;soma dos campos;43791
+1953;Belize;Belize;IAD;15;;636;sim;soma dos campos;76
 1953;Bermudas;Bermuda;NAD;3;;622;sim;soma dos campos;39
 1953;Bolívia;Bolivia;SAD;8;;4618;sim;soma dos campos;3241
 1953;Brasil;Brazil;SAD;174;;33978;sim;soma dos campos;58434
 1953;Bulgária;Bulgaria;EUD;39;;3172;sim;soma dos campos;7416
 1953;Bélgica;Belgium;EUD;14;;922;sim;soma dos campos;8742
+1953;Canadá;Canada;NAD;152;;12212;sim;soma dos campos;14898
 1953;Chile;Chile;SAD;52;;5368;sim;soma dos campos;7034
 1953;China;China;CHI;278;;21168;sim;soma dos campos;577557
-1953;Chipre;Cyprus;MED;;;31;sim;soma dos campos;517
+1953;Chipre;Cyprus;MED;1;;31;sim;soma dos campos;517
 1953;Colômbia;Colombia;IAD;40;;5213;sim;soma dos campos;12746
+1953;Congo (Rep. Democrática);Dem. Rep. Congo;AFR;23;;3289;sim;soma dos campos;13069
 1953;Coreia do Norte;North Korea;FED;1;;750;sim;soma dos campos;10177
 1953;Coreia do Sul;South Korea;FED;37;;3623;sim;soma dos campos;20775
 1953;Costa do Marfim;Côte d'Ivoire;TED;2;;114;sim;soma dos campos;2965
@@ -2663,9 +2708,12 @@
 1953;Estados Unidos;United States of America;NAD;;;262926;sim;soma dos campos;161168
 1953;Etiópia;Ethiopia;TED;8;;907;sim;soma dos campos;18675
 1953;Fiji;Fiji;SPD;44;;1135;sim;soma dos campos;331
+1953;Filipinas;Philippines;FED;672;;44253;sim;soma dos campos;21133
+1953;Finlândia;Finland;TED;54;;5149;sim;soma dos campos;4140
 1953;França;France;EUD;64;;2898;sim;soma dos campos, aproximada;43228
 1953;Gana;Ghana;TED;42;;4933;sim;soma dos campos;5554
 1953;Grécia;Greece;EUD;5;;207;sim;soma dos campos;7841
+1953;Guatemala;Guatemala;IAD;16;;1833;sim;soma dos campos;3349
 1953;Guiana;Guyana;IAD;41;;4244;sim;soma dos campos;455
 1953;Haiti;Haiti;IAD;39;;10659;sim;soma dos campos;3420
 1953;Holanda;Netherlands;TED;37;;2240;sim;soma dos campos;10494
@@ -2690,6 +2738,7 @@
 1953;Mianmar;Myanmar;SUD;26;;1848;sim;soma dos campos;18780
 1953;Moçambique;Mozambique;EUD;6;;488;sim;soma dos campos;6123
 1953;México;Mexico;IAD;179;;16373;sim;soma dos campos;29899
+1953;Nicarágua;Nicaragua;IAD;12;;692;sim;soma dos campos;1450
 1953;Noruega;Norway;TED;74;;4716;sim;soma dos campos;3361
 1953;Nova Caledônia;New Caledonia;SPD;;;11;sim;soma dos campos;67
 1953;Nova Zelândia;New Zealand;SPD;53;;4740;sim;soma dos campos;2048
@@ -2709,6 +2758,7 @@
 1953;Sri Lanka;Sri Lanka;SUD;11;;525;sim;soma dos campos;8275
 1953;Sudão;Sudan;MED;1;;3;sim;soma dos campos;6766
 1953;Suriname;Suriname;IAD;2;;243;sim;soma dos campos;212
+1953;Suécia;Sweden;TED;59;;3341;sim;soma dos campos;7171
 1953;Suíça;Switzerland;EUD;59;;3222;sim;soma dos campos;4876
 1953;São Tomé e Príncipe;São Tomé and Principe;EUD;1;;218;sim;soma dos campos;63
 1953;Tailândia;Thailand;FED;3;;297;sim;soma dos campos;22109
@@ -2718,12 +2768,19 @@
 1953;Uganda;Uganda;AFR;16;;2414;sim;soma dos campos;6249
 1953;Uruguai;Uruguay;SAD;16;;1878;sim;soma dos campos;2308
 1953;Vanuatu;Vanuatu;SPD;10;;833;sim;soma dos campos;54
+1953;Venezuela;Venezuela;IAD;12;;1250;sim;soma dos campos;6235
+1953;Áustria;Austria;EUD;41;;2611;sim;soma dos campos;6932
 1953;Índia;India;SUD;199;;10049;sim;soma dos campos;370105
+1954;Alemanha;Germany;CED;870;;43377;sim;soma dos campos;70105
 1954;Angola;Angola;EUD;52;;8176;sim;soma dos campos;4767
+1954;Argentina;Argentina;SAD;70;;8236;sim;soma dos campos;18381
+1954;Argélia;Algeria;EUD;12;;540;sim;soma dos campos;10014
 1954;Austrália;Australia;SPD;246;;19589;sim;soma dos campos;8999
 1954;Bangladesh;Bangladesh;SUD;18;;791;sim;soma dos campos;44741
 1954;Belize;Belize;IAD;16;;733;sim;soma dos campos;78
+1954;Bermudas;Bermuda;NAD;3;;673;sim;soma dos campos;39
 1954;Bolívia;Bolivia;SAD;8;;5020;sim;soma dos campos;3298
+1954;Brasil;Brazil;SAD;184;;36662;sim;soma dos campos;60235
 1954;Bulgária;Bulgaria;EUD;39;;3197;sim;soma dos campos;7476
 1954;Bélgica;Belgium;EUD;14;;928;sim;soma dos campos;8788
 1954;Canadá;Canada;NAD;153;;12639;sim;soma dos campos;15319
@@ -2734,9 +2791,11 @@
 1954;Coreia do Norte;North Korea;FED;1;;750;sim;soma dos campos;10243
 1954;Coreia do Sul;South Korea;FED;43;;4565;sim;soma dos campos;21416
 1954;Cuba;Cuba;IAD;72;;4718;sim;soma dos campos;6413
+1954;Egito;Egypt;MED;16;;788;sim;soma dos campos;23213
 1954;El Salvador;El Salvador;IAD;17;;1291;sim;soma dos campos;2398
 1954;Equador;Ecuador;SAD;4;;654;sim;soma dos campos;3902
 1954;Eritreia;Eritrea;TED;3;;200;sim;soma dos campos;870
+1954;Estados Unidos;United States of America;NAD;;;272494;sim;soma dos campos;163636
 1954;Etiópia;Ethiopia;TED;10;;1067;sim;soma dos campos;19038
 1954;Fiji;Fiji;SPD;46;;1397;sim;soma dos campos;340
 1954;Filipinas;Philippines;FED;691;;47466;sim;soma dos campos;21983
@@ -2762,6 +2821,7 @@
 1954;Jamaica;Jamaica;IAD;259;;22155;sim;soma dos campos;1533
 1954;Japão;Japan;FED;44;;3007;sim;soma dos campos;91408
 1954;Jordânia;Jordan;MED;3;;127;sim;soma dos campos;584
+1954;Madagascar;Madagascar;EUD;46;;1443;sim;soma dos campos;4377
 1954;Maurício;Mauritius;EUD;18;;951;sim;soma dos campos;585
 1954;Mianmar;Myanmar;SUD;27;;1943;sim;soma dos campos;19157
 1954;Moçambique;Mozambique;EUD;6;;603;sim;soma dos campos;6197
@@ -2770,6 +2830,7 @@
 1954;Noruega;Norway;TED;71;;4742;sim;soma dos campos;3394
 1954;Nova Caledônia;New Caledonia;SPD;;;18;sim;soma dos campos;68
 1954;Nova Zelândia;New Zealand;SPD;53;;4919;sim;soma dos campos;2095
+1954;Papua-Nova Guiné;Papua New Guinea;SPD;;;6941;sim;soma dos campos;1694
 1954;Paquistão;Pakistan;SUD;15;;1198;sim;soma dos campos;39137
 1954;Paraguai;Paraguay;SAD;6;;363;sim;soma dos campos;1645
 1954;Peru;Peru;SAD;75;;15854;sim;soma dos campos;8579
@@ -2779,6 +2840,7 @@
 1954;Quiribati;Kiribati;SPD;1;;88;sim;soma dos campos;41
 1954;Quênia;Kenya;AFR;147;;26320;sim;soma dos campos;6348
 1954;Reino Unido;United Kingdom;TED;109;;7535;sim;soma dos campos, aproximada;50958
+1954;República Dominicana;Dominican Rep.;IAD;27;;2646;sim;soma dos campos;2689
 1954;Reunião;Réunion;EUD;7;;311;sim;soma dos campos;289
 1954;Seicheles;Seychelles;EUD;1;;77;sim;soma dos campos;40
 1954;Sri Lanka;Sri Lanka;SUD;11;;559;sim;soma dos campos;8446
@@ -2798,6 +2860,8 @@
 1954;Venezuela;Venezuela;IAD;17;;1451;sim;soma dos campos;6493
 1954;Áustria;Austria;EUD;40;;2636;sim;soma dos campos;6940
 1954;Índia;India;SUD;211;;11190;sim;soma dos campos;378687
+1955;Alemanha;Germany;CED;867;;43144;sim;soma dos campos;70334
+1955;Angola;Angola;EUD;50;;9075;sim;soma dos campos, aproximada;4833
 1955;Argentina;Argentina;SAD;71;;8730;sim;soma dos campos;18716
 1955;Austrália;Australia;SPD;252;;20298;sim;soma dos campos;9205
 1955;Bahamas;Bahamas;IAD;23;;759;sim;soma dos campos;94
@@ -2805,8 +2869,10 @@
 1955;Belize;Belize;IAD;16;;804;sim;soma dos campos;80
 1955;Bermudas;Bermuda;NAD;3;;704;sim;soma dos campos;40
 1955;Bolívia;Bolivia;SAD;8;;5918;sim;soma dos campos;3358
+1955;Brasil;Brazil;SAD;193;;39697;sim;soma dos campos;62101
 1955;Bulgária;Bulgaria;EUD;39;;3197;sim;soma dos campos;7534
 1955;Bélgica;Belgium;EUD;14;;939;sim;soma dos campos;8835
+1955;Canadá;Canada;NAD;154;;13170;sim;soma dos campos;15728
 1955;Chile;Chile;SAD;55;;6076;sim;soma dos campos;7332
 1955;China;China;CHI;278;;21168;sim;soma dos campos;603547
 1955;Chipre;Cyprus;MED;1;;29;sim;soma dos campos;534
@@ -2819,6 +2885,7 @@
 1955;El Salvador;El Salvador;IAD;17;;1391;sim;soma dos campos;2457
 1955;Equador;Ecuador;SAD;5;;746;sim;soma dos campos;4006
 1955;Eritreia;Eritrea;TED;3;;200;sim;soma dos campos;886
+1955;Estados Unidos;United States of America;NAD;;;279604;sim;soma dos campos;166200
 1955;Etiópia;Ethiopia;TED;10;;1201;sim;soma dos campos;19420
 1955;Fiji;Fiji;SPD;47;;1381;sim;soma dos campos;349
 1955;Filipinas;Philippines;FED;699;;51247;sim;soma dos campos;22881
@@ -2848,10 +2915,15 @@
 1955;Japão;Japan;FED;44;;3215;sim;soma dos campos;92425
 1955;Jordânia;Jordan;MED;3;;143;sim;soma dos campos;626
 1955;Libéria;Liberia;TED;8;;685;sim;soma dos campos;1016
+1955;Madagascar;Madagascar;EUD;46;;1695;sim;soma dos campos;4490
 1955;Maurício;Mauritius;EUD;13;;993;sim;soma dos campos;600
+1955;Mianmar;Myanmar;SUD;26;;1923;sim;soma dos campos;19550
+1955;México;Mexico;IAD;183;;19136;sim;soma dos campos;31651
 1955;Nicarágua;Nicaragua;IAD;12;;838;sim;soma dos campos;1536
+1955;Noruega;Norway;TED;72;;4753;sim;soma dos campos;3429
 1955;Nova Caledônia;New Caledonia;SPD;1;;21;sim;soma dos campos;69
 1955;Nova Zelândia;New Zealand;SPD;54;;5069;sim;soma dos campos;2140
+1955;Papua-Nova Guiné;Papua New Guinea;SPD;108;;7790;sim;soma dos campos;1739
 1955;Paquistão;Pakistan;SUD;16;;1062;sim;soma dos campos;40098
 1955;Paraguai;Paraguay;SAD;6;;413;sim;soma dos campos;1682
 1955;Peru;Peru;SAD;75;;16491;sim;soma dos campos;8822
@@ -2859,8 +2931,10 @@
 1955;Porto Rico;Puerto Rico;IAD;61;;3912;sim;soma dos campos;2303
 1955;Portugal;Portugal;EUD;21;;1646;sim;soma dos campos;8663
 1955;Quiribati;Kiribati;SPD;2;;97;sim;soma dos campos;42
+1955;Quênia;Kenya;AFR;157;;26553;sim;soma dos campos, aproximada;6529
 1955;Reino Unido;United Kingdom;TED;109;;7813;sim;soma dos campos, aproximada;51177
 1955;República Dominicana;Dominican Rep.;IAD;26;;2720;sim;soma dos campos;2778
+1955;Reunião;Réunion;EUD;8;;331;sim;soma dos campos;300
 1955;Romênia;Romania;EUD;551;;31045;sim;soma dos campos;17475
 1955;Seicheles;Seychelles;EUD;1;;77;sim;soma dos campos;40
 1955;Serra Leoa;Sierra Leone;TED;9;;755;sim;soma dos campos;2121
@@ -2872,19 +2946,24 @@
 1955;São Tomé e Príncipe;São Tomé and Principe;EUD;1;;234;sim;soma dos campos;65
 1955;Tailândia;Thailand;FED;5;;374;sim;soma dos campos;23343
 1955;Taiwan;Taiwan;FED;9;;871;sim;soma dos campos;9104
+1955;Tanzânia;Tanzania;AFR;62;;10046;sim;soma dos campos, aproximada;8645
 1955;Turquia;Turkey;MED;1;;67;sim;soma dos campos;24311
+1955;Uganda;Uganda;AFR;22;;2912;sim;soma dos campos, aproximada;6614
 1955;Uruguai;Uruguay;SAD;17;;2057;sim;soma dos campos;2367
 1955;Vanuatu;Vanuatu;SPD;12;;1057;sim;soma dos campos;57
 1955;Venezuela;Venezuela;IAD;20;;1615;sim;soma dos campos;6756
 1955;Áustria;Austria;EUD;40;;2683;sim;soma dos campos;6947
+1955;Índia;India;SUD;;;12130;sim;soma dos campos;387701
 1956;Alemanha;Germany;CED;865;;42769;sim;soma dos campos;70614
 1956;Angola;Angola;EUD;50;;9707;sim;soma dos campos, aproximada;4904
 1956;Argentina;Argentina;SAD;76;;9369;sim;soma dos campos;19050
-1956;Bahamas;Bahamas;IAD;;;794;sim;soma dos campos;98
+1956;Austrália;Australia;SPD;255;;21118;sim;soma dos campos;9425
+1956;Bahamas;Bahamas;IAD;25;;794;sim;soma dos campos;98
 1956;Bangladesh;Bangladesh;SUD;18;;732;sim;soma dos campos;46854
 1956;Belize;Belize;IAD;16;;814;sim;soma dos campos;82
 1956;Bermudas;Bermuda;NAD;3;;720;sim;soma dos campos;40
 1956;Bolívia;Bolivia;SAD;10;;6974;sim;soma dos campos;3421
+1956;Brasil;Brazil;SAD;208;;42042;sim;soma dos campos;64034
 1956;Bulgária;Bulgaria;EUD;39;;3197;sim;soma dos campos;7587
 1956;Bélgica;Belgium;EUD;15;;965;sim;soma dos campos;8882
 1956;Canadá;Canada;NAD;156;;13648;sim;soma dos campos;16160
@@ -2893,7 +2972,7 @@
 1956;Chipre;Cyprus;MED;1;;24;sim;soma dos campos;543
 1956;Colômbia;Colombia;IAD;48;;7328;sim;soma dos campos;13862
 1956;Coreia do Norte;North Korea;FED;1;;750;sim;soma dos campos;10600
-1956;Coreia do Sul;South Korea;FED;;;6108;sim;soma dos campos;22874
+1956;Coreia do Sul;South Korea;FED;52;;6108;sim;soma dos campos;22874
 1956;Costa Rica;Costa Rica;IAD;25;;1555;sim;soma dos campos;1144
 1956;Costa do Marfim;Côte d'Ivoire;TED;2;;115;sim;soma dos campos;3230
 1956;Cuba;Cuba;IAD;70;;4949;sim;soma dos campos;6676
@@ -2902,8 +2981,10 @@
 1956;Equador;Ecuador;SAD;6;;832;sim;soma dos campos;4115
 1956;Eritreia;Eritrea;TED;3;;117;sim;soma dos campos;903
 1956;Estados Unidos;United States of America;NAD;;;285649;sim;soma dos campos;168825
+1956;Etiópia;Ethiopia;TED;10;;1379;sim;soma dos campos;19819
+1956;Fiji;Fiji;SPD;46;;1530;sim;soma dos campos;359
 1956;Filipinas;Philippines;FED;728;;54625;sim;soma dos campos;23826
-1956;Finlândia;Finland;TED;;;5301;sim;soma dos campos;4282
+1956;Finlândia;Finland;TED;58;;5301;sim;soma dos campos;4282
 1956;França;France;EUD;64;;3088;sim;soma dos campos, aproximada;44589
 1956;Gana;Ghana;TED;47;;5911;sim;soma dos campos;6110
 1956;Groenlândia;Greenland;TED;;;3;sim;soma dos campos;27
@@ -2937,10 +3018,11 @@
 1956;Nova Caledônia;New Caledonia;SPD;1;;29;sim;soma dos campos;71
 1956;Nova Zelândia;New Zealand;SPD;53;;5134;sim;soma dos campos;2185
 1956;Panamá;Panama;IAD;41;;3170;sim;soma dos campos;1006
+1956;Papua-Nova Guiné;Papua New Guinea;SPD;119;;8999;sim;soma dos campos;1787
 1956;Paquistão;Pakistan;SUD;18;;1050;sim;soma dos campos;41114
 1956;Paraguai;Paraguay;SAD;6;;459;sim;soma dos campos;1720
-1956;Peru;Peru;SAD;;;17546;sim;soma dos campos;9073
-1956;Polinésia Francesa;Fr. Polynesia;SPD;5;;428;sim;soma dos campos;76
+1956;Peru;Peru;SAD;77;;17546;sim;soma dos campos;9073
+1956;Polinésia Francesa;Fr. Polynesia;SPD;5;;423;sim;soma dos campos;76
 1956;Polônia;Poland;TED;81;;3150;sim;soma dos campos;27536
 1956;Porto Rico;Puerto Rico;IAD;64;;4756;sim;soma dos campos;2315
 1956;Portugal;Portugal;EUD;22;;1715;sim;soma dos campos;8704
@@ -2966,7 +3048,7 @@
 1956;Vanuatu;Vanuatu;SPD;12;;1254;sim;soma dos campos;58
 1956;Venezuela;Venezuela;IAD;22;;1858;sim;soma dos campos;7024
 1956;Áustria;Austria;EUD;40;;2672;sim;soma dos campos;6952
-1956;Índia;India;SUD;;;12961;sim;soma dos campos;396989
+1956;Índia;India;SUD;227;;12961;sim;soma dos campos;396989
 1957;Alemanha;Germany;CED;864;;42536;sim;soma dos campos;71088
 1957;Angola;Angola;EUD;50;;10561;sim;soma dos campos, aproximada;4981
 1957;Argentina;Argentina;SAD;77;;9706;sim;soma dos campos;19383
@@ -3062,6 +3144,7 @@
 1957;Vietnã;Vietnam;FED;6;;505;sim;soma dos campos;29754
 1957;Áustria;Austria;EUD;40;;2693;sim;soma dos campos;6966
 1957;Índia;India;SUD;238;;14275;sim;soma dos campos;406254
+1958;Alemanha;Germany;CED;863;;42455;sim;soma dos campos;71695
 1958;Angola;Angola;EUD;52;;12164;sim;soma dos campos;5061
 1958;Argentina;Argentina;SAD;79;;10338;sim;soma dos campos;19714
 1958;Austrália;Australia;SPD;259;;22617;sim;soma dos campos;9848
@@ -3204,8 +3287,9 @@
 1959;Hungria;Hungary;EUD;163;;6225;sim;soma dos campos;9937
 1959;Ilhas Cayman;Cayman Is.;IAD;4;;208;sim;soma dos campos;8
 1959;Ilhas Cook;Cook Is.;SPD;14;;398;sim;soma dos campos;17
-1959;Ilhas Pitcairn;Pitcairn Is.;SPD;;;99;sim;soma dos campos;
+1959;Ilhas Pitcairn;Pitcairn Is.;SPD;1;;99;sim;soma dos campos;
 1959;Ilhas Salomão;Solomon Is.;SPD;49;;4128;sim;soma dos campos;136
+1959;Indonésia;Indonesia;FED;325;;18172;sim;soma dos campos;85893
 1959;Irã;Iran;MED;7;;240;sim;soma dos campos;20847
 1959;Islândia;Iceland;TED;8;;403;sim;soma dos campos;172
 1959;Israel;Israel;EUD;1;;37;sim;soma dos campos;1836
@@ -3235,7 +3319,7 @@
 1959;Polônia;Poland;TED;64;;3387;sim;soma dos campos;29133
 1959;Porto Rico;Puerto Rico;IAD;69;;4858;sim;soma dos campos;2342
 1959;Portugal;Portugal;EUD;23;;2051;sim;soma dos campos;8840
-1959;Quiribati;Kiribati;SPD;;;119;sim;soma dos campos;46
+1959;Quiribati;Kiribati;SPD;1;;119;sim;soma dos campos;46
 1959;Quênia;Kenya;AFR;187;;31385;sim;soma dos campos, aproximada;7423
 1959;Reino Unido;United Kingdom;TED;111;;8921;sim;soma dos campos, aproximada;52226
 1959;República Dominicana;Dominican Rep.;IAD;30;;3381;sim;soma dos campos;3165
@@ -3277,7 +3361,7 @@
 1960;Canadá;Canada;NAD;165;;14512;sim;soma dos campos;17899
 1960;Chile;Chile;SAD;62;;7120;sim;soma dos campos;8153
 1960;China;China;CHI;278;;21168;sim;soma dos campos;654802
-1960;Chipre;Cyprus;MED;;;26;sim;soma dos campos;586
+1960;Chipre;Cyprus;MED;1;;26;sim;soma dos campos;586
 1960;Colômbia;Colombia;IAD;61;;11866;sim;soma dos campos;15606
 1960;Coreia do Norte;North Korea;FED;26;;866;sim;soma dos campos;11723
 1960;Coreia do Sul;South Korea;FED;104;;12537;sim;soma dos campos;26115
@@ -3748,6 +3832,7 @@
 1964;Libéria;Liberia;TED;12;;2024;sim;soma dos campos;1259
 1964;Líbano;Lebanon;MED;6;;527;sim;soma dos campos;2031
 1964;Líbia;Libya;MED;1;;38;sim;soma dos campos;1754
+1964;Madagascar;Madagascar;EUD;;;3754;sim;soma dos campos;5670
 1964;Marrocos;Morocco;EUD;5;;165;sim;soma dos campos;12899
 1964;Maurício;Mauritius;EUD;14;;1370;sim;soma dos campos;737
 1964;Mianmar;Myanmar;SUD;54;;3258;sim;soma dos campos;23737
@@ -3881,6 +3966,7 @@
 1965;Reunião;Réunion;EUD;9;;534;sim;soma dos campos;419
 1965;Romênia;Romania;EUD;511;;34069;sim;soma dos campos;18713
 1965;Ruanda;Rwanda;AFR;340;;63570;sim;soma dos campos;3423
+1965;Seicheles;Seychelles;AFR;1;;61;sim;soma dos campos;48
 1965;Senegal;Senegal;EUD;1;;20;sim;soma dos campos;3850
 1965;Serra Leoa;Sierra Leone;TED;19;;2637;sim;soma dos campos;2469
 1965;Sri Lanka;Sri Lanka;SUD;13;;775;sim;soma dos campos;10917
@@ -4453,9 +4539,11 @@
 1971;Belize;Belize;IAD;20;;2077;sim;soma dos campos;123
 1971;Bermudas;Bermuda;NAD;6;;1204;sim;soma dos campos;53
 1971;Bolívia;Bolivia;SAD;56;;23358;sim;soma dos campos;4694
+1971;Brasil;Brazil;SAD;603;;173837;sim;soma dos campos;97739
 1971;Bulgária;Bulgaria;EUD;70;;2803;sim;soma dos campos;8539
 1971;Burundi;Burundi;AFR;52;;8395;sim;soma dos campos;3617
 1971;Cabo Verde;Cabo Verde;EUD;4;;418;sim;soma dos campos;294
+1971;Canadá;Canada;NAD;188;;20190;sim;soma dos campos;21896
 1971;Chile;Chile;SAD;97;;18469;sim;soma dos campos;10010
 1971;China;China;CHI;278;;21168;sim;soma dos campos;844070
 1971;Colômbia;Colombia;IAD;131;;30654;sim;soma dos campos;21319
@@ -4600,6 +4688,7 @@
 1972;Ilhas Pitcairn;Pitcairn Is.;SPD;1;;66;sim;soma dos campos;
 1972;Ilhas Salomão;Solomon Is.;SPD;92;;8197;sim;soma dos campos;185
 1972;Ilhas Turcas e Caicos;Turks and Caicos Is.;IAD;3;;63;sim;soma dos campos;6
+1972;Indonésia;Indonesia;FED;546;;43798;sim;soma dos campos;122040
 1972;Iraque;Iraq;AMD;3;;159;sim;soma dos campos, aproximada;10430
 1972;Irã;Iran;AMD;6;;210;sim;soma dos campos, aproximada;30921
 1972;Islândia;Iceland;TED;7;;501;sim;soma dos campos;209
@@ -4618,13 +4707,16 @@
 1972;Nicarágua;Nicaragua;IAD;14;;2952;sim;soma dos campos;2574
 1972;Nigéria;Nigeria;TED;196;;29075;sim;soma dos campos;58602
 1972;Noruega;Norway;TED;69;;5444;sim;soma dos campos;3933
+1972;Nova Caledônia;New Caledonia;SPD;5;;398;sim;soma dos campos;120
 1972;Nova Zelândia;New Zealand;SPD;62;;7729;sim;soma dos campos;2919
 1972;Panamá;Panama;IAD;62;;5744;sim;soma dos campos;1600
+1972;Papua-Nova Guiné;Papua New Guinea;SPD;285;;36155;sim;soma dos campos;2628
 1972;Paquistão;Pakistan;SUD;29;;2518;sim;soma dos campos;63583
 1972;Paraguai;Paraguay;SAD;5;;900;sim;soma dos campos;2500
 1972;Peru;Peru;SAD;154;;51657;sim;soma dos campos;14210
 1972;Polinésia Francesa;Fr. Polynesia;SPD;10;;1281;sim;soma dos campos;122
 1972;Porto Rico;Puerto Rico;IAD;156;;14459;sim;soma dos campos;2824
+1972;Quênia;Kenya;AMD;407;;79038;sim;soma dos campos;12206
 1972;Reino Unido;United Kingdom;TED;158;;12418;sim;soma dos campos, aproximada;56079
 1972;República Centro-Africana;Central African Rep.;EUD;5;;584;sim;soma dos campos;2184
 1972;República Dominicana;Dominican Rep.;IAD;81;;16246;sim;soma dos campos;4652
@@ -4642,11 +4734,15 @@
 1972;Taiwan;Taiwan;FED;26;;5306;sim;soma dos campos;15451
 1972;Tanzânia;Tanzania;AMD;184;;28131;sim;soma dos campos;14479
 1972;Tchéquia;Czechia;EUD;102;;5846;sim;soma dos campos;9858
+1972;Uganda;Uganda;AMD;73;;10337;sim;soma dos campos;10886
 1972;Uruguai;Uruguay;SAD;21;;3689;sim;soma dos campos;2822
+1972;Vanuatu;Vanuatu;SPD;28;;2796;sim;soma dos campos;92
 1972;Venezuela;Venezuela;IAD;54;;9599;sim;soma dos campos;12099
 1972;Vietnã;Vietnam;FED;17;;2897;sim;soma dos campos, aproximada;43429
 1972;Zimbábue;Zimbabwe;AFR;190;;29463;sim;soma dos campos, aproximada;5542
+1972;Zâmbia;Zambia;AFR;147;;24101;sim;soma dos campos, aproximada;4569
 1972;Áustria;Austria;EUD;45;;2602;sim;soma dos campos;7543
+1972;Índia;India;SUD;431;;54134;sim;soma dos campos, aproximada;570482
 1973;Alemanha;Germany;EUD;748;;37625;sim;soma dos campos;78967
 1973;Angola;Angola;EUD;65;;28288;sim;soma dos campos;6389
 1973;Argentina;Argentina;SAD;128;;23418;sim;soma dos campos;25046
@@ -4986,6 +5082,7 @@
 1975;Áustria;Austria;EUD;44;;2652;sim;soma dos campos;7578
 1975;Índia;India;SUD;563;;79737;sim;soma dos campos, aproximada;611310
 1976;Alemanha;Germany;EUD;713;;36895;sim;soma dos campos;78365
+1976;Angola;Angola;EUD;176;;36898;sim;soma dos campos;7075
 1976;Argentina;Argentina;SAD;146;;28561;sim;soma dos campos;26282
 1976;Austrália;Australia;SPD;348;;38006;sim;soma dos campos, aproximada;14047
 1976;Bahamas;Bahamas;IAD;29;;4430;sim;soma dos campos;215
@@ -5041,6 +5138,7 @@
 1976;Ilhas Turcas e Caicos;Turks and Caicos Is.;IAD;3;;64;sim;soma dos campos;7
 1976;Indonésia;Indonesia;FED;627;;59874;sim;soma dos campos, aproximada;135174
 1976;Islândia;Iceland;TED;7;;508;sim;soma dos campos;220
+1976;Israel;Israel;EUD;4;;50;sim;soma dos campos;3398
 1976;Itália;Italy;EUD;67;;4360;sim;soma dos campos;55459
 1976;Jamaica;Jamaica;IAD;397;;82944;sim;soma dos campos;2046
 1976;Japão;Japan;FED;86;;8651;sim;soma dos campos;114503
@@ -5080,6 +5178,7 @@
 1976;Suriname;Suriname;IAD;9;;1015;sim;soma dos campos;388
 1976;Suécia;Sweden;TED;46;;3315;sim;soma dos campos;8222
 1976;Suíça;Switzerland;EUD;59;;4048;sim;soma dos campos;6303
+1976;São Tomé e Príncipe;São Tomé and Principe;EUD;2;;351;sim;soma dos campos;89
 1976;Taiwan;Taiwan;FED;26;;4836;sim;soma dos campos;16672
 1976;Tchéquia;Czechia;EUD;108;;5970;sim;soma dos campos;10093
 1976;Trinidad e Tobago;Trinidad and Tobago;IAD;94;;17455;sim;soma dos campos;1066
@@ -5433,6 +5532,7 @@
 1979;Vietnã;Vietnam;FED;20;;3839;sim;soma dos campos;51378
 1979;Zimbábue;Zimbabwe;AFR;246;;44168;sim;soma dos campos;6648
 1979;Zâmbia;Zambia;AFR;237;;34648;sim;soma dos campos;5632
+1979;África do Sul;South Africa;AFR;337;;31899;sim;soma dos campos, aproximada;28634
 1979;Áustria;Austria;EUD;41;;2774;sim;soma dos campos;7548
 1979;Índia;India;SUD;610;;87844;sim;soma dos campos, aproximada;671156
 1980;Alemanha;Germany;EUD;691;;36002;sim;soma dos campos;78315
@@ -5709,6 +5809,7 @@
 1982;Mianmar;Myanmar;SUD;108;;8555;sim;soma dos campos;34483
 1982;Moçambique;Mozambique;EUD;401;;28736;sim;soma dos campos;11824
 1982;México;Mexico;IAD;508;;165122;sim;soma dos campos;70433
+1982;Namíbia;Namibia;AFR;21;;4403;sim;soma dos campos;1010
 1982;Nicarágua;Nicaragua;IAD;27;;12715;sim;soma dos campos;3439
 1982;Nigéria;Nigeria;AIO;333;;53435;sim;soma dos campos;78379
 1982;Noruega;Norway;TED;73;;5483;sim;soma dos campos;4115
@@ -5750,6 +5851,7 @@
 1982;Áustria;Austria;EUD;41;;2792;sim;soma dos campos;7573
 1982;Índia;India;SUD;684;;109542;sim;soma dos campos, aproximada;720313
 1983;Alemanha;Germany;EUD;674;;35322;sim;soma dos campos;78224
+1983;Angola;Angola;EUD;252;;69544;sim;soma dos campos;9083
 1983;Argentina;Argentina;SAD;214;;42317;sim;soma dos campos;29391
 1983;Austrália;Australia;SPD;376;;42664;sim;soma dos campos, aproximada;15415
 1983;Bahamas;Bahamas;IAD;31;;7899;sim;soma dos campos, aproximada;245
@@ -5757,6 +5859,7 @@
 1983;Belize;Belize;IAD;24;;5201;sim;soma dos campos;156
 1983;Bermudas;Bermuda;NAD;7;;1982;sim;soma dos campos;55
 1983;Bolívia;Bolivia;SAD;73;;44362;sim;soma dos campos;6149
+1983;Botsuana;Botswana;AFR;54;;5643;sim;soma dos campos;1046
 1983;Brasil;Brazil;SAD;1056;;358023;sim;soma dos campos;129790
 1983;Bulgária;Bulgaria;EUD;59;;3263;sim;soma dos campos;8933
 1983;Burquina Faso;Burkina Faso;AIO;1;;83;sim;soma dos campos;7551
@@ -5868,6 +5971,7 @@
 1983;Áustria;Austria;EUD;41;;2749;sim;soma dos campos;7561
 1983;Índia;India;SUD;700;;118730;sim;soma dos campos, aproximada;737373
 1984;Alemanha;Germany;EUD;675;;35111;sim;soma dos campos;77998
+1984;Angola;Angola;EUD;347;;76825;sim;soma dos campos;9426
 1984;Argentina;Argentina;SAD;244;;44515;sim;soma dos campos;29863
 1984;Austrália;Australia;SPD;378;;43139;sim;soma dos campos, aproximada;15621
 1984;Bahamas;Bahamas;IAD;31;;8435;sim;soma dos campos, aproximada;249
@@ -5985,6 +6089,7 @@
 1984;Tanzânia;Tanzania;ECD;330;;58971;sim;soma dos campos;21779
 1984;Tchéquia;Czechia;EUD;121;;6081;sim;soma dos campos;10304
 1984;Trinidad e Tobago;Trinidad and Tobago;IAD;109;;27393;sim;soma dos campos;1173
+1984;Ucrânia;Ukraine;ESD;163;;13543;sim;soma dos campos;50888
 1984;Uganda;Uganda;ECD;144;;29933;sim;soma dos campos;14608
 1984;Uruguai;Uruguay;SAD;35;;5644;sim;soma dos campos;3002
 1984;Vanuatu;Vanuatu;SPD;36;;5517;sim;soma dos campos;127
@@ -5994,6 +6099,7 @@
 1984;Zâmbia;Zambia;ECD;421;;61228;sim;soma dos campos;6580
 1984;África do Sul;South Africa;GC;380;;41515;sim;soma dos campos;33893
 1984;Áustria;Austria;EUD;41;;2757;sim;soma dos campos;7561
+1984;Índia;India;SUD;749;;126190;sim;soma dos campos, aproximada;754875
 1985;Alemanha;Germany;EUD;667;;34822;sim;soma dos campos;77863
 1985;Angola;Angola;EUD;369;;82857;sim;soma dos campos;9779
 1985;Argentina;Argentina;SAD;233;;47240;sim;soma dos campos;30336
@@ -6596,6 +6702,7 @@
 1989;Mianmar;Myanmar;FED;140;;13124;sim;soma dos campos;39215
 1989;Moldávia;Moldova;ESD;56;;4453;sim;soma dos campos;4439
 1989;Moçambique;Mozambique;EUD;469;;54083;sim;soma dos campos;12907
+1989;México;Mexico;IAD;979;;316609;sim;soma dos campos;81247
 1989;Namíbia;Namibia;GC;26;;6542;sim;soma dos campos;1289
 1989;Nicarágua;Nicaragua;IAD;52;;23734;sim;soma dos campos;4066
 1989;Nigéria;Nigeria;AIO;448;;87567;sim;soma dos campos;94531
@@ -6785,6 +6892,7 @@
 1990;Zâmbia;Zambia;ECD;551;;145708;sim;soma dos campos;7786
 1990;África do Sul;South Africa;GC;439;;51790;sim;soma dos campos;40746
 1990;Áustria;Austria;EUD;43;;3076;sim;soma dos campos;7680
+1990;Índia;India;SUD;858;;170958;sim;soma dos campos, aproximada;864972
 1991;Alemanha;Germany;EUD;624;;34241;sim;soma dos campos;80303
 1991;Angola;Angola;EUD;544;;132211;sim;soma dos campos;12024
 1991;Argentina;Argentina;SAD;289;;59288;sim;soma dos campos;33230
@@ -6871,6 +6979,7 @@
 1991;Moçambique;Mozambique;EUD;473;;75211;sim;soma dos campos;13352
 1991;México;Mexico;IAD;1101;;355274;sim;soma dos campos;84431
 1991;Namíbia;Namibia;GC;31;;6802;sim;soma dos campos;1416
+1991;Nepal;Nepal;SUD;4;;115;sim;soma dos campos;20037
 1991;Nicarágua;Nicaragua;IAD;53;;26905;sim;soma dos campos;4260
 1991;Nigéria;Nigeria;AIO;469;;99080;sim;soma dos campos;99720
 1991;Noruega;Norway;TED;71;;5389;sim;soma dos campos;4262
