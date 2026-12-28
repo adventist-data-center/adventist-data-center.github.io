@@ -11,7 +11,8 @@ Albânia;Albania;1924;1926;EUR;Divisão Europeia;não
 Albânia;Albania;1927;1928;EUR;Divisão Europeia;sim
 Albânia;Albania;1929;1940;CED;Divisão Centro-Europeia;não
 Albânia;Albania;1941;1941;GC;Ligados à Associação Geral;não
-Albânia;Albania;1942;1985;EUD;Divisão Sul-Europeia;não
+Albânia;Albania;1942;1942;GC;Ligados à Associação Geral;sim
+Albânia;Albania;1943;1985;EUD;Divisão Sul-Europeia;não
 Albânia;Albania;1986;2025;TED;Divisão Transeuropeia;não
 Argélia;Algeria;1919;1928;EUR;Divisão Europeia;não
 Argélia;Algeria;1929;2011;EUD;Divisão Sul-Europeia;não
@@ -49,8 +50,8 @@ Ilhas Ashmore e Cartier;Ashmore and Cartier Is.;1931;2025;SPD;Divisão Australas
 Austrália;Australia;1919;1919;GC;Ligados à Associação Geral;não
 Austrália;Australia;1920;2025;SPD;União Australasiana;não
 Áustria;Austria;1919;1928;EUR;Divisão Europeia;não
-Áustria;Austria;1929;1944;CED;Divisão Centro-Europeia;não
-Áustria;Austria;1945;2025;EUD;Divisão Sul-Europeia;não
+Áustria;Austria;1929;1945;CED;Divisão Centro-Europeia;não
+Áustria;Austria;1946;2025;EUD;Divisão Sul-Europeia;não
 Azerbaijão;Azerbaijan;1919;1928;EUR;Divisão Europeia;não
 Azerbaijão;Azerbaijan;1929;2024;ESD;União Soviética;não
 Azerbaijão;Azerbaijan;2025;2025;ESD;Divisão Euro-Ásia;sim
@@ -118,8 +119,8 @@ Brunei;Brunei;2025;2025;SSD;Divisão Ásia-Pacífico Sul;sim
 Bulgária;Bulgaria;1919;1920;EUR;Divisão Europeia;sim
 Bulgária;Bulgaria;1921;1928;EUR;Divisão Europeia;não
 Bulgária;Bulgaria;1929;1940;CED;Divisão Centro-Europeia;não
-Bulgária;Bulgaria;1941;1941;GC;Ligados à Associação Geral;não
-Bulgária;Bulgaria;1942;2025;EUD;Divisão Sul-Europeia;não
+Bulgária;Bulgaria;1941;1942;GC;Ligados à Associação Geral;não
+Bulgária;Bulgaria;1943;2025;EUD;Divisão Sul-Europeia;não
 Burquina Faso;Burkina Faso;1919;1928;EUR;Divisão Europeia;sim
 Burquina Faso;Burkina Faso;1929;1942;TED;Divisão Norte-Europeia;não
 Burquina Faso;Burkina Faso;1943;1948;GC;Ligados à Associação Geral;sim
@@ -142,8 +143,9 @@ Camboja;Cambodia;1919;1930;FED;Divisão do Extremo Oriente;sim
 Camboja;Cambodia;1931;1996;FED;Divisão do Extremo Oriente;não
 Camboja;Cambodia;1997;2025;SSD;Divisão Ásia-Pacífico Sul;não
 Camarões;Cameroon;1919;1924;EUR;Divisão Europeia;sim
-Camarões;Cameroon;1925;1927;EUR;Divisão Europeia;não
-Camarões;Cameroon;1928;1928;AFR;Divisão Africana;não
+Camarões;Cameroon;1925;1926;EUR;Divisão Europeia;não
+Camarões;Cameroon;1927;1927;AFR;Divisão Africana;não
+Camarões;Cameroon;1928;1928;EUR;Divisão Europeia;não
 Camarões;Cameroon;1929;1940;EUD;Divisão Sul-Europeia;não
 Camarões;Cameroon;1941;1942;TED;Divisão Norte-Europeia;não
 Camarões;Cameroon;1943;1948;GC;Ligados à Associação Geral;não
@@ -154,7 +156,8 @@ Canadá;Canada;1919;2025;NAD;Divisão Norte-Americana;não
 Ilhas Cayman;Cayman Is.;1919;1921;GC;Ligados à Associação Geral;não
 Ilhas Cayman;Cayman Is.;1922;2025;IAD;Divisão Interamericana;não
 República Centro-Africana;Central African Rep.;1919;1925;EUR;Divisão Europeia;sim
-República Centro-Africana;Central African Rep.;1926;1928;AFR;Divisão Africana;não
+República Centro-Africana;Central African Rep.;1926;1927;AFR;Divisão Africana;não
+República Centro-Africana;Central African Rep.;1928;1928;EUR;Divisão Europeia;não
 República Centro-Africana;Central African Rep.;1929;1940;EUD;Divisão Sul-Europeia;não
 República Centro-Africana;Central African Rep.;1941;1942;TED;Divisão Norte-Europeia;não
 República Centro-Africana;Central African Rep.;1943;1948;GC;Ligados à Associação Geral;não
@@ -162,7 +165,8 @@ República Centro-Africana;Central African Rep.;1949;1980;EUD;Divisão Sul-Europ
 República Centro-Africana;Central African Rep.;1981;2002;AIO;Divisão África e Oceano Índico;não
 República Centro-Africana;Central African Rep.;2003;2025;WAD;Divisão África Centro-Ocidental;não
 Chade;Chad;1919;1925;EUR;Divisão Europeia;sim
-Chade;Chad;1926;1928;AFR;Divisão Africana;não
+Chade;Chad;1926;1927;AFR;Divisão Africana;não
+Chade;Chad;1928;1928;EUR;Divisão Europeia;não
 Chade;Chad;1929;1942;TED;Divisão Norte-Europeia;não
 Chade;Chad;1943;1948;GC;Ligados à Associação Geral;não
 Chade;Chad;1949;1980;EUD;Divisão Sul-Europeia;não
@@ -181,7 +185,8 @@ Comores;Comoros;1981;2002;AIO;Divisão África e Oceano Índico;não
 Comores;Comoros;2003;2024;SID;Divisão África Austral e Oceano Índico;não
 Comores;Comoros;2025;2025;SID;Divisão África Austral e Oceano Índico;sim
 Congo (República);Congo;1919;1925;EUR;Divisão Europeia;sim
-Congo (República);Congo;1926;1928;AFR;Divisão Africana;não
+Congo (República);Congo;1926;1927;AFR;Divisão Africana;não
+Congo (República);Congo;1928;1928;EUR;Divisão Europeia;não
 Congo (República);Congo;1929;1940;EUD;Divisão Sul-Europeia;não
 Congo (República);Congo;1941;1942;TED;Divisão Norte-Europeia;não
 Congo (República);Congo;1943;1948;GC;Ligados à Associação Geral;não
@@ -224,8 +229,8 @@ Dinamarca;Denmark;1919;1928;EUR;Divisão Europeia;não
 Dinamarca;Denmark;1929;2025;TED;Divisão Norte-Europeia;não
 Djibuti;Djibouti;1919;1924;EUR;Divisão Europeia;sim
 Djibuti;Djibouti;1925;1928;EUR;Divisão Europeia;não
-Djibuti;Djibouti;1929;1936;TED;Divisão Norte-Europeia;não
-Djibuti;Djibouti;1937;1940;EUD;Divisão Sul-Europeia;não
+Djibuti;Djibouti;1929;1937;TED;Divisão Norte-Europeia;não
+Djibuti;Djibouti;1938;1940;EUD;Divisão Sul-Europeia;não
 Djibuti;Djibouti;1941;1948;GC;Ligados à Associação Geral;não
 Djibuti;Djibouti;1949;1969;TED;Divisão Norte-Europeia;não
 Djibuti;Djibouti;1970;1971;AMD;Divisão Afro-Oriente Médio;não
@@ -251,8 +256,9 @@ Egito;Egypt;1995;2011;TED;Divisão Transeuropeia;não
 Egito;Egypt;2012;2025;GC;Ligados à Associação Geral;não
 El Salvador;El Salvador;1919;1921;GC;Ligados à Associação Geral;não
 El Salvador;El Salvador;1922;2025;IAD;Divisão Interamericana;não
-Guiné Equatorial;Eq. Guinea;1919;1927;EUR;Divisão Europeia;sim
-Guiné Equatorial;Eq. Guinea;1928;1928;AFR;Divisão Africana;não
+Guiné Equatorial;Eq. Guinea;1919;1926;EUR;Divisão Europeia;sim
+Guiné Equatorial;Eq. Guinea;1927;1927;AFR;Divisão Africana;não
+Guiné Equatorial;Eq. Guinea;1928;1928;EUR;Divisão Europeia;não
 Guiné Equatorial;Eq. Guinea;1929;1940;EUD;Divisão Sul-Europeia;não
 Guiné Equatorial;Eq. Guinea;1941;1942;TED;Divisão Norte-Europeia;não
 Guiné Equatorial;Eq. Guinea;1943;1948;GC;Ligados à Associação Geral;não
@@ -260,21 +266,20 @@ Guiné Equatorial;Eq. Guinea;1949;1980;EUD;Divisão Sul-Europeia;não
 Guiné Equatorial;Eq. Guinea;1981;2002;AIO;Divisão África e Oceano Índico;não
 Guiné Equatorial;Eq. Guinea;2003;2025;WAD;Divisão África Centro-Ocidental;não
 Eritreia;Eritrea;1919;1928;EUR;Divisão Europeia;não
-Eritreia;Eritrea;1929;1936;TED;Divisão Norte-Europeia;não
-Eritreia;Eritrea;1937;1940;EUD;Divisão Sul-Europeia;não
+Eritreia;Eritrea;1929;1937;TED;Divisão Norte-Europeia;não
+Eritreia;Eritrea;1938;1940;EUD;Divisão Sul-Europeia;não
 Eritreia;Eritrea;1941;1948;GC;Ligados à Associação Geral;não
 Eritreia;Eritrea;1949;1969;TED;Divisão Norte-Europeia;não
 Eritreia;Eritrea;1970;1981;AMD;Divisão Afro-Oriente Médio;não
 Eritreia;Eritrea;1982;2025;ECD;Divisão África Oriental;não
 Estônia;Estonia;1919;1928;EUR;Divisão Europeia;não
-Estônia;Estonia;1929;1943;TED;Divisão Norte-Europeia;não
-Estônia;Estonia;1944;1945;ESD;União Soviética;não
+Estônia;Estonia;1929;1945;TED;Divisão Norte-Europeia;não
 Estônia;Estonia;1946;1949;GC;Ligados à Associação Geral;não
 Estônia;Estonia;1950;1993;ESD;União Soviética;não
 Estônia;Estonia;1994;2025;TED;Divisão Transeuropeia;não
 Etiópia;Ethiopia;1919;1928;EUR;Divisão Europeia;não
-Etiópia;Ethiopia;1929;1936;TED;Divisão Norte-Europeia;não
-Etiópia;Ethiopia;1937;1940;EUD;Divisão Sul-Europeia;não
+Etiópia;Ethiopia;1929;1937;TED;Divisão Norte-Europeia;não
+Etiópia;Ethiopia;1938;1940;EUD;Divisão Sul-Europeia;não
 Etiópia;Ethiopia;1941;1948;GC;Ligados à Associação Geral;não
 Etiópia;Ethiopia;1949;1969;TED;Divisão Norte-Europeia;não
 Etiópia;Ethiopia;1970;1981;AMD;Divisão Afro-Oriente Médio;não
@@ -296,7 +301,8 @@ Territórios Franceses do Sul;Fr. S. Antarctic Lands;1987;1997;AIO;Divisão Áfr
 França;France;1919;1928;EUR;Divisão Europeia;não
 França;France;1929;2025;EUD;Divisão Sul-Europeia;não
 Gabão;Gabon;1919;1925;EUR;Divisão Europeia;sim
-Gabão;Gabon;1926;1928;AFR;Divisão Africana;não
+Gabão;Gabon;1926;1927;AFR;Divisão Africana;não
+Gabão;Gabon;1928;1928;EUR;Divisão Europeia;não
 Gabão;Gabon;1929;1940;EUD;Divisão Sul-Europeia;não
 Gabão;Gabon;1941;1942;TED;Divisão Norte-Europeia;não
 Gabão;Gabon;1943;1948;GC;Ligados à Associação Geral;não
@@ -322,8 +328,8 @@ Gana;Ghana;1981;2002;AIO;Divisão África e Oceano Índico;não
 Gana;Ghana;2003;2025;WAD;Divisão África Centro-Ocidental;não
 Grécia;Greece;1919;1928;EUR;Divisão Europeia;não
 Grécia;Greece;1929;1940;CED;Divisão Centro-Europeia;não
-Grécia;Greece;1941;1941;GC;Ligados à Associação Geral;não
-Grécia;Greece;1942;1985;EUD;Divisão Sul-Europeia;não
+Grécia;Greece;1941;1942;GC;Ligados à Associação Geral;não
+Grécia;Greece;1943;1985;EUD;Divisão Sul-Europeia;não
 Grécia;Greece;1986;2025;TED;Divisão Transeuropeia;não
 Groenlândia;Greenland;1919;1928;EUR;Divisão Europeia;não
 Groenlândia;Greenland;1929;2024;TED;Divisão Norte-Europeia;não
@@ -373,8 +379,8 @@ Hong Kong;Hong Kong;1954;1996;FED;Divisão do Extremo Oriente;não
 Hong Kong;Hong Kong;1997;2018;NSD;Divisão Ásia-Pacífico Norte;não
 Hong Kong;Hong Kong;2019;2025;GC;Ligados à Associação Geral;não
 Hungria;Hungary;1919;1928;EUR;Divisão Europeia;não
-Hungria;Hungary;1929;1939;CED;Divisão Centro-Europeia;não
-Hungria;Hungary;1940;1985;EUD;Divisão Sul-Europeia;não
+Hungria;Hungary;1929;1940;CED;Divisão Centro-Europeia;não
+Hungria;Hungary;1941;1985;EUD;Divisão Sul-Europeia;não
 Hungria;Hungary;1986;2025;TED;Divisão Transeuropeia;não
 Islândia;Iceland;1919;1928;EUR;Divisão Europeia;não
 Islândia;Iceland;1929;2025;TED;Divisão Norte-Europeia;não
@@ -484,8 +490,7 @@ Laos;Laos;1919;1930;FED;Divisão do Extremo Oriente;sim
 Laos;Laos;1931;1996;FED;Divisão do Extremo Oriente;não
 Laos;Laos;1997;2025;SSD;Divisão Ásia-Pacífico Sul;não
 Letônia;Latvia;1919;1928;EUR;Divisão Europeia;não
-Letônia;Latvia;1929;1943;TED;Divisão Norte-Europeia;não
-Letônia;Latvia;1944;1945;ESD;União Soviética;não
+Letônia;Latvia;1929;1945;TED;Divisão Norte-Europeia;não
 Letônia;Latvia;1946;1949;GC;Ligados à Associação Geral;não
 Letônia;Latvia;1950;1993;ESD;União Soviética;não
 Letônia;Latvia;1994;2025;TED;Divisão Transeuropeia;não
@@ -504,8 +509,8 @@ Lesoto;Lesotho;1984;2002;GC;Ligados à Associação Geral;não
 Lesoto;Lesotho;2003;2025;SID;Divisão África Austral e Oceano Índico;não
 Libéria;Liberia;1919;1926;EUR;Divisão Europeia;sim
 Libéria;Liberia;1927;1928;EUR;Divisão Europeia;não
-Libéria;Liberia;1929;1931;CED;Divisão Centro-Europeia;não
-Libéria;Liberia;1932;1942;TED;Divisão Norte-Europeia;não
+Libéria;Liberia;1929;1932;CED;Divisão Centro-Europeia;não
+Libéria;Liberia;1933;1942;TED;Divisão Norte-Europeia;não
 Libéria;Liberia;1943;1950;GC;Ligados à Associação Geral;não
 Libéria;Liberia;1951;1980;TED;Divisão Norte-Europeia;não
 Libéria;Liberia;1981;2002;AIO;Divisão África e Oceano Índico;não
@@ -524,8 +529,7 @@ Liechtenstein;Liechtenstein;1929;1929;EUD;Divisão Sul-Europeia;sim
 Liechtenstein;Liechtenstein;1930;2024;EUD;Divisão Sul-Europeia;não
 Liechtenstein;Liechtenstein;2025;2025;EUD;Divisão Intereuropeia;sim
 Lituânia;Lithuania;1919;1928;EUR;Divisão Europeia;não
-Lituânia;Lithuania;1929;1943;TED;Divisão Norte-Europeia;não
-Lituânia;Lithuania;1944;1945;ESD;União Soviética;não
+Lituânia;Lithuania;1929;1945;TED;Divisão Norte-Europeia;não
 Lituânia;Lithuania;1946;1949;GC;Ligados à Associação Geral;não
 Lituânia;Lithuania;1950;1993;ESD;União Soviética;não
 Lituânia;Lithuania;1994;2025;TED;Divisão Transeuropeia;não
@@ -554,7 +558,9 @@ Malaui;Malawi;2003;2025;SID;Divisão África Austral e Oceano Índico;não
 Malásia;Malaysia;1919;1996;FED;Divisão do Extremo Oriente;não
 Malásia;Malaysia;1997;2025;SSD;Divisão Ásia-Pacífico Sul;não
 Maldivas;Maldives;1919;1919;GC;Ligados à Associação Geral;sim
-Maldivas;Maldives;1920;2024;SUD;Divisão Sul-Asiática;não
+Maldivas;Maldives;1920;1985;SUD;Divisão Sul-Asiática;não
+Maldivas;Maldives;1986;1988;FED;Divisão do Extremo Oriente;não
+Maldivas;Maldives;1989;2024;SUD;Divisão Sul-Asiática;não
 Maldivas;Maldives;2025;2025;SUD;Divisão Sul-Asiática;sim
 Mali;Mali;1919;1928;EUR;Divisão Europeia;sim
 Mali;Mali;1929;1942;TED;Divisão Norte-Europeia;não
@@ -596,7 +602,7 @@ Micronésia;Micronesia;2012;2024;NAD;Divisão Norte-Americana;não
 Micronésia;Micronesia;2025;2025;NAD;Divisão Norte-Americana;sim
 Moldávia;Moldova;1919;1928;EUR;Divisão Europeia;não
 Moldávia;Moldova;1929;1943;EUD;Divisão Sul-Europeia;não
-Moldávia;Moldova;1944;1945;ESD;União Soviética;sim
+Moldávia;Moldova;1944;1945;EUD;Divisão Sul-Europeia;sim
 Moldávia;Moldova;1946;2025;ESD;União Soviética;não
 Mônaco;Monaco;1919;1928;EUR;Divisão Europeia;sim
 Mônaco;Monaco;1929;1929;EUD;Divisão Sul-Europeia;sim
@@ -637,7 +643,8 @@ Chipre do Norte;N. Cyprus;1941;1950;GC;Ligados à Associação Geral;não
 Chipre do Norte;N. Cyprus;1951;1969;MED;Divisão do Oriente Médio;não
 Chipre do Norte;N. Cyprus;1970;1981;AMD;Divisão Afro-Oriente Médio;não
 Chipre do Norte;N. Cyprus;1982;1994;GC;Ligados à Associação Geral;não
-Chipre do Norte;N. Cyprus;1995;2025;TED;Divisão Transeuropeia;não
+Chipre do Norte;N. Cyprus;1995;2011;TED;Divisão Transeuropeia;não
+Chipre do Norte;N. Cyprus;2012;2025;GC;Ligados à Associação Geral;não
 Ilhas Marianas do Norte;N. Mariana Is.;1931;1945;FED;Divisão do Extremo Oriente;não
 Ilhas Marianas do Norte;N. Mariana Is.;1946;1958;FED;Divisão do Extremo Oriente;sim
 Ilhas Marianas do Norte;N. Mariana Is.;1959;1984;FED;Divisão do Extremo Oriente;não
@@ -659,8 +666,7 @@ Nepal;Nepal;1930;2022;SUD;Divisão Sul-Asiática;não
 Nepal;Nepal;2023;2025;NSD;Divisão Ásia-Pacífico Norte;não
 Holanda;Netherlands;1919;1928;EUR;Divisão Europeia;não
 Holanda;Netherlands;1929;1944;CED;Divisão Centro-Europeia;não
-Holanda;Netherlands;1945;1945;GC;Ligados à Associação Geral;não
-Holanda;Netherlands;1946;2025;TED;Divisão Norte-Europeia;não
+Holanda;Netherlands;1945;2025;TED;Divisão Norte-Europeia;não
 Nova Caledônia;New Caledonia;1931;1952;SPD;Divisão Australasiana;sim
 Nova Caledônia;New Caledonia;1953;2025;SPD;Divisão Australasiana;não
 Nova Zelândia;New Zealand;1919;1919;GC;Ligados à Associação Geral;não
@@ -731,10 +737,7 @@ Filipinas;Philippines;1997;2025;SSD;Divisão Ásia-Pacífico Sul;não
 Ilhas Pitcairn;Pitcairn Is.;1919;1919;GC;Ligados à Associação Geral;não
 Ilhas Pitcairn;Pitcairn Is.;1920;2025;SPD;União Australasiana;não
 Polônia;Poland;1919;1928;EUR;Divisão Europeia;não
-Polônia;Poland;1929;1939;TED;Divisão Norte-Europeia;não
-Polônia;Poland;1940;1944;CED;Divisão Centro-Europeia;não
-Polônia;Poland;1945;1945;GC;Ligados à Associação Geral;não
-Polônia;Poland;1946;2025;TED;Divisão Norte-Europeia;não
+Polônia;Poland;1929;2025;TED;Divisão Norte-Europeia;não
 Portugal;Portugal;1919;1928;EUR;Divisão Europeia;não
 Portugal;Portugal;1929;2025;EUD;Divisão Sul-Europeia;não
 Porto Rico;Puerto Rico;1919;1921;GC;Ligados à Associação Geral;não
@@ -882,8 +885,8 @@ São Vicente e Granadinas;St. Vin. and Gren.;1946;1958;IAD;Divisão Interamerica
 São Vicente e Granadinas;St. Vin. and Gren.;1959;2025;IAD;Divisão Interamericana;não
 Sudão;Sudan;1919;1927;EUR;Divisão Europeia;sim
 Sudão;Sudan;1928;1928;EUR;Divisão Europeia;não
-Sudão;Sudan;1929;1930;CED;Divisão Centro-Europeia;não
-Sudão;Sudan;1931;1940;TED;Divisão Norte-Europeia;não
+Sudão;Sudan;1929;1931;CED;Divisão Centro-Europeia;não
+Sudão;Sudan;1932;1940;TED;Divisão Norte-Europeia;não
 Sudão;Sudan;1941;1942;GC;Ligados à Associação Geral;sim
 Sudão;Sudan;1943;1950;GC;Ligados à Associação Geral;não
 Sudão;Sudan;1951;1969;MED;Divisão do Oriente Médio;não
@@ -907,9 +910,9 @@ Síria;Syria;1982;1994;GC;Ligados à Associação Geral;não
 Síria;Syria;1995;2011;TED;Divisão Transeuropeia;não
 Síria;Syria;2012;2024;GC;Ligados à Associação Geral;não
 Síria;Syria;2025;2025;GC;Ligados à Associação Geral;sim
-São Tomé e Príncipe;São Tomé and Principe;1919;1927;EUR;Divisão Europeia;sim
-São Tomé e Príncipe;São Tomé and Principe;1928;1929;AFR;Divisão Africana;não
-São Tomé e Príncipe;São Tomé and Principe;1930;1942;EUD;Divisão Sul-Europeia;não
+São Tomé e Príncipe;São Tomé and Principe;1919;1926;EUR;Divisão Europeia;sim
+São Tomé e Príncipe;São Tomé and Principe;1927;1928;AFR;Divisão Africana;não
+São Tomé e Príncipe;São Tomé and Principe;1929;1942;EUD;Divisão Sul-Europeia;não
 São Tomé e Príncipe;São Tomé and Principe;1943;1944;GC;Ligados à Associação Geral;não
 São Tomé e Príncipe;São Tomé and Principe;1945;1980;EUD;Divisão Sul-Europeia;não
 São Tomé e Príncipe;São Tomé and Principe;1981;1982;AIO;Divisão África e Oceano Índico;não
@@ -923,9 +926,9 @@ Taiwan;Taiwan;1997;2025;NSD;Divisão Ásia-Pacífico Norte;não
 Tadjiquistão;Tajikistan;1919;1928;EUR;Divisão Europeia;sim
 Tadjiquistão;Tajikistan;1929;2025;ESD;União Soviética;não
 Tanzânia;Tanzania;1919;1928;EUR;Divisão Europeia;não
-Tanzânia;Tanzania;1929;1931;TED;Divisão Norte-Europeia;não
-Tanzânia;Tanzania;1932;1939;CED;Divisão Centro-Europeia;não
-Tanzânia;Tanzania;1940;1969;AFR;Divisão África Austral;não
+Tanzânia;Tanzania;1929;1932;TED;Divisão Norte-Europeia;não
+Tanzânia;Tanzania;1933;1940;CED;Divisão Centro-Europeia;não
+Tanzânia;Tanzania;1941;1969;AFR;Divisão África Austral;não
 Tanzânia;Tanzania;1970;1981;AMD;Divisão Afro-Oriente Médio;não
 Tanzânia;Tanzania;1982;2025;ECD;Divisão África Oriental;não
 Tailândia;Thailand;1919;1996;FED;Divisão do Extremo Oriente;não
@@ -954,9 +957,7 @@ Tunísia;Tunisia;2012;2024;GC;Ligados à Associação Geral;não
 Tunísia;Tunisia;2025;2025;GC;Ligados à Associação Geral;sim
 Turquia;Turkey;1919;1928;EUR;Divisão Europeia;não
 Turquia;Turkey;1929;1940;CED;Divisão Centro-Europeia;não
-Turquia;Turkey;1941;1941;GC;Ligados à Associação Geral;não
-Turquia;Turkey;1942;1942;EUD;Divisão Sul-Europeia;não
-Turquia;Turkey;1943;1950;GC;Ligados à Associação Geral;não
+Turquia;Turkey;1941;1950;GC;Ligados à Associação Geral;não
 Turquia;Turkey;1951;1969;MED;Divisão do Oriente Médio;não
 Turquia;Turkey;1970;1981;AMD;Divisão Afro-Oriente Médio;não
 Turquia;Turkey;1982;1994;GC;Ligados à Associação Geral;não

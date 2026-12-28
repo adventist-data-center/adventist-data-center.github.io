@@ -85,8 +85,8 @@
 1926;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;173;;16897;;1311;;;;136693;58121;;;não
 1926;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;270;;10000;;500;;;;330000;8342;;;não
 1926;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;68;;2425;;385;;;;35219;394570;;;não
-1927;AFR;Divisão Africana;Africana / Trans-África;África;97;;8534;;1297;;;;76177;34722;;;não
-1927;EUR;Divisão Europeia;Europeia;Europa;2513;;88189;;8308;;;;1140129;674427;;;não
+1927;AFR;Divisão Africana;Africana / Trans-África;África;97;;8534;;1297;;;;76177;37990;;;não
+1927;EUR;Divisão Europeia;Europeia;Europa;2513;;88189;;8308;;;;1140129;671158;;;não
 1927;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;345;;20905;;3384;;;;116491;665696;;;não
 1927;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;2;;226;;7;;;;10122;;;;não
 1927;IAD;Divisão Interamericana;Interamericana;América Latina;286;;11622;;1861;;;;115934;42570;;;não
@@ -94,8 +94,8 @@
 1927;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;177;;18749;;2244;;;;141468;59315;;;não
 1927;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;274;;10915;;582;;;;371535;8441;;;não
 1927;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;71;;2648;;252;;;;36914;398370;;;não
-1928;AFR;Divisão Africana;Africana / Trans-África;África;104;;10129;;1929;;;;81212;38599;;;não
-1928;EUR;Divisão Europeia;Europeia;Europa;2645;;90631;;7426;;;;1208787;669700;;;não
+1928;AFR;Divisão Africana;Africana / Trans-África;África;104;;10129;;1929;;;;81212;31497;;;não
+1928;EUR;Divisão Europeia;Europeia;Europa;2645;;90631;;7426;;;;1208787;676802;;;não
 1928;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;402;;23488;;3930;;;;132415;669703;;;não
 1928;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;3;;206;;5;;;;10000;;;;não
 1928;IAD;Divisão Interamericana;Interamericana;América Latina;313;;13122;;1763;;;;120470;43300;;;não
@@ -103,10 +103,10 @@
 1928;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;183;;20152;;2077;;;;151534;60536;;;não
 1928;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;274;;11053;;638;;;;358586;8588;;;não
 1928;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;74;;2775;;262;;;;44474;409369;;;não
-1929;AFR;Divisão Africana;Africana / Trans-África;África;115;;13070;;3196;;;;84517;35166;;;não
+1929;AFR;Divisão Africana;Africana / Trans-África;África;115;;13070;;3196;;;;84517;35105;;;não
 1929;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1135;;42245;;3084;;;;694904;233933;;;não
 1929;ESD;União Soviética;Euro-Ásia;Europa;677;;13709;;1250;;;;85000;142374;;;não
-1929;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;590;;16511;;2484;;;;186854;177682;;;não
+1929;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;590;;16511;;2484;;;;186854;177743;;;não
 1929;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;426;;24651;;3647;;;;125055;621021;;;não
 1929;IAD;Divisão Interamericana;Interamericana;América Latina;338;;14602;;2197;;;;133488;44042;;;não
 1929;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2249;;117771;;7359;;;;4463687;128303;;;não
@@ -126,7 +126,7 @@
 1930;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;85;;3262;;363;;;;43332;417825;;;não
 1930;TED;Divisão Norte-Europeia;Transeuropeia;Europa;518;;25621;;2238;;;;332815;180257;;;não
 1931;AFR;Divisão África Austral;Africana / Trans-África;África;138;;16578;;2353;;;;81483;36242;;;não
-1931;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1224;;46019;;4013;;;;649039;232679;;;não
+1931;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1224;;46019;;4013;;;;649039;238338;;;não
 1931;CHI;Divisão da China;China;Ásia e Pacífico;186;;10917;;1801;;;;81040;486847;;;não
 1931;ESD;União Soviética;Euro-Ásia;Europa;677;;13709;;1250;;;;85000;145009;;;não
 1931;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;711;;19925;;2744;;;;184243;180811;;;não
@@ -136,9 +136,9 @@
 1931;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;198;;21154;;2083;;;;145990;64227;;;não
 1931;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;298;;12850;;1212;;;;308958;9067;;;não
 1931;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;88;;3449;;401;;;;42133;422849;;;não
-1931;TED;Divisão Norte-Europeia;Transeuropeia;Europa;547;;27501;;3227;;;;301245;187327;;;não
+1931;TED;Divisão Norte-Europeia;Transeuropeia;Europa;547;;27501;;3227;;;;301245;181669;;;não
 1932;AFR;Divisão África Austral;Africana / Trans-África;África;145;;19545;;3557;;;;78460;36814;;;não
-1932;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1270;;48184;;4710;;;;552494;239836;;;não
+1932;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1270;;48184;;4710;;;;552494;234840;;;não
 1932;CHI;Divisão da China;China;Ásia e Pacífico;200;;11932;;1905;;;;62665;489530;;;não
 1932;ESD;União Soviética;Euro-Ásia;Europa;677;;13709;;1000;;;;85000;146345;;;não
 1932;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;740;;21658;;2867;;;;173353;182688;;;não
@@ -148,7 +148,7 @@
 1932;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;206;;22931;;2499;;;;143514;65465;;;não
 1932;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;310;;14189;;1753;;;;309795;9144;;;não
 1932;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;96;;3879;;541;;;;41172;428410;;;não
-1932;TED;Divisão Norte-Europeia;Transeuropeia;Europa;592;;29523;;3595;;;;224724;183814;;;não
+1932;TED;Divisão Norte-Europeia;Transeuropeia;Europa;592;;29523;;3595;;;;224724;188809;;;não
 1933;AFR;Divisão África Austral;Africana / Trans-África;África;158;;21140;;3210;;;;84946;37389;;;não
 1933;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1331;;49709;;4065;;;;494537;242482;;;não
 1933;CHI;Divisão da China;China;Ásia e Pacífico;227;;13381;;2037;;;;51794;492459;;;não
@@ -201,14 +201,14 @@
 1937;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1379;;52269;;2014;;;;649974;253377;;;não
 1937;CHI;Divisão da China;China;Ásia e Pacífico;291;;17375;;1334;;;;50840;504705;;;não
 1937;ESD;União Soviética;Euro-Ásia;Europa;677;;13709;;;;;;85000;153210;;;não
-1937;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;901;;29045;;3195;;;;213515;208447;;;não
+1937;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;901;;29045;;3195;;;;213515;190229;;;não
 1937;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;524;;26093;;1773;;;;79508;155815;;;não
 1937;IAD;Divisão Interamericana;Interamericana;América Latina;554;;31136;;3582;;;;182290;50412;;;não
 1937;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2508;;164490;;11314;;;;4619648;137241;;;não
 1937;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;243;;28945;;2595;;;;177067;71915;;;não
 1937;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;343;;18160;;1056;;;;468798;9715;;;não
 1937;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;128;;5736;;774;;;;41892;459870;;;não
-1937;TED;Divisão Norte-Europeia;Transeuropeia;Europa;660;;35951;;3353;;;;337734;172817;;;não
+1937;TED;Divisão Norte-Europeia;Transeuropeia;Europa;660;;35951;;3353;;;;337734;191034;;;não
 1938;AFR;Divisão África Austral;Africana / Trans-África;África;200;;30259;;4121;;;;129423;40408;;;não
 1938;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1252;;47061;;2632;;;;681500;196139;;;não
 1938;CHI;Divisão da China;China;Ásia e Pacífico;288;;18002;;1666;;;;50013;507772;;;não
@@ -233,20 +233,20 @@
 1939;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;393;;19714;;1354;;;;514523;9976;;;não
 1939;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;129;;6310;;195;;;;43316;471506;;;não
 1939;TED;Divisão Norte-Europeia;Transeuropeia;Europa;678;;39401;;3264;;;;371817;173824;;;não
-1940;AFR;Divisão África Austral;Africana / Trans-África;África;230;;32289;;4860;;;;149499;48105;;;não
-1940;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1336;;53445;;1778;;;;706493;213295;;;não
+1940;AFR;Divisão África Austral;Africana / Trans-África;África;230;;32289;;4860;;;;149499;41744;;;não
+1940;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1336;;53445;;1778;;;;706493;199989;;;não
 1940;CHI;Divisão da China;China;Ásia e Pacífico;294;;19481;;2026;;;;51761;514184;;;não
 1940;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;157483;;;não
-1940;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;758;;26172;;1921;;;;270726;224427;;;não
+1940;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;758;;26172;;1921;;;;270726;215211;;;não
 1940;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;736;;33602;;3114;;;;120377;225695;;;não
 1940;IAD;Divisão Interamericana;Interamericana;América Latina;670;;37607;;4334;;;;213781;55759;;;não
 1940;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2624;;185788;;15534;;;;5448244;140875;;;não
 1940;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;256;;32964;;3162;;;;144360;76266;;;não
 1940;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;434;;20378;;1231;;;;556054;10205;;;não
 1940;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;141;;7042;;668;;;;44570;475039;;;não
-1940;TED;Divisão Norte-Europeia;Transeuropeia;Europa;692;;39471;;1441;;;;280790;146301;;;não
+1940;TED;Divisão Norte-Europeia;Transeuropeia;Europa;692;;39471;;1441;;;;280790;175185;;;não
 1941;AFR;Divisão África Austral;Africana / Trans-África;África;325;;43117;;5895;;;;181873;61064;;;não
-1941;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;130663;;;não
+1941;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;102032;;;não
 1941;CHI;Divisão da China;China;Ásia e Pacífico;298;;19571;;376;;;;42394;516598;;;não
 1941;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;158934;;;não
 1941;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;951;;31850;;1417;;;;383909;199404;;;não
@@ -257,22 +257,22 @@
 1941;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;259;;33703;;3162;;;;144360;77889;;;não
 1941;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;441;;21351;;1371;;;;451142;10298;;;não
 1941;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;155;;7414;;703;;;;43384;477039;;;não
-1941;TED;Divisão Norte-Europeia;Transeuropeia;Europa;654;;34845;;1761;;;;353812;135924;;;não
+1941;TED;Divisão Norte-Europeia;Transeuropeia;Europa;654;;34845;;1761;;;;353812;164555;;;não
 1942;AFR;Divisão África Austral;Africana / Trans-África;África;342;;45156;;;;;;221980;62099;;;não
-1942;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;130322;;;não
+1942;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;102083;;;não
 1942;CHI;Divisão da China;China;Ásia e Pacífico;298;;19571;;276;;;;42394;519317;;;não
 1942;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;160398;;;não
-1942;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;951;;31850;;1417;;;;383909;234287;;;não
+1942;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;951;;31850;;1417;;;;383909;200881;;;não
 1942;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;746;;35015;;1543;;;;110573;233887;;;não
-1942;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;75;;2654;;11;;;;22627;77932;;;não
+1942;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;75;;2654;;11;;;;22627;111338;;;não
 1942;IAD;Divisão Interamericana;Interamericana;América Latina;726;;44226;;5598;;;;355526;56015;;;não
 1942;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2658;;197215;;13940;;;;9088348;144334;;;não
 1942;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;264;;36040;;3588;;;;201789;79608;;;não
 1942;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;446;;21645;;;;;;540185;10484;;;não
 1942;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;159;;7547;;;;;;46900;477495;;;não
-1942;TED;Divisão Norte-Europeia;Transeuropeia;Europa;656;;35315;;;;;;382362;137384;;;não
+1942;TED;Divisão Norte-Europeia;Transeuropeia;Europa;656;;35315;;;;;;382362;165623;;;não
 1943;AFR;Divisão África Austral;Africana / Trans-África;África;359;;44527;;6986;;;;262564;63183;;;não
-1943;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;129774;;;não
+1943;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;102067;;;não
 1943;CHI;Divisão da China;China;Ásia e Pacífico;278;;19721;;1483;;;;44314;522029;;;não
 1943;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;161875;;;não
 1943;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;991;;33325;;1417;;;;383909;217614;;;não
@@ -283,12 +283,12 @@
 1943;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;274;;37474;;3342;;;;260538;81424;;;não
 1943;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;451;;22081;;958;;;;607347;10687;;;não
 1943;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;165;;7793;;449;;;;51735;476402;;;não
-1943;TED;Divisão Norte-Europeia;Transeuropeia;Europa;583;;28927;;1055;;;;383286;71727;;;não
+1943;TED;Divisão Norte-Europeia;Transeuropeia;Europa;583;;28927;;1055;;;;383286;99434;;;não
 1944;AFR;Divisão África Austral;Africana / Trans-África;África;367;;45193;;6015;;;;307035;64286;;;não
-1944;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;129331;;;não
+1944;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;102146;;;não
 1944;CHI;Divisão da China;China;Ásia e Pacífico;279;;19814;;1661;;;;209790;524756;;;não
-1944;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;171110;;;não
-1944;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;991;;33325;;1417;;;;383909;216972;;;não
+1944;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;163366;;;não
+1944;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;991;;33325;;1417;;;;383909;219195;;;não
 1944;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;746;;35015;;1543;;;;110573;241821;;;não
 1944;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;113;;8609;;510;;;;64110;167243;;;não
 1944;IAD;Divisão Interamericana;Interamericana;América Latina;774;;51257;;5688;;;;527696;59144;;;não
@@ -296,20 +296,20 @@
 1944;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;283;;39289;;2648;;;;336838;83284;;;não
 1944;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;454;;22349;;992;;;;654639;10895;;;não
 1944;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;172;;8013;;549;;;;63752;475365;;;não
-1944;TED;Divisão Norte-Europeia;Transeuropeia;Europa;582;;29096;;1069;;;;408747;66571;;;não
+1944;TED;Divisão Norte-Europeia;Transeuropeia;Europa;582;;29096;;1069;;;;408747;99278;;;não
 1945;AFR;Divisão África Austral;Africana / Trans-África;África;384;;46460;;4245;;;;325378;65410;;;não
-1945;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1023;;38039;;972;;;;866691;71377;;;não
+1945;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1023;;38039;;972;;;;866691;78204;;;não
 1945;CHI;Divisão da China;China;Ásia e Pacífico;261;;22940;;1131;;;;179139;527497;;;não
-1945;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;172642;;;não
-1945;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1099;;38005;;1590;;;;417279;239512;;;não
+1945;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;164871;;;não
+1945;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1099;;38005;;1590;;;;417279;234927;;;não
 1945;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;809;;36052;;1543;;;;110573;245618;;;não
-1945;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;108;;8485;;742;;;;63864;205920;;;não
+1945;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;108;;8485;;742;;;;63864;169788;;;não
 1945;IAD;Divisão Interamericana;Interamericana;América Latina;799;;54503;;6134;;;;603718;60778;;;não
 1945;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2713;;212514;;13492;;;;15163386;150598;;;não
 1945;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;292;;41284;;3450;;;;420538;85189;;;não
 1945;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;454;;22930;;1078;;;;671005;11123;;;não
 1945;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;185;;8133;;551;;;;72549;474386;;;não
-1945;TED;Divisão Norte-Europeia;Transeuropeia;Europa;616;;30520;;1042;;;;445834;66932;;;não
+1945;TED;Divisão Norte-Europeia;Transeuropeia;Europa;616;;30520;;1042;;;;445834;108593;;;não
 1946;AFR;Divisão África Austral;Africana / Trans-África;África;423;;50310;;6293;;;;354836;66558;;;não
 1946;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;707;;31278;;3014;;;;819646;71226;;;não
 1946;CHI;Divisão da China;China;Ásia e Pacífico;292;;21769;;1590;;;;143879;530326;;;não
@@ -833,39 +833,39 @@
 1986;ECD;Divisão África Oriental;África Centro-Oriental;África;2915;;615533;555919;78678;;16120;;3277066;133948;;;não
 1986;ESD;União Soviética;Euro-Ásia;Europa;418;;31679;31305;232;;9;;;280722;;;não
 1986;EUD;Divisão Euro-África;Intereuropeia;Europa;2651;;264422;269347;14984;;1558;;34683170;387368;;;não
-1986;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;3960;;643592;581573;49193;;3321;;19264021;732460;;;não
+1986;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;3960;;643592;581573;49193;;3321;;19264021;732657;;;não
 1986;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;520;;58150;55615;3699;;857;;5115783;286408;;;não
 1986;IAD;Divisão Interamericana;Interamericana;América Latina;3365;;953982;889893;84162;;16484;;33025736;184443;;;não
 1986;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;4352;;704515;689507;33435;;13803;;337753429;270227;;;não
 1986;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;2327;;748019;697486;74544;;20502;;22043777;224599;;;não
 1986;SPD;Divisão do Pacífico Sul;Pacífico Sul;Ásia e Pacífico;1266;;190946;180321;12452;;1639;;21110918;24844;;;não
-1986;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;794;;143948;156388;10369;;329;;706555;809279;;;não
+1986;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;794;;143948;156388;10369;;329;;706555;809082;;;não
 1986;TED;Divisão Transeuropeia;Transeuropeia;Europa;1051;;63825;43700;2369;;1476;;15909859;299831;;;não
 1987;AIO;Divisão África e Oceano Índico;África e Oceano Índico;África;3054;;647796;598892;65202;;9784;;4042059;251416;;;não
 1987;CHI;China;China;Ásia e Pacífico;278;;82000;75000;7000;;;;;1098240;;;sim
 1987;ECD;Divisão África Oriental;África Centro-Oriental;África;2983;;687636;615533;93951;;17090;;4168606;138600;;;não
 1987;ESD;União Soviética;Euro-Ásia;Europa;423;;32057;31679;1553;;293;;;283736;;;não
 1987;EUD;Divisão Euro-África;Intereuropeia;Europa;2651;;273329;264422;12130;;1073;;44344378;389878;;;não
-1987;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;4160;;686465;643592;48077;;4118;;23932422;745305;;;não
+1987;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;4160;;686465;643592;48077;;4118;;23932422;745509;;;não
 1987;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;539;;61564;58150;4540;;868;;5843474;295070;;;não
 1987;IAD;Divisão Interamericana;Interamericana;América Latina;3530;;1028502;953982;95486;;19541;;38366115;188210;;;não
 1987;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;4399;;715260;704515;31138;;15360;;351333293;272765;;;não
 1987;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;2592;;811813;748019;91400;;22977;;24904130;229008;;;não
 1987;SPD;Divisão do Pacífico Sul;Pacífico Sul;Ásia e Pacífico;1297;;200581;190946;12279;;2100;;27202185;25229;;;não
-1987;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;829;;153571;143948;10015;;303;;785316;827926;;;não
+1987;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;829;;153571;143948;10015;;303;;785316;827722;;;não
 1987;TED;Divisão Transeuropeia;Transeuropeia;Europa;1056;;64675;63825;2759;;727;;19862688;304106;;;não
 1988;AIO;Divisão África e Oceano Índico;África e Oceano Índico;África;3241;;707268;647796;84245;;18071;;4420008;258570;;;não
 1988;CHI;China;China;Ásia e Pacífico;278;;88200;82000;6200;;;;;1117320;;;sim
 1988;ECD;Divisão África Oriental;África Centro-Oriental;África;3186;;765449;687636;94292;;13532;;3595706;143369;;;não
 1988;ESD;União Soviética;Euro-Ásia;Europa;460;;32392;32057;1662;;275;;;286650;;;não
 1988;EUD;Divisão Euro-África;Intereuropeia;Europa;2659;;291060;273329;21130;;1191;;41786610;392491;;;não
-1988;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;4368;;730255;686465;50055;;5368;;29364823;758099;;;não
+1988;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;4368;;730255;686465;50055;;5368;;29364823;758309;;;não
 1988;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;550;;63405;61564;2955;;871;;6387806;303498;;;não
 1988;IAD;Divisão Interamericana;Interamericana;América Latina;3809;;1094557;1028502;94115;;20366;;41325917;192028;;;não
 1988;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;4450;;727561;715260;31681;;14808;;375989624;275384;;;não
 1988;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;2810;;877612;811813;88748;;18266;;20784070;233398;;;não
 1988;SPD;Divisão do Pacífico Sul;Pacífico Sul;Ásia e Pacífico;1334;;213066;200581;20364;;6169;;30930630;25631;;;não
-1988;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;829;;160635;153571;7322;;243;;767476;846750;;;não
+1988;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;829;;160635;153571;7322;;243;;767476;846539;;;não
 1988;TED;Divisão Transeuropeia;Transeuropeia;Europa;1065;;65307;64675;2481;;679;;22199582;308538;;;não
 1989;AIO;Divisão África e Oceano Índico;África e Oceano Índico;África;3391;;777225;707268;90003;;13539;;5550524;265942;;;não
 1989;CHI;China;China;Ásia e Pacífico;278;;98200;88200;10000;;;;;1136115;;;sim
