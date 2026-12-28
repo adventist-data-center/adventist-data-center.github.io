@@ -263,7 +263,6 @@
 1907,Mexico,,2,,121,sum of fields,14194
 1907,New Zealand,,15,,613,sum of fields,966
 1907,Norfolk Island,,1,,24,sum of fields,
-1907,Norway,,22,,823,sum of fields,2347
 1907,Peru,,1,,50,sum of fields,3984
 1907,Philippines,,,,3,sum of fields,7449
 1907,Pitcairn Islands,,1,,90,sum of fields,
@@ -273,7 +272,6 @@
 1907,Singapore,,,,41,sum of fields,280
 1907,South Africa,,,,658,sum of fields,5794
 1907,Spain,,,,29,sum of fields,19463
-1907,Sweden,,35,,958,sum of fields,5357
 1907,Switzerland,,24,,937,sum of fields,3593
 1907,Tonga,,1,,15,sum of fields,24
 1907,United States,,,,64515,sum of fields,85437
@@ -303,7 +301,6 @@
 1908,Mexico,,2,,142,sum of fields,14326
 1908,New Zealand,,16,,694,sum of fields,991
 1908,Norfolk Island,,1,,26,sum of fields,
-1908,Norway,,21,,800,sum of fields,2363
 1908,Papua New Guinea,,,,3,sum of fields,855
 1908,Philippines,,,,4,sum of fields,7575
 1908,Pitcairn Islands,,1,,68,sum of fields,
@@ -312,7 +309,6 @@
 1908,Singapore,,,,38,sum of fields,291
 1908,South Africa,,,,680,sum of fields,5894
 1908,Spain,,,,35,sum of fields,19594
-1908,Sweden,,37,,966,sum of fields,5391
 1908,Switzerland,,28,,1041,sum of fields,3638
 1908,Tanzania,,1,,15,sum of fields,4802
 1908,Tonga,,1,,14,sum of fields,24
@@ -346,7 +342,6 @@
 1909,Mexico,,3,,224,sum of fields,14430
 1909,New Zealand,,16,,641,sum of fields,1015
 1909,Norfolk Island,,1,,25,sum of fields,
-1909,Norway,,21,,863,sum of fields,2380
 1909,Papua New Guinea,,,,7,sum of fields,848
 1909,Peru,,1,,119,sum of fields,4086
 1909,Philippines,,,,10,sum of fields,7704
@@ -357,7 +352,6 @@
 1909,Singapore,,,,42,sum of fields,302
 1909,South Africa,,,,744,sum of fields,5993
 1909,Spain,,,,51,sum of fields,19726
-1909,Sweden,,38,,989,sum of fields,5426
 1909,Switzerland,,27,,1089,sum of fields,3676
 1909,Tanzania,,2,,43,sum of fields,4786
 1909,Tonga,,1,,12,sum of fields,24
@@ -369,7 +363,7 @@
 1910,Australia,,81,,3398,sum of fields,4329
 1910,Bahamas,,,,12,sum of fields,62
 1910,Belgium,,,,108,sum of fields,7427
-1910,Bermuda,,1,,52,sum of fields,
+1910,Bermuda,,,,52,sum of fields,
 1910,Bolivia,,,,9,sum of fields,2017
 1910,Brazil,,47,,1867,sum of fields,22361
 1910,Canada,,80,,2377,sum of fields,7003
@@ -402,7 +396,6 @@
 1910,Philippines,,1,,42,sum of fields,7835
 1910,Pitcairn Islands,,1,,66,sum of fields,
 1910,Portugal,,,,21,sum of fields,5855
-1910,Puerto Rico,,,,23,sum of fields,1209
 1910,Samoa,,1,,5,sum of fields,40
 1910,Singapore,,,,44,sum of fields,312
 1910,South Africa,,,,783,sum of fields,6094
@@ -455,7 +448,6 @@
 1911,Philippines,,1,,90,sum of fields,7969
 1911,Pitcairn Islands,,1,,55,sum of fields,
 1911,Portugal,,,,22,sum of fields,5883
-1911,Puerto Rico,,1,,32,sum of fields,
 1911,Samoa,,1,,9,sum of fields,40
 1911,South Africa,,,,792,sum of fields,6195
 1911,Spain,,,,93,sum of fields,19993
@@ -693,7 +685,7 @@
 1915,Zambia,,1,,56,sum of fields,1478
 1915,Zimbabwe,,4,,345,sum of fields,1410
 1916,Bahamas,,1,,36,sum of fields,61
-1916,Bermuda,,1,,51,sum of fields,
+1916,Bermuda,,,,51,sum of fields,
 1916,Brazil,,,,2410,sum of fields,25380
 1916,Canada,,131,,3636,sum of fields,7922
 1916,Chile,,18,,664,"sum of fields, approximate",3852
@@ -711,7 +703,7 @@
 1916,Puerto Rico,,3,,141,sum of fields,
 1916,South Africa,,31,,1173,sum of fields,6713
 1916,United Kingdom,,76,,2874,"sum of fields, approximate",45970
-1916,United States,,2031,,76357,sum of fields,98193
+1916,United States,,,,76357,sum of fields,98193
 1916,Uruguay,,5,,140,sum of fields,1267
 1916,Zambia,,1,,22,sum of fields,1471
 1916,Zimbabwe,,4,,338,sum of fields,1432
@@ -728,11 +720,11 @@
 1917,Lesotho,,4,,95,sum of fields,305
 1917,Malawi,,2,,391,sum of fields,1869
 1917,Mexico,,4,,237,sum of fields,14478
-1917,New Zealand,,26,,839,sum of fields,1176
+1917,New Zealand,,,,839,sum of fields,1176
 1917,Philippines,,15,,1105,sum of fields,8818
 1917,South Africa,,34,,1270,sum of fields,6822
 1917,United Kingdom,,71,,2982,"sum of fields, approximate",46161
-1917,United States,,2081,,83468,sum of fields,99550
+1917,United States,,,,83468,sum of fields,99550
 1917,Uruguay,,5,,150,sum of fields,1298
 1918,Australia,,110,,5366,"sum of fields, approximate",5069
 1918,Bahamas,,1,,40,sum of fields,60
@@ -766,10 +758,10 @@
 1919,Canada,NAD,145,,4820,sum of fields,8409
 1919,Chile,SAD,20,,868,"sum of fields, approximate",3994
 1919,Cuba,GC,7,,232,sum of fields,2985
-1919,Denmark,EUR,35,,1795,sum of fields,3207
+1919,Denmark,EUR,,,1795,sum of fields,3207
 1919,Ecuador,SAD,1,,24,sum of fields,1853
 1919,El Salvador,GC,3,,65,sum of fields,1280
-1919,Finland,EUR,16,,736,sum of fields,3110
+1919,Finland,EUR,,,736,sum of fields,3110
 1919,France,EUR,29,,621,sum of fields,38558
 1919,Guatemala,GC,1,,22,sum of fields,1647
 1919,Haiti,GC,14,,587,sum of fields,2183
@@ -780,17 +772,17 @@
 1919,Mexico,GC,5,,278,sum of fields,14502
 1919,Myanmar,GC,4,,162,sum of fields,11809
 1919,New Zealand,GC,27,,933,sum of fields,1218
-1919,Norway,EUR,39,,1611,sum of fields,2620
+1919,Norway,EUR,,,1611,sum of fields,2620
 1919,Peru,SAD,14,,2405,"sum of fields, approximate",4635
 1919,Philippines,FED,28,,1663,sum of fields,9165
 1919,Portugal,EUR,2,,95,sum of fields,6017
 1919,South Africa,GC,32,,1059,sum of fields,7043
 1919,Spain,EUR,8,,231,sum of fields,21106
-1919,Sweden,EUR,38,,1182,sum of fields,5840
+1919,Sweden,EUR,,,1182,sum of fields,5840
 1919,Switzerland,EUR,47,,1738,sum of fields,3855
 1919,Thailand,FED,1,,14,sum of fields,9792
 1919,United Kingdom,EUR,72,,3343,"sum of fields, approximate",46487
-1919,United States,NAD,2107,,90938,sum of fields,102419
+1919,United States,NAD,,,90938,sum of fields,102419
 1919,Uruguay,SAD,4,,156,sum of fields,1361
 1919,Zambia,GC,2,,56,sum of fields,1458
 1919,Zimbabwe,GC,3,,401,sum of fields,1502
@@ -887,10 +879,10 @@
 1922,Solomon Islands,SPD,3,,93,sum of fields,135
 1922,Tonga,SPD,3,,50,sum of fields,28
 1922,United Kingdom,EUR,80,,3672,"sum of fields, approximate",46547
-1922,United States,NAD,2092,,96323,sum of fields,106948
+1922,United States,NAD,,,96323,sum of fields,106948
 1922,Uruguay,SAD,7,,195,sum of fields,1457
 1922,Vanuatu,SPD,1,,6,sum of fields,59
-1923,Australia,SPD,133,,6573,sum of fields,5586
+1923,Australia,SPD,,,6573,sum of fields,5586
 1923,Bahamas,IAD,3,,97,sum of fields,62
 1923,Bermuda,NAD,1,,72,sum of fields,
 1923,Bolivia,SAD,3,,271,sum of fields,2442
@@ -900,26 +892,26 @@
 1923,DR Congo,AFR,,,6,sum of fields,8415
 1923,Ecuador,SAD,1,,18,sum of fields,1919
 1923,El Salvador,IAD,2,,135,sum of fields,1391
-1923,Fiji,SPD,40,,804,sum of fields,178
+1923,Fiji,SPD,,,804,sum of fields,178
 1923,Guatemala,IAD,1,,76,sum of fields,1716
 1923,Haiti,IAD,20,,704,sum of fields,2309
 1923,Hungary,EUR,37,,927,sum of fields,8124
 1923,Japan,FED,10,,376,sum of fields,58674
 1923,Malawi,AFR,3,,953,sum of fields,1932
 1923,Mexico,IAD,17,,505,sum of fields,15081
-1923,New Zealand,SPD,30,,1362,sum of fields,1309
-1923,Niue,SPD,1,,5,sum of fields,
-1923,Norfolk Island,SPD,1,,15,sum of fields,
-1923,Papua New Guinea,SPD,1,,7,sum of fields,548
+1923,New Zealand,SPD,,,1362,sum of fields,1309
+1923,Niue,SPD,,,5,sum of fields,
+1923,Norfolk Island,SPD,,,15,sum of fields,
+1923,Papua New Guinea,SPD,,,7,sum of fields,548
 1923,Peru,SAD,19,,5188,sum of fields,4915
 1923,Philippines,FED,81,,4491,sum of fields,9938
-1923,Samoa,SPD,1,,29,sum of fields,44
-1923,Solomon Islands,SPD,6,,215,sum of fields,129
-1923,Tonga,SPD,3,,40,sum of fields,28
+1923,Samoa,SPD,,,29,sum of fields,44
+1923,Solomon Islands,SPD,,,215,sum of fields,129
+1923,Tonga,SPD,,,40,sum of fields,28
 1923,United Kingdom,EUR,75,,3815,"sum of fields, approximate",46451
 1923,United States,NAD,2074,,98002,sum of fields,108519
 1923,Uruguay,SAD,5,,219,sum of fields,1490
-1923,Vanuatu,SPD,2,,31,sum of fields,59
+1923,Vanuatu,SPD,,,31,sum of fields,59
 1923,Zimbabwe,AFR,11,,1467,sum of fields,1622
 1924,Australia,SPD,149,,6714,sum of fields,5692
 1924,Bahamas,IAD,4,,117,sum of fields,63
@@ -929,7 +921,7 @@
 1924,Canada,NAD,153,,5223,sum of fields,9210
 1924,Cook Islands,SPD,4,,75,sum of fields,
 1924,Cuba,IAD,8,,426,sum of fields,3399
-1924,DR Congo,AFR,3,,57,sum of fields,8527
+1924,DR Congo,AFR,2,,57,sum of fields,8527
 1924,Dominican Republic,IAD,5,,198,sum of fields,1028
 1924,Ecuador,SAD,2,,17,sum of fields,1935
 1924,El Salvador,IAD,3,,169,sum of fields,1421
@@ -987,7 +979,6 @@
 1925,United States,NAD,2088,,103729,"sum of fields, approximate",111732
 1925,Uruguay,SAD,6,,267,sum of fields,1558
 1925,Vanuatu,SPD,3,,65,sum of fields,59
-1925,Venezuela,IAD,3,,138,sum of fields,3412
 1925,Zimbabwe,AFR,11,,1735,sum of fields,1691
 1926,Angola,AFR,3,,28,sum of fields,3069
 1926,Bahamas,IAD,6,,149,sum of fields,64
@@ -1008,11 +999,10 @@
 1926,Peru,SAD,23,,7223,sum of fields,5150
 1926,Philippines,FED,126,,7898,sum of fields,10575
 1926,Puerto Rico,IAD,15,,382,sum of fields,
-1926,United Kingdom,EUR,78,,4450,"sum of fields, approximate",46164
+1926,United Kingdom,EUR,73,,4450,"sum of fields, approximate",46164
 1926,United States,NAD,2091,,105369,sum of fields,113374
 1926,Uruguay,SAD,6,,279,sum of fields,1593
 1926,Zimbabwe,AFR,12,,1875,sum of fields,1726
-1927,Angola,AFR,1,,50,sum of fields,3115
 1927,Australia,SPD,161,,7453,sum of fields,6023
 1927,Bahamas,IAD,6,,170,sum of fields,65
 1927,Bermuda,NAD,1,,84,sum of fields,
@@ -1299,7 +1289,7 @@
 1932,Brazil,SAD,80,,8018,sum of fields,35213
 1932,Burundi,AFR,2,,71,sum of fields,1687
 1932,Cambodia,FED,,,3,sum of fields,2814
-1932,Canada,NAD,153,,6956,sum of fields,10456
+1932,Canada,NAD,,,6956,sum of fields,10456
 1932,Cayman Islands,IAD,3,,76,sum of fields,
 1932,Chile,SAD,32,,2198,"sum of fields, approximate",4789
 1932,Cook Islands,SPD,6,,127,sum of fields,
@@ -1345,7 +1335,7 @@
 1932,Vanuatu,SPD,5,,186,sum of fields,57
 1932,Vietnam,FED,1,,20,sum of fields,17841
 1933,Angola,AFR,,,599,sum of fields,3396
-1933,Australia,SPD,175,,9908,sum of fields,6536
+1933,Australia,SPD,,,9908,sum of fields,6536
 1933,Austria,CED,31,,1491,sum of fields,6699
 1933,Bahamas,IAD,12,,423,sum of fields,71
 1933,Belgium,EUD,11,,524,sum of fields,8126
@@ -1379,7 +1369,7 @@
 1933,Morocco,EUD,3,,54,sum of fields,6770
 1933,Myanmar,SUD,10,,495,sum of fields,13749
 1933,Netherlands,CED,29,,1020,sum of fields,8155
-1933,New Zealand,SPD,40,,2243,sum of fields,1531
+1933,New Zealand,SPD,,,2243,sum of fields,1531
 1933,Nicaragua,IAD,6,,201,sum of fields,873
 1933,Niue,SPD,1,,5,sum of fields,
 1933,Norfolk Island,SPD,1,,28,sum of fields,
@@ -1671,7 +1661,7 @@
 1937,Turkey,CED,3,,80,sum of fields,16660
 1937,Uganda,TED,3,,312,sum of fields,4586
 1937,United Kingdom,TED,85,,5757,"sum of fields, approximate",47423
-1937,United States,NAD,2360,,156032,sum of fields,126203
+1937,United States,NAD,,,156032,sum of fields,126203
 1937,Uruguay,SAD,10,,802,sum of fields,1916
 1937,Vanuatu,SPD,6,,435,sum of fields,52
 1938,Algeria,EUD,10,,246,sum of fields,7485
@@ -1778,14 +1768,14 @@
 1939,Norway,TED,68,,3413,sum of fields,2973
 1939,Papua New Guinea,SPD,50,,1150,sum of fields,907
 1939,Peru,SAD,36,,8717,"sum of fields, approximate",6340
-1939,Philippines,FED,379,,20097,sum of fields,14120
+1939,Philippines,FED,,,20097,sum of fields,14120
 1939,Pitcairn Islands,SPD,1,,116,sum of fields,
 1939,Portugal,EUD,10,,580,sum of fields,7566
 1939,Puerto Rico,IAD,22,,1160,sum of fields,
 1939,Réunion,EUD,2,,34,sum of fields,
 1939,Seychelles,EUD,2,,61,sum of fields,36
 1939,Sierra Leone,TED,13,,501,sum of fields,1655
-1939,Solomon Islands,SPD,28,,1133,sum of fields,93
+1939,Solomon Islands,SPD,23,,1133,sum of fields,93
 1939,Spain,EUD,10,,300,sum of fields,25515
 1939,Sweden,TED,54,,2909,sum of fields,6354
 1939,Switzerland,EUD,56,,2407,sum of fields,4205
@@ -1868,7 +1858,7 @@
 1940,Turkey,CED,3,,83,sum of fields,17561
 1940,Uganda,TED,,,463,sum of fields,4793
 1940,United Kingdom,TED,90,,5915,"sum of fields, approximate",48109
-1940,United States,NAD,2475,,176469,sum of fields,129417
+1940,United States,NAD,,,176469,sum of fields,129417
 1940,Uruguay,SAD,13,,1017,sum of fields,1994
 1940,Vanuatu,SPD,8,,488,sum of fields,50
 1941,Algeria,EUD,9,,259,sum of fields,7864
@@ -1969,7 +1959,7 @@
 1943,Tonga,SPD,4,,102,sum of fields,40
 1943,Uganda,AFR,13,,694,sum of fields,5045
 1943,United Kingdom,TED,99,,6184,"sum of fields, approximate",48703
-1943,United States,NAD,2532,,191461,sum of fields,134351
+1943,United States,NAD,,,191461,sum of fields,134351
 1943,Uruguay,SAD,13,,1166,sum of fields,2064
 1943,Vanuatu,SPD,9,,423,sum of fields,50
 1944,Angola,AFR,,,2017,sum of fields,4021
@@ -2022,7 +2012,7 @@
 1944,Vanuatu,SPD,7,,238,sum of fields,50
 1945,Angola,AFR,,,2107,sum of fields,4093
 1945,Australia,SPD,216,,14284,sum of fields,7516
-1945,Austria,EUD,45,,1754,sum of fields,6828
+1945,Austria,EUD,,,1754,sum of fields,6828
 1945,Bahamas,IAD,18,,517,sum of fields,79
 1945,Belize,IAD,13,,460,sum of fields,65
 1945,Bermuda,NAD,3,,205,sum of fields,
@@ -2071,11 +2061,11 @@
 1945,Turkey,GC,1,,65,sum of fields,19126
 1945,Uganda,AFR,,,813,sum of fields,5229
 1945,United Kingdom,TED,99,,6372,"sum of fields, approximate",49081
-1945,United States,NAD,2575,,202501,sum of fields,138112
+1945,United States,NAD,,,202501,sum of fields,138112
 1945,Uruguay,SAD,16,,1138,sum of fields,2110
 1945,Vanuatu,SPD,8,,343,sum of fields,50
 1946,Angola,AFR,30,,2368,sum of fields,4167
-1946,Australia,SPD,216,,14622,sum of fields,7638
+1946,Australia,SPD,215,,14622,sum of fields,7638
 1946,Austria,EUD,31,,1832,sum of fields,6851
 1946,Bangladesh,SUD,12,,343,sum of fields,38193
 1946,Bermuda,NAD,3,,232,sum of fields,
@@ -2098,9 +2088,8 @@
 1946,Finland,TED,41,,3539,sum of fields,3876
 1946,French Guiana,IAD,,,1,sum of fields,
 1946,French Polynesia,SPD,2,,152,sum of fields,55
-1946,Germany,CED,762,,31278,sum of fields,71226
+1946,Germany,CED,707,,31278,sum of fields,71226
 1946,Greece,EUD,5,,139,sum of fields,7526
-1946,Guadeloupe,IAD,14,,947,sum of fields,
 1946,Guatemala,IAD,15,,990,sum of fields,2746
 1946,Guyana,IAD,41,,2943,sum of fields,382
 1946,Haiti,IAD,34,,6472,sum of fields,3087
@@ -2115,7 +2104,7 @@
 1946,Mexico,IAD,140,,10129,sum of fields,24194
 1946,Myanmar,SUD,16,,697,sum of fields,16630
 1946,Netherlands,TED,33,,1813,sum of fields,9583
-1946,New Zealand,SPD,51,,3601,sum of fields,1790
+1946,New Zealand,SPD,50,,3601,sum of fields,1790
 1946,Nicaragua,IAD,9,,458,sum of fields,1188
 1946,Niue,SPD,1,,5,sum of fields,
 1946,Norfolk Island,SPD,1,,29,sum of fields,
@@ -2141,7 +2130,7 @@
 1946,Vanuatu,SPD,8,,394,sum of fields,50
 1946,Venezuela,IAD,11,,882,sum of fields,4866
 1947,Angola,AFR,30,,2794,sum of fields,4242
-1947,Australia,SPD,270,,14951,sum of fields,7762
+1947,Australia,SPD,220,,14951,sum of fields,7762
 1947,Austria,EUD,31,,2122,sum of fields,6874
 1947,Belize,IAD,12,,507,sum of fields,66
 1947,Bermuda,NAD,3,,242,sum of fields,
@@ -2162,17 +2151,16 @@
 1947,Fiji,SPD,71,,758,sum of fields,295
 1947,Finland,TED,45,,3789,sum of fields,3908
 1947,French Polynesia,SPD,2,,163,sum of fields,
-1947,Germany,CED,760,,36962,sum of fields,71076
+1947,Germany,CED,757,,36962,sum of fields,71076
 1947,Ghana,GC,18,,1701,sum of fields,4775
 1947,Greece,EUD,5,,146,sum of fields,7555
-1947,Guadeloupe,IAD,14,,1130,sum of fields,
 1947,Guatemala,IAD,16,,1091,sum of fields,2829
 1947,Guyana,IAD,41,,2870,sum of fields,390
 1947,Haiti,IAD,36,,6937,sum of fields,3123
 1947,Honduras,IAD,20,,823,sum of fields,1451
 1947,Hungary,EUD,128,,4456,sum of fields,9288
 1947,Iceland,TED,4,,300,sum of fields,135
-1947,Indonesia,FED,162,,6668,sum of fields,66227
+1947,Indonesia,FED,161,,6668,sum of fields,66227
 1947,Iran,GC,7,,217,sum of fields,16212
 1947,Iraq,GC,3,,63,sum of fields,5136
 1947,Italy,EUD,39,,1386,sum of fields,45549
@@ -2202,7 +2190,7 @@
 1947,Thailand,FED,2,,125,sum of fields,18830
 1947,Turkey,GC,1,,67,sum of fields,19787
 1947,Uganda,AFR,11,,1031,sum of fields,5419
-1947,United Kingdom,GC,150,,6167,"sum of fields, approximate",49462
+1947,United Kingdom,GC,100,,6167,"sum of fields, approximate",49462
 1947,United States,NAD,2611,,217422,sum of fields,141978
 1947,Uruguay,SAD,14,,1329,sum of fields,2157
 1947,Vanuatu,SPD,8,,436,sum of fields,50
@@ -2235,11 +2223,11 @@
 1948,Germany,CED,821,,41996,sum of fields,70926
 1948,Ghana,GC,20,,1947,sum of fields,4861
 1948,Greece,EUD,5,,158,sum of fields,7584
-1948,Guadeloupe,IAD,15,,1413,sum of fields,
 1948,Guatemala,IAD,17,,1196,sum of fields,2915
 1948,Guyana,IAD,40,,3100,sum of fields,399
 1948,Haiti,IAD,37,,7243,sum of fields,3161
 1948,Honduras,IAD,21,,868,sum of fields,1483
+1948,Hungary,EUD,145,,5482,sum of fields,9293
 1948,Iceland,TED,6,,305,sum of fields,138
 1948,India,SUD,158,,7476,"sum of fields, approximate",356676
 1948,Indonesia,FED,206,,8191,sum of fields,67261
@@ -2276,7 +2264,7 @@
 1948,Spain,EUD,10,,627,sum of fields,27589
 1948,Sri Lanka,SUD,8,,301,sum of fields,7593
 1948,Suriname,IAD,2,,184,sum of fields,189
-1948,Switzerland,EUD,116,,3048,sum of fields,4587
+1948,Switzerland,EUD,56,,3048,sum of fields,4587
 1948,São Tomé and Príncipe,EUD,1,,129,sum of fields,61
 1948,Taiwan,CHI,,,7,sum of fields,6589
 1948,Thailand,FED,2,,163,sum of fields,19319
@@ -2320,7 +2308,6 @@
 1949,Germany,CED,847,,43570,sum of fields,70888
 1949,Ghana,GC,20,,2265,sum of fields,4961
 1949,Greece,EUD,5,,166,sum of fields,7622
-1949,Guadeloupe,IAD,23,,1468,sum of fields,
 1949,Guatemala,IAD,17,,1257,sum of fields,3005
 1949,Guyana,IAD,42,,3284,sum of fields,408
 1949,Haiti,IAD,37,,7897,sum of fields,3202
@@ -2384,7 +2371,7 @@
 1949,Venezuela,IAD,12,,1017,sum of fields,5308
 1950,Algeria,EUD,10,,412,sum of fields,9018
 1950,Argentina,SAD,67,,6754,sum of fields,17018
-1950,Australia,SPD,277,,16917,sum of fields,8177
+1950,Australia,SPD,227,,16917,sum of fields,8177
 1950,Austria,EUD,40,,2552,sum of fields,6936
 1950,Bahamas,IAD,19,,718,sum of fields,84
 1950,Bangladesh,SUD,14,,496,sum of fields,41207
@@ -2413,7 +2400,6 @@
 1950,French Guiana,IAD,1,,35,sum of fields,23
 1950,French Polynesia,SPD,3,,202,sum of fields,64
 1950,Greece,EUD,5,,173,sum of fields,7651
-1950,Guadeloupe,IAD,28,,1603,sum of fields,216
 1950,Guatemala,IAD,17,,1398,sum of fields,3097
 1950,Guyana,IAD,43,,3446,sum of fields,418
 1950,Haiti,IAD,39,,8743,sum of fields,3266
@@ -2448,7 +2434,7 @@
 1950,Peru,SAD,50,,12312,sum of fields,7677
 1950,Philippines,FED,557,,34611,sum of fields,18850
 1950,Pitcairn Islands,SPD,1,,91,sum of fields,
-1950,Poland,TED,70,,2862,sum of fields,24780
+1950,Poland,TED,80,,2862,sum of fields,24780
 1950,Portugal,EUD,22,,1257,sum of fields,8419
 1950,Puerto Rico,IAD,40,,3067,sum of fields,2229
 1950,Romania,EUD,551,,33750,sum of fields,16397
@@ -2496,12 +2482,10 @@
 1951,Ethiopia,TED,7,,616,sum of fields,17989
 1951,Fiji,SPD,33,,1003,sum of fields,316
 1951,Finland,TED,52,,4933,sum of fields,4048
-1951,French Guiana,IAD,1,,33,sum of fields,24
 1951,French Polynesia,SPD,3,,212,sum of fields,66
 1951,Germany,CED,865,,44609,sum of fields,69782
 1951,Ghana,TED,33,,3775,sum of fields,5229
 1951,Greece,EUD,5,,193,sum of fields,7713
-1951,Guadeloupe,IAD,31,,1762,sum of fields,220
 1951,Guatemala,IAD,17,,1530,sum of fields,3177
 1951,Guyana,IAD,43,,3921,sum of fields,429
 1951,Haiti,IAD,39,,9373,sum of fields,3315
@@ -2594,7 +2578,6 @@
 1952,Germany,CED,867,,44296,sum of fields,69827
 1952,Ghana,TED,42,,4694,sum of fields,5387
 1952,Greece,EUD,5,,196,sum of fields,7776
-1952,Guadeloupe,IAD,34,,2003,sum of fields,226
 1952,Guatemala,IAD,16,,1679,sum of fields,3262
 1952,Guyana,IAD,43,,4345,sum of fields,441
 1952,Haiti,IAD,39,,10079,sum of fields,3366
@@ -2602,13 +2585,13 @@
 1952,Hungary,EUD,155,,7463,sum of fields,9504
 1952,Iceland,TED,7,,366,sum of fields,148
 1952,Indonesia,FED,216,,11227,sum of fields,71876
-1952,Iran,MED,3,,184,sum of fields,17344
+1952,Iran,MED,8,,184,sum of fields,17344
 1952,Iraq,MED,3,,149,sum of fields,5913
 1952,Israel,MED,1,,28,sum of fields,1414
 1952,Italy,EUD,49,,1995,sum of fields,47018
 1952,Jamaica,IAD,242,,19170,"sum of fields, approximate",1481
-1952,Japan,FED,47,,2454,sum of fields,89135
-1952,Jordan,MED,8,,85,sum of fields,506
+1952,Japan,FED,41,,2454,sum of fields,89135
+1952,Jordan,MED,3,,85,sum of fields,506
 1952,Kiribati,SPD,1,,44,sum of fields,39
 1952,Liberia,TED,7,,548,sum of fields,955
 1952,Madagascar,EUD,41,,1249,sum of fields,4161
@@ -2682,13 +2665,12 @@
 1953,Germany,CED,871,,43713,sum of fields,69935
 1953,Ghana,TED,42,,4933,sum of fields,5554
 1953,Greece,EUD,5,,207,sum of fields,7841
-1953,Guadeloupe,IAD,35,,2147,sum of fields,232
 1953,Guyana,IAD,41,,4244,sum of fields,455
 1953,Haiti,IAD,39,,10659,sum of fields,3420
 1953,Honduras,IAD,21,,1196,sum of fields,1692
 1953,Iceland,TED,7,,364,sum of fields,151
 1953,India,SUD,199,,10049,sum of fields,370105
-1953,Indonesia,FED,270,,12597,sum of fields,73569
+1953,Indonesia,FED,260,,12597,sum of fields,73569
 1953,Iran,MED,8,,204,sum of fields,17778
 1953,Iraq,MED,3,,159,sum of fields,6064
 1953,Israel,GC,1,,32,sum of fields,1476
@@ -2700,7 +2682,7 @@
 1953,Liberia,TED,7,,529,sum of fields,974
 1953,Madagascar,EUD,44,,1335,sum of fields,4268
 1953,Mauritius,EUD,13,,953,sum of fields,572
-1953,Mexico,IAD,239,,16373,sum of fields,29899
+1953,Mexico,IAD,179,,16373,sum of fields,29899
 1953,Morocco,EUD,,,156,sum of fields,9640
 1953,Mozambique,EUD,6,,488,sum of fields,6123
 1953,Myanmar,SUD,26,,1848,sum of fields,18780
@@ -2730,7 +2712,7 @@
 1953,São Tomé and Príncipe,EUD,1,,218,sum of fields,63
 1953,Taiwan,GC,14,,450,sum of fields,8451
 1953,Thailand,FED,3,,297,sum of fields,22109
-1953,Tunisia,EUD,8,,77,sum of fields,3837
+1953,Tunisia,EUD,3,,77,sum of fields,3837
 1953,Turkey,MED,1,,71,sum of fields,22959
 1953,Uganda,AFR,16,,2414,sum of fields,6249
 1953,United Kingdom,TED,108,,7257,"sum of fields, approximate",50727
@@ -2738,7 +2720,7 @@
 1953,Uruguay,SAD,16,,1878,sum of fields,2308
 1953,Vanuatu,SPD,10,,833,sum of fields,54
 1954,Angola,EUD,52,,8176,sum of fields,4767
-1954,Australia,SPD,247,,19589,sum of fields,8999
+1954,Australia,SPD,246,,19589,sum of fields,8999
 1954,Austria,EUD,40,,2636,sum of fields,6940
 1954,Bangladesh,SUD,18,,791,sum of fields,44741
 1954,Belgium,EUD,14,,928,sum of fields,8788
@@ -2763,13 +2745,13 @@
 1954,French Polynesia,SPD,4,,337,sum of fields,72
 1954,Ghana,TED,44,,5118,"sum of fields, approximate",5729
 1954,Greece,EUD,5,,206,sum of fields,7911
-1954,Guadeloupe,IAD,35,,2345,sum of fields,238
 1954,Guatemala,IAD,16,,1946,sum of fields,3439
 1954,Guyana,IAD,42,,4438,sum of fields,469
 1954,Haiti,IAD,39,,11526,sum of fields,3476
 1954,Honduras,IAD,21,,1131,sum of fields,1740
 1954,Iceland,TED,8,,367,sum of fields,154
-1954,Indonesia,FED,263,,13653,sum of fields,75367
+1954,India,SUD,211,,11190,sum of fields,378687
+1954,Indonesia,FED,258,,13653,sum of fields,75367
 1954,Iran,MED,8,,203,sum of fields,18226
 1954,Israel,GC,1,,26,sum of fields,1538
 1954,Italy,EUD,54,,2113,sum of fields,47832
@@ -2847,7 +2829,6 @@
 1955,Ghana,TED,44,,5483,sum of fields,5915
 1955,Greece,EUD,5,,222,sum of fields,7985
 1955,Greenland,TED,,,3,sum of fields,26
-1955,Guadeloupe,IAD,35,,2504,sum of fields,245
 1955,Guatemala,IAD,18,,2175,sum of fields,3533
 1955,Guyana,IAD,42,,4525,sum of fields,484
 1955,Haiti,IAD,39,,12435,sum of fields,3534
@@ -2857,7 +2838,7 @@
 1955,Indonesia,FED,274,,14402,sum of fields,77274
 1955,Iran,MED,7,,226,sum of fields,18701
 1955,Israel,EUD,1,,35,sum of fields,1599
-1955,Italy,EUD,57,,2194,sum of fields,48131
+1955,Italy,EUD,51,,2194,sum of fields,48131
 1955,Jamaica,IAD,266,,23185,"sum of fields, approximate",1554
 1955,Japan,FED,44,,3215,sum of fields,92425
 1955,Jordan,MED,3,,143,sum of fields,626
@@ -2866,7 +2847,7 @@
 1955,Mauritius,EUD,13,,993,sum of fields,600
 1955,Netherlands,TED,41,,2332,sum of fields,10751
 1955,New Caledonia,SPD,1,,21,sum of fields,69
-1955,New Zealand,SPD,104,,5069,sum of fields,2140
+1955,New Zealand,SPD,54,,5069,sum of fields,2140
 1955,Nicaragua,IAD,12,,838,sum of fields,1536
 1955,Norfolk Island,SPD,1,,41,sum of fields,
 1955,North Korea,FED,1,,750,sum of fields,10403
@@ -2906,14 +2887,14 @@
 1956,Bermuda,NAD,3,,720,sum of fields,40
 1956,Bolivia,SAD,10,,6974,sum of fields,3421
 1956,Bulgaria,EUD,39,,3197,sum of fields,7587
-1956,Canada,NAD,166,,13648,sum of fields,16160
+1956,Canada,NAD,156,,13648,sum of fields,16160
 1956,Cayman Islands,IAD,4,,182,sum of fields,8
 1956,Chile,SAD,56,,6248,sum of fields,7490
 1956,China,CHI,278,,21168,sum of fields,616559
 1956,Colombia,IAD,48,,7328,sum of fields,13862
 1956,Cook Islands,SPD,12,,334,sum of fields,16
 1956,Costa Rica,IAD,25,,1555,sum of fields,1144
-1956,Cuba,IAD,120,,4949,sum of fields,6676
+1956,Cuba,IAD,70,,4949,sum of fields,6676
 1956,Cyprus,MED,1,,24,sum of fields,543
 1956,Côte d'Ivoire,TED,2,,115,sum of fields,3230
 1956,Dominican Republic,IAD,27,,2879,sum of fields,2870
@@ -2928,7 +2909,6 @@
 1956,Ghana,TED,47,,5911,sum of fields,6110
 1956,Greece,EUD,5,,174,sum of fields,8061
 1956,Greenland,TED,,,3,sum of fields,27
-1956,Guadeloupe,IAD,35,,2604,sum of fields,251
 1956,Guatemala,IAD,21,,2259,sum of fields,3631
 1956,Guyana,IAD,42,,4415,sum of fields,501
 1956,Haiti,IAD,40,,13491,sum of fields,3595
@@ -2936,7 +2916,7 @@
 1956,Hungary,EUD,257,,6651,sum of fields,9854
 1956,Iceland,TED,8,,367,sum of fields,161
 1956,India,SUD,,,12961,sum of fields,396989
-1956,Indonesia,FED,289,,15408,sum of fields,79283
+1956,Indonesia,FED,291,,15408,sum of fields,79283
 1956,Iran,MED,6,,229,sum of fields,19204
 1956,Israel,EUD,,,32,sum of fields,1661
 1956,Italy,EUD,56,,2327,sum of fields,48402
@@ -2948,7 +2928,7 @@
 1956,Liberia,TED,9,,847,sum of fields,1039
 1956,Madagascar,EUD,46,,1940,sum of fields,4606
 1956,Mauritius,EUD,13,,1038,sum of fields,615
-1956,Mexico,IAD,193,,19445,sum of fields,32588
+1956,Mexico,IAD,183,,19445,sum of fields,32588
 1956,Myanmar,SUD,30,,2071,sum of fields,19959
 1956,Netherlands,TED,42,,2436,sum of fields,10890
 1956,New Caledonia,SPD,1,,29,sum of fields,71
@@ -2961,7 +2941,7 @@
 1956,Panama,IAD,41,,3170,sum of fields,1006
 1956,Paraguay,SAD,6,,459,sum of fields,1720
 1956,Peru,SAD,,,17546,sum of fields,9073
-1956,Philippines,FED,578,,54625,sum of fields,23826
+1956,Philippines,FED,728,,54625,sum of fields,23826
 1956,Pitcairn Islands,SPD,1,,111,sum of fields,
 1956,Poland,TED,81,,3150,sum of fields,27536
 1956,Portugal,EUD,22,,1715,sum of fields,8704
@@ -2982,7 +2962,7 @@
 1956,Tanzania,AFR,62,,10896,"sum of fields, approximate",8875
 1956,Thailand,FED,5,,433,sum of fields,23997
 1956,Turkey,MED,1,,65,sum of fields,25058
-1956,United Kingdom,TED,158,,8081,"sum of fields, approximate",51400
+1956,United Kingdom,TED,108,,8081,"sum of fields, approximate",51400
 1956,United States,NAD,,,285649,sum of fields,168825
 1956,Uruguay,SAD,17,,2111,sum of fields,2398
 1956,Vanuatu,SPD,12,,1254,sum of fields,58
@@ -3021,7 +3001,6 @@
 1957,Ghana,TED,49,,5526,sum of fields,6312
 1957,Greece,EUD,5,,187,sum of fields,8137
 1957,Greenland,TED,,,3,sum of fields,28
-1957,Guadeloupe,IAD,35,,2795,sum of fields,258
 1957,Guatemala,IAD,22,,2421,sum of fields,3733
 1957,Guyana,IAD,43,,4395,sum of fields,518
 1957,Haiti,IAD,40,,13123,sum of fields,3658
@@ -3117,7 +3096,6 @@
 1958,Ghana,TED,50,,5961,sum of fields,6520
 1958,Greece,EUD,5,,191,sum of fields,8215
 1958,Greenland,TED,1,,5,sum of fields,29
-1958,Guadeloupe,IAD,41,,3233,sum of fields,265
 1958,Guatemala,IAD,22,,2682,sum of fields,3837
 1958,Guyana,IAD,43,,4565,sum of fields,535
 1958,Haiti,IAD,40,,14249,sum of fields,3723
@@ -3183,9 +3161,9 @@
 1958,Vanuatu,SPD,13,,1399,sum of fields,61
 1958,Venezuela,IAD,25,,2654,sum of fields,7582
 1958,Vietnam,FED,8,,613,sum of fields,30658
-1959,Angola,EUD,32,,13298,sum of fields,5145
+1959,Angola,EUD,53,,13298,sum of fields,5145
 1959,Argentina,SAD,77,,11104,sum of fields,20050
-1959,Australia,SPD,267,,23429,"sum of fields, approximate",10060
+1959,Australia,SPD,264,,23429,"sum of fields, approximate",10060
 1959,Austria,EUD,41,,2701,sum of fields,7014
 1959,Bahamas,IAD,25,,895,sum of fields,111
 1959,Bangladesh,SUD,17,,769,sum of fields,50442
@@ -3193,8 +3171,8 @@
 1959,Belize,IAD,17,,954,sum of fields,89
 1959,Bermuda,NAD,3,,823,sum of fields,42
 1959,Bolivia,SAD,19,,8083,sum of fields,3628
-1959,Brazil,SAD,268,,54322,sum of fields,70214
-1959,Bulgaria,EUD,30,,3197,sum of fields,7794
+1959,Brazil,SAD,267,,54322,sum of fields,70214
+1959,Bulgaria,EUD,39,,3197,sum of fields,7794
 1959,Cambodia,FED,1,,16,sum of fields,5333
 1959,Canada,NAD,164,,14347,sum of fields,17516
 1959,Cayman Islands,IAD,4,,208,sum of fields,8
@@ -3213,13 +3191,12 @@
 1959,Finland,TED,61,,5803,sum of fields,4395
 1959,France,EUD,69,,3538,"sum of fields, approximate",45964
 1959,French Polynesia,SPD,6,,453,sum of fields,82
-1959,Germany,CED,860,,42032,sum of fields,72242
+1959,Germany,CED,858,,42032,sum of fields,72242
 1959,Ghana,TED,51,,6850,sum of fields,6736
-1959,Greece,EUD,8,,202,sum of fields,8298
-1959,Greenland,TED,4,,7,sum of fields,31
-1959,Guadeloupe,IAD,4,,3417,sum of fields,272
+1959,Greece,EUD,6,,202,sum of fields,8298
+1959,Greenland,TED,1,,7,sum of fields,31
 1959,Guatemala,IAD,22,,2835,sum of fields,3946
-1959,Guyana,IAD,42,,4422,sum of fields,553
+1959,Guyana,IAD,43,,4422,sum of fields,553
 1959,Haiti,IAD,43,,15008,sum of fields,3790
 1959,Honduras,IAD,23,,1580,sum of fields,2004
 1959,Hong Kong,FED,9,,1889,"sum of fields, approximate",2975
@@ -3232,7 +3209,7 @@
 1959,Jamaica,IAD,296,,30319,"sum of fields, approximate",1628
 1959,Japan,FED,49,,4257,sum of fields,95623
 1959,Jordan,MED,3,,146,sum of fields,808
-1959,Kenya,AFR,197,,31385,"sum of fields, approximate",7423
+1959,Kenya,AFR,187,,31385,"sum of fields, approximate",7423
 1959,Kiribati,SPD,,,119,sum of fields,46
 1959,Laos,FED,1,,36,sum of fields,2074
 1959,Lebanon,MED,5,,446,sum of fields,1743
@@ -3254,7 +3231,7 @@
 1959,Papua New Guinea,SPD,155,,12488,sum of fields,1942
 1959,Paraguay,SAD,5,,513,sum of fields,1841
 1959,Peru,SAD,78,,18172,sum of fields,9884
-1959,Philippines,FED,645,,67423,sum of fields,26908
+1959,Philippines,FED,837,,67423,sum of fields,26908
 1959,Pitcairn Islands,SPD,,,99,sum of fields,
 1959,Poland,TED,64,,3387,sum of fields,29133
 1959,Portugal,EUD,23,,2051,sum of fields,8840
@@ -3264,8 +3241,8 @@
 1959,Seychelles,EUD,1,,78,sum of fields,42
 1959,Sierra Leone,TED,15,,1017,sum of fields,2235
 1959,Solomon Islands,SPD,49,,4128,sum of fields,136
-1959,South Korea,FED,91,,10509,sum of fields,25298
-1959,Spain,EUD,10,,1411,sum of fields,30141
+1959,South Korea,FED,85,,10509,sum of fields,25298
+1959,Spain,EUD,16,,1411,sum of fields,30141
 1959,Sri Lanka,SUD,12,,595,sum of fields,9430
 1959,Sudan,MED,,,2,sum of fields,8106
 1959,Suriname,IAD,4,,333,sum of fields,255
@@ -3274,12 +3251,12 @@
 1959,Syria,MED,4,,158,sum of fields,4534
 1959,São Tomé and Príncipe,EUD,1,,256,sum of fields,67
 1959,Taiwan,FED,10,,1938,sum of fields,10644
-1959,Tanzania,AFR,1,,13103,"sum of fields, approximate",9629
+1959,Tanzania,AFR,61,,13103,"sum of fields, approximate",9629
 1959,Thailand,FED,6,,616,sum of fields,26088
 1959,Turkey,MED,3,,63,sum of fields,27526
 1959,Uganda,AFR,30,,4112,"sum of fields, approximate",7423
 1959,United Kingdom,TED,111,,8921,"sum of fields, approximate",52226
-1959,United States,NAD,2961,,310746,sum of fields,177146
+1959,United States,NAD,3000,,310746,sum of fields,177146
 1959,Uruguay,SAD,17,,2122,sum of fields,2497
 1959,Vanuatu,SPD,12,,1447,sum of fields,63
 1959,Venezuela,IAD,28,,2905,sum of fields,7869
@@ -3318,8 +3295,7 @@
 1960,Germany,CED,851,,41741,sum of fields,72812
 1960,Ghana,TED,51,,7695,sum of fields,6961
 1960,Greece,EUD,6,,215,sum of fields,8384
-1960,Greenland,TED,4,,8,sum of fields,32
-1960,Guadeloupe,IAD,41,,3269,sum of fields,279
+1960,Greenland,TED,1,,8,sum of fields,32
 1960,Guatemala,IAD,24,,2893,sum of fields,4064
 1960,Guyana,IAD,43,,4652,sum of fields,569
 1960,Haiti,IAD,43,,16229,sum of fields,3858
@@ -3341,7 +3317,7 @@
 1960,Lebanon,MED,5,,458,sum of fields,1794
 1960,Liberia,TED,12,,1567,sum of fields,1140
 1960,Libya,MED,1,,20,sum of fields,1493
-1960,Madagascar,EUD,50,,2674,sum of fields,5111
+1960,Madagascar,EUD,69,,2674,sum of fields,5111
 1960,Mauritius,EUD,13,,1144,sum of fields,680
 1960,Mexico,IAD,193,,25003,sum of fields,36725
 1960,Morocco,EUD,7,,238,sum of fields,11625
@@ -3354,16 +3330,16 @@
 1960,North Korea,FED,26,,866,sum of fields,11723
 1960,Norway,TED,69,,4954,sum of fields,3581
 1960,Pakistan,SUD,22,,1916,sum of fields,45709
-1960,Panama,IAD,60,,3793,sum of fields,1126
-1960,Papua New Guinea,SPD,164,,14659,sum of fields,1995
+1960,Panama,IAD,50,,3793,sum of fields,1126
+1960,Papua New Guinea,SPD,158,,14659,sum of fields,1995
 1960,Paraguay,SAD,5,,500,sum of fields,1884
 1960,Peru,SAD,84,,19293,sum of fields,10174
-1960,Philippines,FED,735,,72519,sum of fields,27892
+1960,Philippines,FED,874,,72519,sum of fields,27892
 1960,Pitcairn Islands,SPD,1,,98,sum of fields,
 1960,Poland,TED,64,,3622,sum of fields,29576
 1960,Portugal,EUD,26,,2153,sum of fields,8873
 1960,Puerto Rico,IAD,73,,5286,sum of fields,2364
-1960,Romania,EUD,848,,35629,sum of fields,18313
+1960,Romania,EUD,646,,35629,sum of fields,18313
 1960,Réunion,EUD,9,,433,sum of fields,360
 1960,Seychelles,EUD,1,,78,sum of fields,43
 1960,Sierra Leone,TED,15,,1153,sum of fields,2268
@@ -3383,11 +3359,11 @@
 1960,Turkey,MED,1,,65,sum of fields,28330
 1960,Uganda,AFR,30,,4520,"sum of fields, approximate",7641
 1960,United Kingdom,TED,111,,9277,"sum of fields, approximate",52539
-1960,United States,NAD,2941,,317064,sum of fields,180275
+1960,United States,NAD,3030,,317064,sum of fields,180275
 1960,Uruguay,SAD,17,,2119,sum of fields,2530
 1960,Vanuatu,SPD,12,,1560,sum of fields,64
 1960,Venezuela,IAD,29,,3194,sum of fields,8160
-1960,Vietnam,FED,2,,889,sum of fields,32532
+1960,Vietnam,FED,9,,889,sum of fields,32532
 1961,Angola,EUD,58,,15474,sum of fields,5302
 1961,Argentina,SAD,80,,12274,sum of fields,20726
 1961,Australia,SPD,275,,25857,"sum of fields, approximate",10500
@@ -3424,11 +3400,10 @@
 1961,France,EUD,69,,3821,"sum of fields, approximate",46894
 1961,French Guiana,IAD,1,,176,sum of fields,32
 1961,French Polynesia,SPD,6,,590,sum of fields,85
-1961,Germany,CED,876,,41492,sum of fields,73376
+1961,Germany,CED,846,,41492,sum of fields,73376
 1961,Ghana,TED,53,,8023,sum of fields,7163
 1961,Greece,EUD,7,,220,sum of fields,8447
 1961,Greenland,TED,1,,12,sum of fields,33
-1961,Guadeloupe,IAD,40,,3539,sum of fields,286
 1961,Guatemala,IAD,27,,3218,sum of fields,4186
 1961,Guyana,IAD,43,,4898,sum of fields,583
 1961,Haiti,IAD,45,,17635,sum of fields,3929
@@ -3442,9 +3417,9 @@
 1961,Israel,EUD,1,,41,sum of fields,1957
 1961,Italy,EUD,58,,2892,sum of fields,49815
 1961,Jamaica,IAD,298,,32646,"sum of fields, approximate",1673
-1961,Japan,FED,60,,4919,sum of fields,97218
-1961,Jordan,MED,3,,167,sum of fields,898
-1961,Kenya,AFR,205,,36386,"sum of fields, approximate",7988
+1961,Japan,FED,58,,4919,sum of fields,97218
+1961,Jordan,MED,3,,167,"sum of fields, approximate",898
+1961,Kenya,AFR,195,,36386,"sum of fields, approximate",7988
 1961,Kiribati,SPD,6,,202,sum of fields,48
 1961,Lebanon,MED,6,,504,sum of fields,1850
 1961,Liberia,TED,12,,1772,sum of fields,1168
@@ -3471,7 +3446,7 @@
 1961,Poland,TED,66,,3711,sum of fields,29980
 1961,Portugal,EUD,27,,2230,sum of fields,8888
 1961,Puerto Rico,IAD,74,,5733,sum of fields,2401
-1961,Romania,EUD,848,,35629,sum of fields,18423
+1961,Romania,EUD,646,,35629,sum of fields,18423
 1961,Réunion,EUD,9,,454,sum of fields,372
 1961,Senegal,EUD,1,,14,sum of fields,3436
 1961,Seychelles,EUD,1,,78,sum of fields,44
@@ -3506,7 +3481,7 @@
 1962,Belize,IAD,18,,934,sum of fields,96
 1962,Bermuda,NAD,3,,914,sum of fields,44
 1962,Bolivia,SAD,24,,9046,sum of fields,3857
-1962,Brazil,SAD,314,,72531,sum of fields,76865
+1962,Brazil,SAD,324,,72531,sum of fields,76865
 1962,Bulgaria,EUD,68,,3197,sum of fields,8008
 1962,Cabo Verde,EUD,4,,321,sum of fields,222
 1962,Cambodia,FED,1,,20,sum of fields,5698
@@ -3515,7 +3490,7 @@
 1962,Central African Republic,EUD,,,2,sum of fields,1768
 1962,Chile,SAD,64,,8671,sum of fields,8497
 1962,China,CHI,278,,21168,sum of fields,665074
-1962,Colombia,IAD,73,,14225,sum of fields,16599
+1962,Colombia,IAD,71,,14225,sum of fields,16599
 1962,Cook Islands,SPD,12,,303,sum of fields,18
 1962,Costa Rica,IAD,29,,1707,sum of fields,1429
 1962,Cuba,IAD,80,,5989,sum of fields,7541
@@ -3528,7 +3503,7 @@
 1962,Egypt,MED,15,,842,sum of fields,28337
 1962,El Salvador,IAD,25,,2134,sum of fields,2949
 1962,Fiji,SPD,36,,2469,sum of fields,431
-1962,Finland,TED,64,,5929,sum of fields,4492
+1962,Finland,TED,63,,5929,sum of fields,4492
 1962,France,EUD,73,,4129,"sum of fields, approximate",47353
 1962,French Guiana,IAD,1,,186,sum of fields,34
 1962,French Polynesia,SPD,6,,634,sum of fields,87
@@ -3536,7 +3511,6 @@
 1962,Ghana,TED,53,,8654,sum of fields,7337
 1962,Greece,EUD,8,,229,sum of fields,8473
 1962,Greenland,TED,1,,11,sum of fields,35
-1962,Guadeloupe,IAD,40,,3787,sum of fields,292
 1962,Guatemala,IAD,29,,3584,sum of fields,4312
 1962,Guyana,IAD,44,,5459,sum of fields,595
 1962,Haiti,IAD,46,,19141,sum of fields,4002
@@ -3551,8 +3525,8 @@
 1962,Italy,EUD,59,,2981,sum of fields,50171
 1962,Jamaica,IAD,299,,32902,"sum of fields, approximate",1697
 1962,Japan,FED,60,,5198,sum of fields,98076
-1962,Jordan,MED,3,,192,sum of fields,941
-1962,Kenya,AFR,225,,39575,"sum of fields, approximate",8299
+1962,Jordan,MED,3,,192,"sum of fields, approximate",941
+1962,Kenya,AFR,205,,39575,"sum of fields, approximate",8299
 1962,Kiribati,SPD,6,,212,sum of fields,50
 1962,Lebanon,MED,6,,503,sum of fields,1910
 1962,Liberia,TED,12,,1835,sum of fields,1197
@@ -3579,7 +3553,7 @@
 1962,Poland,TED,66,,3802,sum of fields,30338
 1962,Portugal,EUD,27,,2393,sum of fields,8896
 1962,Puerto Rico,IAD,76,,6159,sum of fields,2441
-1962,Romania,EUD,848,,35629,sum of fields,18512
+1962,Romania,EUD,646,,35629,sum of fields,18512
 1962,Réunion,EUD,9,,491,sum of fields,384
 1962,Senegal,EUD,1,,17,sum of fields,3535
 1962,Seychelles,EUD,1,,60,sum of fields,45
@@ -3599,12 +3573,12 @@
 1962,Turkey,MED,1,,62,sum of fields,29916
 1962,Uganda,AFR,32,,5071,"sum of fields, approximate",8092
 1962,United Kingdom,TED,115,,9882,"sum of fields, approximate",53273
-1962,United States,NAD,3092,,334891,sum of fields,186724
+1962,United States,NAD,3091,,334891,sum of fields,186724
 1962,Uruguay,SAD,17,,2218,sum of fields,2593
 1962,Vanuatu,SPD,12,,1884,sum of fields,68
 1962,Venezuela,IAD,34,,3827,sum of fields,8757
 1962,Vietnam,FED,10,,1083,sum of fields,34289
-1963,Angola,EUD,,,15594,sum of fields,5408
+1963,Angola,EUD,62,,15594,sum of fields,5408
 1963,Argentina,SAD,92,,13599,sum of fields,21422
 1963,Australia,SPD,293,,27487,"sum of fields, approximate",10913
 1963,Austria,EUD,40,,2658,sum of fields,7176
@@ -3645,7 +3619,6 @@
 1963,Ghana,TED,55,,9464,sum of fields,7515
 1963,Greece,EUD,8,,237,sum of fields,8488
 1963,Greenland,TED,1,,6,sum of fields,36
-1963,Guadeloupe,IAD,45,,4110,sum of fields,297
 1963,Guatemala,IAD,30,,3958,sum of fields,4440
 1963,Guyana,IAD,50,,6057,sum of fields,609
 1963,Haiti,IAD,50,,20288,sum of fields,4073
@@ -3660,9 +3633,8 @@
 1963,Italy,EUD,58,,3070,sum of fields,50571
 1963,Jamaica,IAD,300,,35928,"sum of fields, approximate",1721
 1963,Japan,FED,59,,5532,sum of fields,98958
-1963,Jordan,MED,3,,177,sum of fields,985
+1963,Jordan,MED,3,,177,"sum of fields, approximate",985
 1963,Kenya,AFR,226,,43354,"sum of fields, approximate",8628
-1963,Kiribati,SPD,2,,168,sum of fields,51
 1963,Lebanon,MED,6,,523,sum of fields,1970
 1963,Liberia,TED,12,,2024,sum of fields,1227
 1963,Libya,MED,1,,33,sum of fields,1690
@@ -3677,7 +3649,7 @@
 1963,New Caledonia,SPD,2,,69,sum of fields,88
 1963,New Zealand,SPD,57,,6324,sum of fields,2538
 1963,Nicaragua,IAD,19,,1503,sum of fields,1950
-1963,North Korea,FED,36,,866,sum of fields,12567
+1963,North Korea,FED,26,,866,sum of fields,12567
 1963,Norway,TED,69,,5126,sum of fields,3666
 1963,Pakistan,SUD,26,,2144,sum of fields,49448
 1963,Panama,IAD,55,,4867,sum of fields,1232
@@ -3689,7 +3661,7 @@
 1963,Poland,TED,68,,3880,sum of fields,30674
 1963,Portugal,EUD,30,,2478,sum of fields,8898
 1963,Puerto Rico,IAD,81,,6475,sum of fields,2481
-1963,Romania,EUD,811,,34069,sum of fields,18587
+1963,Romania,EUD,511,,34069,sum of fields,18587
 1963,Rwanda,AFR,307,,53893,sum of fields,3259
 1963,Réunion,EUD,9,,537,sum of fields,395
 1963,Senegal,EUD,2,,17,sum of fields,3636
@@ -3704,7 +3676,7 @@
 1963,Sweden,TED,56,,3210,sum of fields,7604
 1963,Switzerland,EUD,59,,3656,sum of fields,5694
 1963,Syria,MED,4,,172,sum of fields,5110
-1963,São Tomé and Príncipe,EUD,2,,295,sum of fields,70
+1963,São Tomé and Príncipe,EUD,1,,295,sum of fields,70
 1963,Taiwan,FED,18,,3658,sum of fields,12286
 1963,Tanzania,AFR,85,,15757,sum of fields,10800
 1963,Turkey,MED,1,,61,sum of fields,30727
@@ -3751,11 +3723,10 @@
 1964,France,EUD,76,,4639,"sum of fields, approximate",48319
 1964,French Guiana,IAD,2,,246,sum of fields,37
 1964,French Polynesia,SPD,8,,665,sum of fields,93
-1964,Germany,CED,748,,40218,sum of fields,75313
+1964,Germany,CED,828,,40218,sum of fields,75313
 1964,Ghana,TED,56,,10034,sum of fields,7696
 1964,Greece,EUD,8,,207,sum of fields,8504
 1964,Greenland,TED,1,,9,sum of fields,37
-1964,Guadeloupe,IAD,46,,4505,sum of fields,301
 1964,Guatemala,IAD,31,,4597,sum of fields,4571
 1964,Guyana,IAD,50,,6139,sum of fields,622
 1964,Haiti,IAD,52,,21767,sum of fields,4146
@@ -3770,9 +3741,8 @@
 1964,Italy,EUD,58,,3113,sum of fields,51020
 1964,Jamaica,IAD,318,,38481,"sum of fields, approximate",1746
 1964,Japan,FED,65,,5860,sum of fields,99890
-1964,Jordan,MED,3,,142,sum of fields,1036
+1964,Jordan,MED,3,,142,"sum of fields, approximate",1036
 1964,Kenya,AFR,241,,48204,"sum of fields, approximate",8974
-1964,Kiribati,SPD,2,,186,sum of fields,52
 1964,Lebanon,MED,6,,527,sum of fields,2031
 1964,Liberia,TED,12,,2024,sum of fields,1259
 1964,Libya,MED,1,,38,sum of fields,1754
@@ -3826,7 +3796,7 @@
 1965,Argentina,SAD,99,,15080,sum of fields,22113
 1965,Australia,SPD,309,,29123,"sum of fields, approximate",11357
 1965,Austria,EUD,42,,2615,sum of fields,7270
-1965,Bahamas,IAD,28,,1274,sum of fields,148
+1965,Bahamas,IAD,29,,1274,sum of fields,148
 1965,Bangladesh,SUD,19,,904,sum of fields,59903
 1965,Belgium,EUD,17,,1093,sum of fields,9400
 1965,Belize,IAD,18,,1225,sum of fields,105
@@ -3863,7 +3833,6 @@
 1965,Ghana,TED,56,,9854,sum of fields,7883
 1965,Greece,EUD,9,,224,sum of fields,8521
 1965,Greenland,TED,1,,9,sum of fields,39
-1965,Guadeloupe,IAD,50,,4777,sum of fields,305
 1965,Guatemala,IAD,31,,5285,sum of fields,4705
 1965,Guyana,IAD,51,,5972,sum of fields,635
 1965,Haiti,IAD,55,,23239,sum of fields,4224
@@ -3871,15 +3840,15 @@
 1965,Hong Kong,FED,12,,3163,"sum of fields, approximate",3855
 1965,Hungary,EUD,153,,5800,sum of fields,10141
 1965,Iceland,TED,8,,454,sum of fields,192
+1965,India,SUD,312,,25111,"sum of fields, approximate",490140
 1965,Indonesia,FED,400,,27610,sum of fields,101365
 1965,Iran,MED,7,,268,sum of fields,25037
 1965,Israel,EUD,3,,52,sum of fields,2331
 1965,Italy,EUD,59,,3138,sum of fields,51481
 1965,Jamaica,IAD,315,,40843,sum of fields,1769
 1965,Japan,FED,68,,6105,sum of fields,100916
-1965,Jordan,MED,3,,151,sum of fields,1099
+1965,Jordan,MED,3,,151,"sum of fields, approximate",1099
 1965,Kenya,AFR,259,,50593,"sum of fields, approximate",9338
-1965,Kiribati,SPD,2,,225,sum of fields,53
 1965,Lebanon,MED,6,,528,sum of fields,2089
 1965,Liberia,TED,12,,2117,sum of fields,1291
 1965,Libya,MED,1,,48,sum of fields,1804
@@ -3916,7 +3885,7 @@
 1965,Sri Lanka,SUD,13,,775,sum of fields,10917
 1965,Sudan,MED,,,3,sum of fields,9858
 1965,Suriname,IAD,7,,458,sum of fields,320
-1965,Sweden,TED,58,,3224,sum of fields,7733
+1965,Sweden,TED,54,,3224,sum of fields,7733
 1965,Switzerland,EUD,60,,3732,sum of fields,5856
 1965,Syria,MED,4,,179,sum of fields,5435
 1965,São Tomé and Príncipe,EUD,1,,337,sum of fields,72
@@ -3972,6 +3941,7 @@
 1966,Ghana,TED,61,,10345,sum of fields,8075
 1966,Greece,EUD,10,,242,sum of fields,8580
 1966,Greenland,TED,1,,10,sum of fields,40
+1966,Guadeloupe,IAD,23,,2315,sum of fields,309
 1966,Guatemala,IAD,32,,5764,sum of fields,4841
 1966,Guyana,IAD,51,,5836,sum of fields,649
 1966,Haiti,IAD,55,,24950,sum of fields,4303
@@ -3986,9 +3956,8 @@
 1966,Italy,EUD,62,,3222,sum of fields,51919
 1966,Jamaica,IAD,317,,43526,sum of fields,1791
 1966,Japan,FED,70,,6440,sum of fields,101888
-1966,Jordan,MED,3,,154,sum of fields,1178
+1966,Jordan,MED,3,,154,"sum of fields, approximate",1178
 1966,Kenya,AFR,270,,54604,"sum of fields, approximate",9718
-1966,Kiribati,SPD,2,,225,sum of fields,54
 1966,Lebanon,MED,6,,555,sum of fields,2148
 1966,Liberia,TED,12,,2375,sum of fields,1324
 1966,Libya,MED,1,,50,sum of fields,1849
@@ -4098,7 +4067,6 @@
 1967,Japan,FED,70,,6699,sum of fields,102966
 1967,Jordan,MED,3,,156,sum of fields,1271
 1967,Kenya,AFR,293,,58314,"sum of fields, approximate",10111
-1967,Kiribati,SPD,4,,321,sum of fields,55
 1967,Lebanon,MED,6,,572,sum of fields,2207
 1967,Liberia,TED,14,,2572,sum of fields,1358
 1967,Madagascar,EUD,82,,4464,sum of fields,6136
@@ -4207,7 +4175,6 @@
 1968,Japan,FED,72,,6979,sum of fields,104237
 1968,Jordan,MED,3,,177,sum of fields,1372
 1968,Kenya,AFR,300,,62126,"sum of fields, approximate",10519
-1968,Kiribati,SPD,3,,395,sum of fields,56
 1968,Lebanon,MED,6,,607,sum of fields,2266
 1968,Liberia,TED,19,,2682,sum of fields,1394
 1968,Madagascar,EUD,84,,5014,sum of fields,6307
@@ -4255,7 +4222,7 @@
 1968,Turks and Caicos Islands,IAD,3,,52,sum of fields,6
 1968,Uganda,AFR,65,,7226,"sum of fields, approximate",9709
 1968,United Kingdom,TED,130,,11666,"sum of fields, approximate",55241
-1968,United States,NAD,3199,,395203,sum of fields,203011
+1968,United States,NAD,3198,,395203,sum of fields,203011
 1968,Uruguay,SAD,20,,2993,sum of fields,2755
 1968,Vanuatu,SPD,16,,2815,sum of fields,81
 1968,Venezuela,IAD,44,,6632,sum of fields,10698
@@ -4318,7 +4285,6 @@
 1969,Japan,FED,75,,7263,sum of fields,105475
 1969,Jordan,MED,3,,176,sum of fields,1473
 1969,Kenya,GC,324,,66675,"sum of fields, approximate",10940
-1969,Kiribati,SPD,5,,518,sum of fields,56
 1969,Lebanon,MED,6,,601,sum of fields,2328
 1969,Liberia,TED,19,,2983,sum of fields,1430
 1969,Madagascar,EUD,88,,5527,sum of fields,6485
@@ -4426,7 +4392,6 @@
 1970,Japan,FED,75,,7483,sum of fields,106712
 1970,Jordan,AMD,3,,179,"sum of fields, approximate",1565
 1970,Kenya,AMD,344,,73982,"sum of fields, approximate",11369
-1970,Kiribati,SPD,5,,540,sum of fields,58
 1970,Lebanon,AMD,8,,653,"sum of fields, approximate",2386
 1970,Liberia,TED,20,,3040,sum of fields,1467
 1970,Madagascar,EUD,88,,5812,sum of fields,6672
@@ -4534,7 +4499,6 @@
 1971,Jamaica,IAD,363,,59834,sum of fields,1904
 1971,Japan,FED,76,,7695,sum of fields,107952
 1971,Kenya,AMD,376,,73032,"sum of fields, approximate",11789
-1971,Kiribati,SPD,5,,572,sum of fields,59
 1971,Liberia,TED,20,,3494,sum of fields,1504
 1971,Madagascar,EUD,88,,5781,sum of fields,6869
 1971,Malawi,AFR,170,,30748,sum of fields,4751
@@ -4595,7 +4559,6 @@
 1972,Belize,IAD,20,,2115,sum of fields,125
 1972,Bermuda,NAD,6,,1246,sum of fields,53
 1972,Bolivia,SAD,52,,23101,sum of fields,4801
-1972,Bosnia and Herzegovina,EUD,21,,683,sum of fields,3848
 1972,Brazil,SAD,638,,184663,sum of fields,100147
 1972,Bulgaria,EUD,70,,2803,sum of fields,8580
 1972,Burundi,AFR,54,,8792,sum of fields,3617
@@ -4693,7 +4656,6 @@
 1973,Belize,IAD,20,,2245,sum of fields,126
 1973,Bermuda,NAD,6,,1256,sum of fields,53
 1973,Bolivia,SAD,54,,24200,sum of fields,4910
-1973,Bosnia and Herzegovina,EUD,21,,681,sum of fields,3887
 1973,Botswana,AFR,22,,2527,sum of fields,652
 1973,Brazil,SAD,653,,194124,sum of fields,102601
 1973,Bulgaria,EUD,70,,2803,sum of fields,8625
@@ -4742,7 +4704,6 @@
 1973,Jamaica,IAD,369,,69228,sum of fields,1961
 1973,Japan,FED,81,,7771,sum of fields,110615
 1973,Kenya,AMD,429,,85189,sum of fields,12635
-1973,Kiribati,SPD,5,,624,sum of fields,61
 1973,Lesotho,AFR,13,,1187,sum of fields,1133
 1973,Liberia,TED,20,,1535,sum of fields,1584
 1973,Madagascar,EUD,126,,6618,sum of fields,7288
@@ -4806,7 +4767,6 @@
 1974,Belize,IAD,20,,2642,sum of fields,128
 1974,Bermuda,NAD,6,,1327,sum of fields,53
 1974,Bolivia,SAD,54,,17846,sum of fields,5022
-1974,Bosnia and Herzegovina,EUD,20,,670,sum of fields,3926
 1974,Botswana,AFR,18,,2733,sum of fields,685
 1974,Brazil,SAD,677,,204076,sum of fields,105090
 1974,Bulgaria,EUD,70,,2923,sum of fields,8683
@@ -4856,7 +4816,6 @@
 1974,Jamaica,IAD,380,,73067,sum of fields,1991
 1974,Japan,FED,83,,8062,sum of fields,112010
 1974,Kenya,AMD,459,,90782,sum of fields,13070
-1974,Kiribati,SPD,5,,656,sum of fields,61
 1974,Lesotho,AFR,13,,1263,sum of fields,1172
 1974,Liberia,TED,28,,1646,sum of fields,1626
 1974,Madagascar,EUD,126,,6923,sum of fields,7510
@@ -4893,7 +4852,7 @@
 1974,Sierra Leone,TED,19,,2979,"sum of fields, approximate",2920
 1974,Slovakia,EUD,26,,1561,sum of fields,4691
 1974,Solomon Islands,SPD,99,,9290,sum of fields,195
-1974,South Korea,FED,249,,28182,sum of fields,35288
+1974,South Korea,FED,239,,28182,sum of fields,35288
 1974,Spain,EUD,33,,3605,sum of fields,35362
 1974,Sri Lanka,SUD,20,,1080,sum of fields,13306
 1974,Suriname,IAD,9,,925,sum of fields,394
@@ -4901,11 +4860,11 @@
 1974,Switzerland,EUD,57,,4021,sum of fields,6341
 1974,São Tomé and Príncipe,EUD,2,,338,sum of fields,85
 1974,Taiwan,FED,25,,4584,sum of fields,16082
-1974,Tanzania,AMD,216,,33053,sum of fields,15562
+1974,Tanzania,AMD,206,,33053,sum of fields,15562
 1974,Turks and Caicos Islands,IAD,3,,42,sum of fields,6
 1974,Uganda,AMD,84,,11177,sum of fields,11425
 1974,United Kingdom,TED,144,,12497,"sum of fields, approximate",56225
-1974,United States,NAD,3329,,478533,sum of fields,217076
+1974,United States,NAD,3328,,478533,sum of fields,217076
 1974,Uruguay,SAD,22,,4106,sum of fields,2854
 1974,Vanuatu,SPD,28,,3175,sum of fields,97
 1974,Venezuela,IAD,60,,11840,sum of fields,12835
@@ -4921,7 +4880,6 @@
 1975,Belize,IAD,20,,3182,sum of fields,130
 1975,Bermuda,NAD,6,,1478,sum of fields,53
 1975,Bolivia,SAD,55,,22086,sum of fields,5138
-1975,Bosnia and Herzegovina,EUD,21,,663,sum of fields,3966
 1975,Botswana,AFR,21,,2951,sum of fields,720
 1975,Brazil,SAD,697,,215477,sum of fields,107620
 1975,Bulgaria,EUD,70,,2923,sum of fields,8723
@@ -4971,7 +4929,6 @@
 1975,Jamaica,IAD,382,,77848,sum of fields,2019
 1975,Japan,FED,81,,8345,sum of fields,113321
 1975,Kenya,AMD,483,,96907,sum of fields,13512
-1975,Kiribati,SPD,5,,653,sum of fields,61
 1975,Lesotho,AFR,13,,1283,sum of fields,1214
 1975,Liberia,TED,28,,1822,sum of fields,1671
 1975,Madagascar,EUD,120,,7133,sum of fields,7739
@@ -5036,7 +4993,6 @@
 1976,Belize,IAD,20,,3514,sum of fields,133
 1976,Bermuda,NAD,6,,1456,sum of fields,53
 1976,Bolivia,SAD,58,,23689,sum of fields,5256
-1976,Bosnia and Herzegovina,EUD,21,,675,sum of fields,4005
 1976,Botswana,AFR,21,,3149,sum of fields,759
 1976,Brazil,SAD,721,,226391,sum of fields,110213
 1976,Bulgaria,EUD,62,,2856,sum of fields,8759
@@ -5083,7 +5039,6 @@
 1976,Italy,EUD,67,,4360,sum of fields,55459
 1976,Jamaica,IAD,397,,82944,sum of fields,2046
 1976,Japan,FED,86,,8651,sum of fields,114503
-1976,Kiribati,SPD,5,,517,sum of fields,61
 1976,Lesotho,AFR,14,,1306,sum of fields,1253
 1976,Liberia,TED,28,,1864,sum of fields,1717
 1976,Madagascar,EUD,123,,7456,sum of fields,7977
@@ -5146,7 +5101,6 @@
 1977,Belize,IAD,23,,3873,sum of fields,136
 1977,Bermuda,NAD,7,,1422,sum of fields,53
 1977,Bolivia,SAD,55,,24401,sum of fields,5379
-1977,Bosnia and Herzegovina,EUD,21,,679,sum of fields,4042
 1977,Botswana,AFR,21,,3222,sum of fields,800
 1977,Brazil,SAD,741,,244014,sum of fields,112875
 1977,Bulgaria,EUD,62,,2982,sum of fields,8805
@@ -5198,7 +5152,6 @@
 1977,Jamaica,IAD,408,,88806,sum of fields,2071
 1977,Japan,FED,85,,8996,sum of fields,115574
 1977,Kenya,AMD,572,,113728,sum of fields,14429
-1977,Kiribati,SPD,5,,463,sum of fields,60
 1977,Lesotho,AFR,14,,1364,sum of fields,1290
 1977,Liberia,TED,28,,1889,sum of fields,1766
 1977,Madagascar,EUD,126,,7923,sum of fields,8222
@@ -5263,7 +5216,6 @@
 1978,Belize,IAD,23,,4162,sum of fields,139
 1978,Bermuda,NAD,7,,1524,sum of fields,53
 1978,Bolivia,SAD,59,,24813,sum of fields,5504
-1978,Bosnia and Herzegovina,EUD,22,,670,sum of fields,4078
 1978,Botswana,AFR,21,,3511,sum of fields,849
 1978,Brazil,SAD,772,,263533,sum of fields,115601
 1978,Bulgaria,EUD,62,,2991,sum of fields,8814
@@ -5315,7 +5267,6 @@
 1978,Jamaica,IAD,408,,94139,sum of fields,2095
 1978,Japan,FED,90,,9372,sum of fields,116577
 1978,Kenya,AMD,608,,123442,sum of fields,14934
-1978,Kiribati,SPD,7,,527,sum of fields,60
 1978,Lesotho,AFR,14,,1212,sum of fields,1327
 1978,Liberia,TED,28,,2314,sum of fields,1818
 1978,Madagascar,EUD,126,,8606,sum of fields,8476
@@ -5380,7 +5331,6 @@
 1979,Belize,IAD,43,,4717,sum of fields,142
 1979,Bermuda,NAD,7,,1739,sum of fields,54
 1979,Bolivia,SAD,62,,28041,sum of fields,5631
-1979,Bosnia and Herzegovina,EUD,22,,669,sum of fields,4113
 1979,Botswana,AFR,24,,3926,sum of fields,902
 1979,Brazil,SAD,835,,280674,sum of fields,118381
 1979,Bulgaria,EUD,62,,3165,sum of fields,8825
@@ -5432,7 +5382,6 @@
 1979,Jamaica,IAD,418,,101499,sum of fields,2119
 1979,Japan,FED,92,,9700,sum of fields,117522
 1979,Kenya,AMD,626,,129290,sum of fields,15461
-1979,Kiribati,SPD,7,,573,sum of fields,60
 1979,Lesotho,AFR,14,,1263,sum of fields,1366
 1979,Liberia,TED,28,,2562,sum of fields,1873
 1979,Madagascar,EUD,175,,9493,sum of fields,8738
@@ -5495,7 +5444,6 @@
 1980,Belize,IAD,43,,5114,sum of fields,145
 1980,Bermuda,NAD,7,,1893,sum of fields,54
 1980,Bolivia,SAD,63,,32102,sum of fields,5759
-1980,Bosnia and Herzegovina,EUD,22,,676,sum of fields,4148
 1980,Botswana,AFR,25,,4337,sum of fields,937
 1980,Brazil,SAD,851,,298433,sum of fields,121207
 1980,Bulgaria,EUD,60,,3211,sum of fields,8860
@@ -5547,7 +5495,6 @@
 1980,Jamaica,IAD,434,,105288,sum of fields,2146
 1980,Japan,FED,92,,9973,sum of fields,118359
 1980,Kenya,AMD,659,,135736,sum of fields,16018
-1980,Kiribati,SPD,7,,573,sum of fields,61
 1980,Lesotho,AFR,14,,1314,sum of fields,1407
 1980,Liberia,TED,32,,3396,sum of fields,1929
 1980,Madagascar,EUD,176,,10335,sum of fields,9006
@@ -5611,7 +5558,6 @@
 1981,Belize,IAD,23,,5323,sum of fields,149
 1981,Bermuda,NAD,7,,1896,sum of fields,54
 1981,Bolivia,SAD,64,,35771,sum of fields,5888
-1981,Bosnia and Herzegovina,EUD,22,,667,sum of fields,4184
 1981,Botswana,AFR,25,,4653,sum of fields,970
 1981,Brazil,SAD,910,,316764,sum of fields,124063
 1981,Bulgaria,EUD,60,,3227,sum of fields,8888
@@ -5652,7 +5598,6 @@
 1981,Jamaica,IAD,435,,109319,sum of fields,2174
 1981,Japan,FED,95,,10257,sum of fields,118994
 1981,Kenya,AMD,695,,143112,sum of fields,16602
-1981,Kiribati,SPD,7,,668,sum of fields,62
 1981,Lesotho,AFR,14,,1379,sum of fields,1448
 1981,Malawi,AFR,223,,46789,sum of fields,6516
 1981,Martinique,IAD,50,,9331,sum of fields,333
@@ -5707,7 +5652,6 @@
 1982,Belize,IAD,24,,5715,sum of fields,153
 1982,Bermuda,NAD,7,,1980,sum of fields,54
 1982,Bolivia,SAD,70,,40170,sum of fields,6018
-1982,Bosnia and Herzegovina,EUD,22,,678,sum of fields,4221
 1982,Botswana,AFR,25,,5131,sum of fields,1009
 1982,Brazil,SAD,992,,336203,sum of fields,126923
 1982,Bulgaria,EUD,60,,3227,sum of fields,8913
@@ -5754,7 +5698,6 @@
 1982,Jamaica,IAD,435,,112339,sum of fields,2204
 1982,Japan,FED,97,,10514,sum of fields,119486
 1982,Kenya,ECD,778,,159447,sum of fields,17206
-1982,Kiribati,SPD,7,,694,sum of fields,63
 1982,Lesotho,AFR,16,,1506,sum of fields,1491
 1982,Liberia,AIO,32,,3925,sum of fields,2045
 1982,Madagascar,AIO,120,,12259,sum of fields,9558
@@ -5814,7 +5757,6 @@
 1983,Belize,IAD,24,,5201,sum of fields,156
 1983,Bermuda,NAD,7,,1982,sum of fields,55
 1983,Bolivia,SAD,73,,44362,sum of fields,6149
-1983,Bosnia and Herzegovina,EUD,22,,657,sum of fields,4259
 1983,Brazil,SAD,1056,,358023,sum of fields,129790
 1983,Bulgaria,EUD,59,,3263,sum of fields,8933
 1983,Burkina Faso,AIO,1,,83,sum of fields,7551
@@ -5867,7 +5809,7 @@
 1983,Italy,EUD,79,,4859,sum of fields,56766
 1983,Jamaica,IAD,440,,102263,sum of fields,2235
 1983,Japan,FED,99,,10885,sum of fields,119949
-1983,Kenya,ECD,851,,171956,sum of fields,17846
+1983,Kenya,ECD,831,,171956,sum of fields,17846
 1983,Lesotho,AFR,16,,1669,sum of fields,1534
 1983,Liberia,AIO,34,,6585,sum of fields,2107
 1983,Madagascar,AIO,111,,13712,sum of fields,9843
@@ -5934,7 +5876,6 @@
 1984,Belize,IAD,24,,5651,sum of fields,160
 1984,Bermuda,NAD,8,,2190,sum of fields,55
 1984,Bolivia,SAD,72,,49013,sum of fields,6282
-1984,Bosnia and Herzegovina,EUD,22,,647,sum of fields,4296
 1984,Botswana,ECD,23,,6439,sum of fields,1084
 1984,Brazil,SAD,1127,,383416,sum of fields,132659
 1984,Bulgaria,EUD,59,,3241,sum of fields,8953
@@ -5957,6 +5898,7 @@
 1984,Côte d'Ivoire,AIO,15,,1803,sum of fields,9651
 1984,DR Congo,AIO,617,,125575,sum of fields,30245
 1984,Dominican Republic,IAD,170,,47089,sum of fields,6289
+1984,Ecuador,SAD,30,,9150,sum of fields,9075
 1984,Egypt,GC,14,,1192,"sum of fields, approximate",49247
 1984,El Salvador,IAD,112,,28895,sum of fields,4798
 1984,Estonia,ESD,13,,1184,sum of fields,1516
@@ -6062,7 +6004,6 @@
 1985,Belize,IAD,25,,6191,sum of fields,164
 1985,Bermuda,NAD,8,,2224,sum of fields,56
 1985,Bolivia,SAD,83,,52307,sum of fields,6416
-1985,Bosnia and Herzegovina,EUD,22,,674,sum of fields,4330
 1985,Botswana,ECD,24,,7163,sum of fields,1122
 1985,Brazil,SAD,1235,,402480,sum of fields,135516
 1985,Bulgaria,EUD,59,,3241,sum of fields,8959
@@ -6176,7 +6117,7 @@
 1985,Uganda,ECD,176,,33883,sum of fields,15024
 1985,Ukraine,ESD,169,,13643,sum of fields,51109
 1985,United Kingdom,TED,186,,16065,"sum of fields, approximate",56606
-1985,United States,NAD,4028,,651671,sum of fields,241690
+1985,United States,NAD,4010,,651671,sum of fields,241690
 1985,Uruguay,SAD,35,,5750,sum of fields,3017
 1985,Vanuatu,SPD,36,,5741,sum of fields,130
 1985,Venezuela,IAD,132,,32071,sum of fields,17461
@@ -6193,7 +6134,6 @@
 1986,Belize,IAD,27,,6783,sum of fields,168
 1986,Bermuda,NAD,8,,2324,sum of fields,56
 1986,Bolivia,SAD,92,,57152,sum of fields,6552
-1986,Bosnia and Herzegovina,TED,22,,675,sum of fields,4362
 1986,Botswana,ECD,24,,7300,sum of fields,1161
 1986,Brazil,SAD,1345,,426297,sum of fields,138336
 1986,Bulgaria,EUD,59,,3259,sum of fields,8963
@@ -6206,7 +6146,7 @@
 1986,Central African Republic,AIO,44,,1361,sum of fields,2634
 1986,Chad,AIO,13,,387,sum of fields,5251
 1986,Chile,SAD,237,,54519,sum of fields,12589
-1986,China,CHI,270,,21168,sum of fields,1077234
+1986,China,CHI,278,,75000,sum of fields,1077234
 1986,Colombia,IAD,310,,82925,sum of fields,29879
 1986,Cook Islands,SPD,14,,727,sum of fields,17
 1986,Costa Rica,IAD,52,,10174,sum of fields,2817
@@ -6311,7 +6251,7 @@
 1986,Vanuatu,SPD,39,,5831,sum of fields,134
 1986,Venezuela,IAD,134,,34942,sum of fields,17924
 1986,Vietnam,FED,22,,3873,sum of fields,60347
-1986,Zambia,ECD,780,,73569,sum of fields,6986
+1986,Zambia,ECD,470,,73569,sum of fields,6986
 1986,Zimbabwe,ECD,326,,85857,sum of fields,8983
 1987,Angola,EUD,377,,95099,sum of fields,10498
 1987,Argentina,SAD,253,,50735,sum of fields,31292
@@ -6323,7 +6263,6 @@
 1987,Belize,IAD,27,,7529,sum of fields,171
 1987,Bermuda,NAD,8,,2418,sum of fields,56
 1987,Bolivia,SAD,93,,62852,sum of fields,6692
-1987,Bosnia and Herzegovina,TED,22,,663,sum of fields,4390
 1987,Botswana,ECD,27,,9686,sum of fields,1199
 1987,Brazil,SAD,1499,,456420,sum of fields,141105
 1987,Bulgaria,EUD,59,,3259,sum of fields,8976
@@ -6336,7 +6275,7 @@
 1987,Central African Republic,AIO,36,,1657,sum of fields,2669
 1987,Chad,AIO,13,,393,sum of fields,5438
 1987,Chile,SAD,256,,58881,sum of fields,12790
-1987,China,CHI,278,,21168,sum of fields,1096217
+1987,China,CHI,278,,82000,sum of fields,1096217
 1987,Colombia,IAD,324,,88972,sum of fields,30499
 1987,Cook Islands,SPD,14,,707,sum of fields,17
 1987,Costa Rica,IAD,53,,10623,sum of fields,2893
@@ -6455,7 +6394,6 @@
 1988,Belize,IAD,30,,8343,sum of fields,175
 1988,Bermuda,NAD,8,,2496,sum of fields,57
 1988,Bolivia,SAD,119,,68361,sum of fields,6836
-1988,Bosnia and Herzegovina,TED,21,,673,sum of fields,4414
 1988,Botswana,ECD,27,,10070,sum of fields,1235
 1988,Brazil,SAD,1634,,483065,sum of fields,143826
 1988,Bulgaria,EUD,58,,3327,sum of fields,8986
@@ -6467,7 +6405,7 @@
 1988,Central African Republic,AIO,40,,1807,sum of fields,2714
 1988,Chad,AIO,13,,412,sum of fields,5626
 1988,Chile,SAD,289,,61468,sum of fields,12999
-1988,China,CHI,278,,21168,sum of fields,1115244
+1988,China,CHI,278,,88200,sum of fields,1115244
 1988,Colombia,IAD,348,,94571,sum of fields,31131
 1988,Cook Islands,SPD,14,,748,sum of fields,17
 1988,Costa Rica,IAD,58,,11572,sum of fields,2968
@@ -6587,7 +6525,6 @@
 1989,Benin,AIO,1,,426,sum of fields,5122
 1989,Bermuda,NAD,8,,2563,sum of fields,57
 1989,Bolivia,SAD,140,,72711,sum of fields,6982
-1989,Bosnia and Herzegovina,TED,21,,694,sum of fields,4434
 1989,Botswana,ECD,27,,10649,sum of fields,1270
 1989,Brazil,SAD,1749,,511264,sum of fields,146503
 1989,Bulgaria,EUD,56,,3451,sum of fields,8936
@@ -6600,7 +6537,7 @@
 1989,Central African Republic,AIO,41,,2019,sum of fields,2784
 1989,Chad,AIO,26,,454,sum of fields,5820
 1989,Chile,SAD,298,,65281,sum of fields,13215
-1989,China,CHI,278,,21168,sum of fields,1133991
+1989,China,CHI,278,,98200,sum of fields,1133991
 1989,Colombia,IAD,371,,100859,sum of fields,31776
 1989,Cook Islands,SPD,14,,811,sum of fields,17
 1989,Costa Rica,IAD,61,,12851,sum of fields,3044
@@ -6636,6 +6573,7 @@
 1989,Hong Kong,FED,15,,3444,"sum of fields, approximate",5541
 1989,Hungary,TED,113,,3958,sum of fields,10403
 1989,Iceland,TED,7,,546,sum of fields,253
+1989,India,SUD,838,,163307,"sum of fields, approximate",846040
 1989,Indonesia,FED,890,,119493,"sum of fields, approximate",180202
 1989,Israel,TED,4,,74,sum of fields,4382
 1989,Italy,EUD,88,,5042,"sum of fields, approximate",56977
@@ -6722,7 +6660,6 @@
 1990,Benin,AIO,1,,449,sum of fields,5281
 1990,Bermuda,NAD,8,,2655,sum of fields,58
 1990,Bolivia,SAD,146,,78363,sum of fields,7130
-1990,Bosnia and Herzegovina,TED,21,,664,sum of fields,4449
 1990,Botswana,ECD,27,,11091,sum of fields,1306
 1990,Brazil,SAD,1883,,541186,sum of fields,149143
 1990,Bulgaria,EUD,60,,3565,sum of fields,8822
@@ -6735,7 +6672,7 @@
 1990,Central African Republic,AIO,41,,2202,sum of fields,2872
 1990,Chad,AIO,28,,534,sum of fields,5983
 1990,Chile,SAD,320,,67890,sum of fields,13437
-1990,China,CHI,0,,75000,sum of fields,1153583
+1990,China,CHI,,,108431,sum of fields,1153583
 1990,Colombia,IAD,396,,105974,sum of fields,32440
 1990,Cook Islands,SPD,14,,859,sum of fields,17
 1990,Costa Rica,IAD,63,,13791,sum of fields,3122
@@ -6780,7 +6717,7 @@
 1990,Kenya,ECD,1218,,313314,sum of fields,22893
 1990,Kiribati,SPD,5,,1008,"sum of fields, approximate",75
 1990,Kyrgyzstan,ESD,7,,665,sum of fields,4460
-1990,Lesotho,GC,20,,2319,sum of fields,1810
+1990,Lesotho,GC,20,,2306,sum of fields,1810
 1990,Liberia,AIO,34,,11492,sum of fields,2224
 1990,Madagascar,AIO,134,,30300,sum of fields,12056
 1990,Malawi,ECD,722,,106681,sum of fields,9546
@@ -6859,7 +6796,6 @@
 1991,Benin,AIO,1,,480,sum of fields,5447
 1991,Bermuda,NAD,8,,2737,sum of fields,58
 1991,Bolivia,SAD,173,,82088,sum of fields,7280
-1991,Bosnia and Herzegovina,TED,21,,713,sum of fields,4458
 1991,Botswana,ECD,27,,11547,sum of fields,1342
 1991,Brazil,SAD,2098,,580474,sum of fields,151724
 1991,Bulgaria,EUD,62,,4077,sum of fields,8696
@@ -6910,7 +6846,7 @@
 1991,Hong Kong,FED,15,,3663,"sum of fields, approximate",5628
 1991,Hungary,TED,115,,4286,sum of fields,10378
 1991,Iceland,TED,7,,560,sum of fields,258
-1991,India,SUD,875,,179585,sum of fields,883928
+1991,India,SUD,872,,179585,sum of fields,883928
 1991,Indonesia,FED,922,,130706,"sum of fields, approximate",186778
 1991,Israel,TED,5,,107,sum of fields,4780
 1991,Italy,EUD,89,,5223,"sum of fields, approximate",57075
@@ -7070,7 +7006,7 @@
 1992,Mali,AIO,2,,162,sum of fields,9554
 1992,Martinique,IAD,54,,12625,sum of fields,384
 1992,Mauritius,AIO,25,,2915,sum of fields,1118
-1992,Mexico,IAD,1190,,377347,sum of fields,86045
+1992,Mexico,IAD,1180,,377347,sum of fields,86045
 1992,Moldova,ESD,75,,6308,sum of fields,4456
 1992,Mozambique,EUD,478,,83339,sum of fields,13613
 1992,Myanmar,FED,149,,15129,sum of fields,40950
