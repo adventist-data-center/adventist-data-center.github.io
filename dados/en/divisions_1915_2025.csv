@@ -258,7 +258,7 @@
 1941,SPD,Australasian Division,South Pacific,Asia and Pacific,441,,21351,,1371,,,,451142,10298,,,no
 1941,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,155,,7414,,703,,,,43384,477039,,,no
 1941,TED,Northern European Division,Trans-European,Europe,654,,34845,,1761,,,,353812,135924,,,no
-1942,AFR,Southern African Division,African / Trans-Africa,Africa,342,,45156,,6862,,,,221980,62099,,,no
+1942,AFR,Southern African Division,African / Trans-Africa,Africa,342,,45156,,,,,,221980,62099,,,no
 1942,CED,Central European Division,Central European,Europe,1141,,42387,,1296,,,,656019,130322,,,no
 1942,CHI,China Division,China,Asia and Pacific,298,,19571,,276,,,,42394,519317,,,no
 1942,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,160398,,,no
@@ -267,10 +267,10 @@
 1942,GC,Attached to the General Conference,Attached to the General Conference,Other,75,,2654,,11,,,,22627,77932,,,no
 1942,IAD,Inter-American Division,Inter-American,Latin America,726,,44226,,5598,,,,355526,56015,,,no
 1942,NAD,North American Division,North American,North America,2658,,197215,,13940,,,,9088348,144334,,,no
-1942,SAD,South American Division,South American,Latin America,264,,36040,,3578,,,,201789,79608,,,no
-1942,SPD,Australasian Division,South Pacific,Asia and Pacific,446,,21645,,883,,,,540185,10484,,,no
-1942,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,159,,7547,,515,,,,46900,477495,,,no
-1942,TED,Northern European Division,Trans-European,Europe,656,,35315,,1867,,,,382362,137384,,,no
+1942,SAD,South American Division,South American,Latin America,264,,36040,,3588,,,,201789,79608,,,no
+1942,SPD,Australasian Division,South Pacific,Asia and Pacific,446,,21645,,,,,,540185,10484,,,no
+1942,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,159,,7547,,,,,,46900,477495,,,no
+1942,TED,Northern European Division,Trans-European,Europe,656,,35315,,,,,,382362,137384,,,no
 1943,AFR,Southern African Division,African / Trans-Africa,Africa,359,,44527,,6986,,,,262564,63183,,,no
 1943,CED,Central European Division,Central European,Europe,1141,,42387,,1296,,,,656019,129774,,,no
 1943,CHI,China Division,China,Asia and Pacific,278,,19721,,1483,,,,44314,522029,,,no

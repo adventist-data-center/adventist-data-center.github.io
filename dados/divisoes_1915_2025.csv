@@ -258,7 +258,7 @@
 1941;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;441;;21351;;1371;;;;451142;10298;;;não
 1941;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;155;;7414;;703;;;;43384;477039;;;não
 1941;TED;Divisão Norte-Europeia;Transeuropeia;Europa;654;;34845;;1761;;;;353812;135924;;;não
-1942;AFR;Divisão África Austral;Africana / Trans-África;África;342;;45156;;6862;;;;221980;62099;;;não
+1942;AFR;Divisão África Austral;Africana / Trans-África;África;342;;45156;;;;;;221980;62099;;;não
 1942;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;130322;;;não
 1942;CHI;Divisão da China;China;Ásia e Pacífico;298;;19571;;276;;;;42394;519317;;;não
 1942;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;160398;;;não
@@ -267,10 +267,10 @@
 1942;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;75;;2654;;11;;;;22627;77932;;;não
 1942;IAD;Divisão Interamericana;Interamericana;América Latina;726;;44226;;5598;;;;355526;56015;;;não
 1942;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2658;;197215;;13940;;;;9088348;144334;;;não
-1942;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;264;;36040;;3578;;;;201789;79608;;;não
-1942;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;446;;21645;;883;;;;540185;10484;;;não
-1942;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;159;;7547;;515;;;;46900;477495;;;não
-1942;TED;Divisão Norte-Europeia;Transeuropeia;Europa;656;;35315;;1867;;;;382362;137384;;;não
+1942;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;264;;36040;;3588;;;;201789;79608;;;não
+1942;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;446;;21645;;;;;;540185;10484;;;não
+1942;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;159;;7547;;;;;;46900;477495;;;não
+1942;TED;Divisão Norte-Europeia;Transeuropeia;Europa;656;;35315;;;;;;382362;137384;;;não
 1943;AFR;Divisão África Austral;Africana / Trans-África;África;359;;44527;;6986;;;;262564;63183;;;não
 1943;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;1141;;42387;;1296;;;;656019;129774;;;não
 1943;CHI;Divisão da China;China;Ásia e Pacífico;278;;19721;;1483;;;;44314;522029;;;não
