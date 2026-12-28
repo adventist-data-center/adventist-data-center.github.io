@@ -11389,7 +11389,7 @@
 1946,780,field,Ivory Coast Mission,West African Union Mission,Attached to the General Conference,,,,,,,,17,,,1
 1946,315,field,Gold Coast Mission,West African Union Mission,Attached to the General Conference,18,,,113,,,,,,,0
 1946,593,field,French Equatorial African Mission,West African Union Mission,Attached to the General Conference,7,,,120,,,,1267,,,1
-1946,682,field,East Nigerian Mission,West African Union Mission,Attached to the General Conference,22,,,422,,,,3031,,,1
+1946,682,field,East Nigerian Mission,West African Union Mission,Attached to the General Conference,22,,,372,,,,3031,,,1
 1946,752,union,West African Union Mission,West African Union Mission,Attached to the General Conference,72,,,862,,,,8022,,,1
 1946,595,field,U.S.S.R. (Estimated),,Soviet Union,753,,,,,,,16513,,,1
 1947,767,field,Papua-New Guinea Mission,,Australasian Division,79,,,544,,,,1624,,,1
@@ -11702,12 +11702,12 @@
 1947,548,union,Malayan Union Mission,Malayan Union Mission,Far Eastern Division,44,,,290,,,,1947,,,1
 1947,788,field,Chinese Church,Philippine Union Mission,Far Eastern Division,1,,,,,,,27,,,1
 1947,406,field,West Visayan Mission,Philippine Union Mission,Far Eastern Division,86,,,1278,,,,,,,0
-1947,551,field,Southern Luzon Mission,Philippine Union Mission,Far Eastern Division,45,,,192,,,,1432,,,1
+1947,551,field,Southern Luzon Mission,Philippine Union Mission,Far Eastern Division,45,,,102,,,,1432,,,1
 1947,628,field,South-Central Luzon Mission,Philippine Union Mission,Far Eastern Division,78,,,265,,,,,,,0
 1947,408,field,Northern Luzon Mission,Philippine Union Mission,Far Eastern Division,97,,,315,,,,3514,,,1
 1947,726,field,Mountain Province Mission,Philippine Union Mission,Far Eastern Division,2,,,24,,,,203,,,1
 1947,711,field,Mindanao Mission,Philippine Union Mission,Far Eastern Division,49,,,643,,,,,,,0
-1947,407,field,East Visayan Mission,Philippine Union Mission,Far Eastern Division,39,,,496,,,,,,,0
+1947,407,field,East Visayan Mission,Philippine Union Mission,Far Eastern Division,39,,,486,,,,,,,0
 1947,409,field,Central Luzon Mission,Philippine Union Mission,Far Eastern Division,75,,,468,,,,,,,0
 1947,344,union,Philippine Union Mission,Philippine Union Mission,Far Eastern Division,472,,,3581,,,,26209,,,1
 1947,482,union,Angola Union Mission,Angola Union Mission,Southern African Division,30,,,480,,,,2794,,,1
@@ -12124,10 +12124,10 @@
 1948,738,field,Kenya Mission,East African Union Mission,Southern African Division,69,,,1775,,,,10061,,,1
 1948,529,union,East African Union Mission,East African Union Mission,Southern African Division,106,,,2386,,,,15565,,,1
 1948,631,field,Cape Field,South African Union Conference,Southern African Division,26,,,93,,,,1221,,,1
-1948,336,field,South Bantu Mission,South African Union Conference,Southern African Division,51,,,367,,,,2460,,,1
+1948,336,field,South Bantu Mission,South African Union Conference,Southern African Division,12,,,228,,,,1515,,,1
 1948,113,field,Natal-Transvaal Conference,South African Union Conference,Southern African Division,35,,,203,,,,2645,,,1
 1948,91,field,Cape Conference,South African Union Conference,Southern African Division,26,,,144,,,,1963,,,1
-1948,479,field,North Bantu Mission,South African Union Conference,Southern African Division,12,,,228,,,,1510,,,1
+1948,479,field,North Bantu Mission,South African Union Conference,Southern African Division,51,,,367,,,,2455,,,1
 1948,141,union,South African Union Conference,South African Union Conference,Southern African Division,150,,,1035,,,,9799,,,1
 1948,480,union,Southeast African Union Mission,Southeast African Union Mission,Southern African Division,42,,,1176,,,,7535,,,1
 1948,460,field,Northern Rhodesia Mission,Zambesi Union Mission,Southern African Division,29,,,882,,,,4871,,,1
@@ -12381,7 +12381,7 @@
 1949,246,union,South Brazil Union Conference,South Brazil Union Conference,South American Division,71,,,1380,,,,15763,,,1
 1949,515,field,Ceylon Mission,,Southern Asia Division,8,,,46,,,,345,,,1
 1949,505,field,Tenasserim Mission,Burma Union Mission,Southern Asia Division,6,,,,,,,295,,,1
-1949,504,field,Irrawaddy Delta Mission,Burma Union Mission,Southern Asia Division,11,,,82,,,,786,,,1
+1949,504,field,Irrawaddy Delta Mission,Burma Union Mission,Southern Asia Division,11,,,32,,,,786,,,1
 1949,713,field,Central and Upper Burma Mission,Burma Union Mission,Southern Asia Division,5,,,55,,,,311,,,1
 1949,469,union,Burma Union Mission,Burma Union Mission,Southern Asia Division,22,,,87,,,,1392,,,1
 1949,741,field,West Bengal Mission,Northeast India Union Mission,Southern Asia Division,2,,,8,,,,136,,,1
@@ -14279,7 +14279,7 @@
 1954,734,field,East Cuba Conference,Antillian Union Mission,Inter-American Division,36,,,347,,,,2533,,,1
 1954,474,field,Dominican Mission,Antillian Union Mission,Inter-American Division,27,,,267,,,,,,,0
 1954,465,union,Antillian Union Mission,Antillian Union Mission,Inter-American Division,188,,,2313,,,,22651,,,1
-1954,254,field,Bahamas Mission,British West Indies Union Mission,Inter-American Division,23,,,104,,,,785,,,1
+1954,254,field,Bahamas Mission,British West Indies Union Mission,Inter-American Division,23,,,98,,,,785,,,1
 1954,555,field,Cayman Islands Mission,British West Indies Union Mission,Inter-American Division,5,,,,,,,210,,,1
 1954,755,field,East Jamaica Conference,British West Indies Union Mission,Inter-American Division,104,,,1135,,,,10862,,,1
 1954,756,field,West Jamaica Conference,British West Indies Union Mission,Inter-American Division,155,,,1407,,,,11293,,,1
@@ -14410,7 +14410,7 @@
 1954,425,field,South Polish Conference,Polish Union Conference,Northern European Division,,,,,,,,,,,1
 1954,773,field,East Polish Conference,Polish Union Conference,Northern European Division,,,,,,,,,,,1
 1954,382,union,Polish Union Conference,Polish Union Conference,Northern European Division,81,,,,,,,3150,,,1
-1954,781,field,West Nigerian Mission,West African Union Mission,Northern European Division,16,,,235,,,,2336,,,1
+1954,781,field,West Nigerian Mission,West African Union Mission,Northern European Division,10,,,235,,,,2336,,,1
 1954,316,field,Sierra Leone Mission,West African Union Mission,Northern European Division,9,,,107,,,,754,,,1
 1954,680,field,North Nigerian Mission,West African Union Mission,Northern European Division,3,,,23,,,,345,,,1
 1954,547,field,Liberian Mission,West African Union Mission,Northern European Division,8,,,105,,,,632,,,1
@@ -15103,9 +15103,9 @@
 1956,769,field,Saxony-Anhalt Conference,East German Union Conference,Central European Division,44,,,40,,,,1687,,,1
 1956,375,field,Northeast Saxonian Conference,East German Union Conference,Central European Division,68,,,112,,,,3499,,,1
 1956,768,field,Mecklenburg Conference,East German Union Conference,Central European Division,43,,,63,,,,1450,,,1
-1956,535,field,March Lusatian Conference,East German Union Conference,Central European Division,87,,,47,,,,1464,,,1
+1956,535,field,March Lusatian Conference,East German Union Conference,Central European Division,37,,,47,,,,1464,,,1
 1956,923,field,Berlin West Conference,East German Union Conference,Central European Division,17,,,48,,,,1858,,,1
-1956,922,field,Berlin East Conference,East German Union Conference,Central European Division,3,,,63,,,,2231,,,1
+1956,922,field,Berlin East Conference,East German Union Conference,Central European Division,53,,,63,,,,2231,,,1
 1956,235,union,East German Union Conference,East German Union Conference,Central European Division,389,,,549,,,,18342,,,1
 1956,546,field,Marienhoehe Seminary,South German Union Conference,Central European Division,1,,,21,,,,274,,,1
 1956,292,field,Wurttemberg Conference,South German Union Conference,Central European Division,52,,,92,,,,2557,,,1
@@ -15183,13 +15183,13 @@
 1956,163,field,Wyoming Conference,Central Union Conference,North American Division,23,,,71,,,,1310,,,1
 1956,35,field,Nebraska Conference,Central Union Conference,North American Division,59,,,194,,,,4898,,,1
 1956,126,union,Central Union Conference,Central Union Conference,North American Division,272,,,1166,,,,22434,,,1
-1956,760,field,Allegheny Conference,Columbia Union Conference,North American Division,,,,659,,,,6585,,,1
+1956,760,field,Allegheny Conference,Columbia Union Conference,North American Division,57,,,659,,,,6585,,,1
 1956,1,field,Chesapeake Conference,Columbia Union Conference,North American Division,34,,,184,,,,2781,,,1
 1956,11,field,West Virginia Conference,Columbia Union Conference,North American Division,26,,,56,,,,1492,,,1
-1956,147,field,West Pennsylvania Conference,Columbia Union Conference,North American Division,42,,,100,,,,1996,,,1
+1956,147,field,West Pennsylvania Conference,Columbia Union Conference,North American Division,41,,,100,,,,1996,,,1
 1956,144,field,Potomac Conference,Columbia Union Conference,North American Division,64,,,311,,,,8697,,,1
 1956,27,field,Ohio Conference,Columbia Union Conference,North American Division,87,,,418,,,,7187,,,1
-1956,116,field,New Jersey Conference,Columbia Union Conference,North American Division,88,,,134,,,,2638,,,1
+1956,116,field,New Jersey Conference,Columbia Union Conference,North American Division,38,,,134,,,,2638,,,1
 1956,145,field,East Pennsylvania Conference,Columbia Union Conference,North American Division,59,,,213,,,,4163,,,1
 1956,193,union,Columbia Union Conference,Columbia Union Conference,North American Division,406,,,2075,,,,35539,,,1
 1956,29,field,Wisconsin Conference,Lake Union Conference,North American Division,83,,,258,,,,4961,,,1
@@ -15930,7 +15930,7 @@
 1958,53,field,Queensland Conference,Trans-Tasman Union Conference,Australasian Division,33,,,146,,,,3220,,,1
 1958,165,field,North Queensland Conference,Trans-Tasman Union Conference,Australasian Division,16,,,24,,,,777,,,1
 1958,52,field,North New Zealand Conference,Trans-Tasman Union Conference,Australasian Division,38,,,193,,,,3931,,,1
-1958,448,field,North New South Wales Conference,Trans-Tasman Union Conference,Australasian Division,39,,,202,,,,3888,,,1
+1958,448,field,North New South Wales Conference,Trans-Tasman Union Conference,Australasian Division,39,,,201,,,,3888,,,1
 1958,149,field,Norfolk Island Mission,Trans-Tasman Union Conference,Australasian Division,1,,,,,,,34,,,1
 1958,816,field,Greater Sydney Conference,Trans-Tasman Union Conference,Australasian Division,35,,,157,,,,3843,,,1
 1958,815,union,Trans-Tasman Union Conference,Trans-Tasman Union Conference,Australasian Division,179,,,781,,,,17179,,,1
@@ -16657,7 +16657,7 @@
 1959,542,field,North Celebes Mission,Indonesia Union Mission,Far Eastern Division,135,,,,,,,7880,,,1
 1959,897,field,Kalimantan Mission,Indonesia Union Mission,Far Eastern Division,4,,,10,,,,125,,,1
 1959,359,field,East Java Mission,Indonesia Union Mission,Far Eastern Division,21,,,145,,,,1620,,,1
-1959,543,field,Ambon Mission,Indonesia Union Mission,Far Eastern Division,16,,,79,,,,697,,,1
+1959,543,field,Ambon Mission,Indonesia Union Mission,Far Eastern Division,16,,,72,,,,697,,,1
 1959,787,field,Dutch Churches,Indonesia Union Mission,Far Eastern Division,3,,,,,,,,,,1
 1959,544,union,Indonesia Union Mission,Indonesia Union Mission,Far Eastern Division,320,,,740,,,,17978,,,1
 1959,860,field,Okinawa Mission,Japan Union Mission,Far Eastern Division,4,,,111,,,,373,,,1
@@ -16694,12 +16694,12 @@
 1959,355,field,Borneo-Brunei-Sarawak Mission,Southeast Asia Union Mission,Far Eastern Division,32,,,189,,,,3034,,,1
 1959,548,union,Southeast Asia Union Mission,Southeast Asia Union Mission,Far Eastern Division,67,,,608,,,,6328,,,1
 1959,201,field,Iran Section,,Middle East Division,7,,,6,,,,240,,,1
-1959,138,field,Turkey Section,East Mediterranean Union,Middle East Division,3,,,,,,,63,,,1
-1959,967,field,Syria Section,East Mediterranean Union,Middle East Division,4,,,12,,,,158,,,1
+1959,138,field,Turkey Section,East Mediterranean Union,Middle East Division,1,,,,,,,63,,,1
+1959,967,field,Syria Section,East Mediterranean Union,Middle East Division,4,,,13,,,,158,,,1
 1959,137,field,Lebanon Section,East Mediterranean Union,Middle East Division,5,,,27,,,,446,,,1
 1959,534,field,Jordan Section,East Mediterranean Union,Middle East Division,3,,,14,,,,146,,,1
 1959,435,field,Iraq Section,East Mediterranean Union,Middle East Division,4,,,1,,,,176,,,1
-1959,898,field,Cyprus Section,East Mediterranean Union,Middle East Division,,,,4,,,,23,,,1
+1959,898,field,Cyprus Section,East Mediterranean Union,Middle East Division,1,,,4,,,,23,,,1
 1959,863,union,East Mediterranean Union,East Mediterranean Union,Middle East Division,18,,,59,,,,1012,,,1
 1959,899,field,Sudan Station,Nile Union,Middle East Division,,,,,,,,2,,,1
 1959,940,field,Libya Station,Nile Union,Middle East Division,,,,,,,,0,,,1
@@ -16974,8 +16974,8 @@
 1960,502,field,Upper Amazon Mission,Inca Union Mission,South American Division,17,,,348,,,,2814,,,1
 1960,330,union,Inca Union Mission,Inca Union Mission,South American Division,111,,,2583,,,,28930,,,1
 1960,705,field,North Coast Mission,North Brazil Union Mission,South American Division,10,,,325,,,,1892,,,1
-1960,501,field,Lower Amazon Mission,North Brazil Union Mission,South American Division,1,,,258,,,,1678,,,1
-1960,737,field,Central Amazon Mission,North Brazil Union Mission,South American Division,,,,286,,,,1735,,,1
+1960,501,field,Lower Amazon Mission,North Brazil Union Mission,South American Division,11,,,258,,,,1678,,,1
+1960,737,field,Central Amazon Mission,North Brazil Union Mission,South American Division,11,,,286,,,,1735,,,1
 1960,1975,union,North Brazil Union Mission,North Brazil Union Mission,South American Division,32,,,869,,,,5305,,,1
 1960,187,field,Sao Paulo Conference,South Brazil Union Conference,South American Division,52,,,1598,,,,14437,,,1
 1960,952,field,Santa Catarina Mission,South Brazil Union Conference,South American Division,12,,,131,,,,2551,,,1
@@ -17790,11 +17790,11 @@
 1962,44,union,Southwestern Union Conference,Southwestern Union Conference,North American Division,281,,21129,1318,,,,21454,,,1
 1962,77,field,Iceland Conference,,Northern European Division,8,,431,14,,,,436,,,1
 1962,930,field,Greenland Mission,,Northern European Division,1,,12,,,,,11,,,1
-1962,134,field,Welsh Mission,British Union Conference,Northern European Division,1,,585,23,,,,602,,,1
+1962,134,field,Welsh Mission,British Union Conference,Northern European Division,11,,585,23,,,,602,,,1
 1962,133,field,Scottish Mission,British Union Conference,Northern European Division,5,,464,20,,,,464,,,1
 1962,130,field,North England Conference,British Union Conference,Northern European Division,41,,2982,211,,,,3168,,,1
 1962,132,field,Irish Mission,British Union Conference,Northern European Division,4,,269,7,,,,277,,,1
-1962,131,field,South England Conference,British Union Conference,Northern European Division,64,,5261,236,,,,5371,,,1
+1962,131,field,South England Conference,British Union Conference,Northern European Division,54,,5261,236,,,,5371,,,1
 1962,135,union,British Union Conference,British Union Conference,Northern European Division,115,,9561,497,,,,9882,,,1
 1962,567,field,West Ethiopian Mission,Ethiopian Union Mission,Northern European Division,,,1098,517,,,,1615,,,1
 1962,566,field,South Ethiopian Mission,Ethiopian Union Mission,Northern European Division,32,,2217,595,,,,2807,,,1
@@ -18313,9 +18313,9 @@
 1963,182,field,Rio Grande do Sul Conference,South Brazil Union Conference,South American Division,47,,10108,1102,,,,10778,,,1
 1963,246,union,South Brazil Union Conference,South Brazil Union Conference,South American Division,186,,44379,5128,,,,48389,,,1
 1963,931,field,Rangoon and Union Institutions,Burma Union,Southern Asia Division,2,,422,28,,,,460,,,1
-1963,505,field,Tenasserim Section,Burma Union,Southern Asia Division,1,,620,80,,,,680,,,1
+1963,505,field,Tenasserim Section,Burma Union,Southern Asia Division,11,,620,80,,,,680,,,1
 1963,504,field,Irrawaddy Delta Section,Burma Union,Southern Asia Division,15,,1058,57,,,,1112,,,1
-1963,713,field,Central and Upper Burma Section,Burma Union,Southern Asia Division,31,,816,57,,,,882,,,1
+1963,713,field,Central and Upper Burma Section,Burma Union,Southern Asia Division,21,,816,57,,,,882,,,1
 1963,469,union,Burma Union,Burma Union,Southern Asia Division,49,,2916,222,,,,3134,,,1
 1963,837,union,Ceylon Union,Ceylon Union,Southern Asia Division,13,,675,82,,,,709,,,1
 1963,874,field,East India Section,Northeast India Union,Southern Asia Division,28,,1383,108,,,,1417,,,1
@@ -18508,7 +18508,7 @@
 1964,982,field,West New Britain Mission,Bismarck-Solomons Union Mission,Australasian Division,6,,235,,,,,235,,,1
 1964,888,field,New Ireland Mission,Bismarck-Solomons Union Mission,Australasian Division,28,,1753,10,,,,1758,,,1
 1964,886,field,Manus Mission,Bismarck-Solomons Union Mission,Australasian Division,13,,964,30,,,,986,,,1
-1964,885,field,Malaita Mission,Bismarck-Solomons Union Mission,Australasian Division,14,,720,100,,,,818,,,1
+1964,885,field,Malaita Mission,Bismarck-Solomons Union Mission,Australasian Division,14,,720,96,,,,818,,,1
 1964,828,field,Eastern Solomon Islands Mission,Bismarck-Solomons Union Mission,Australasian Division,24,,1657,32,,,,1681,,,1
 1964,887,field,East New Britain Mission,Bismarck-Solomons Union Mission,Australasian Division,9,,565,30,,,,624,,,1
 1964,884,field,Bougainville Mission,Bismarck-Solomons Union Mission,Australasian Division,17,,1463,28,,,,1478,,,1
@@ -18797,11 +18797,11 @@
 1964,938,field,Quilengues Mission,Angola Union Mission,Southern European Division,1,,219,22,,,,241,,,1
 1964,845,field,Nova Lisboa Mission,Angola Union Mission,Southern European Division,22,,2784,235,,,,2977,,,1
 1964,868,field,Namba Mission,Angola Union Mission,Southern European Division,1,,1237,103,,,,1305,,,1
-1964,844,field,Luz Mission,Angola Union Mission,Southern European Division,2,,2374,312,,,,2685,,,1
-1964,843,field,Lucusse Mission,Angola Union Mission,Southern European Division,,,384,63,,,,447,,,1
+1964,844,field,Luz Mission,Angola Union Mission,Southern European Division,7,,2374,312,,,,2685,,,1
+1964,843,field,Lucusse Mission,Angola Union Mission,Southern European Division,1,,384,63,,,,447,,,1
 1964,968,field,European Mission,Angola Union Mission,Southern European Division,6,,965,66,,,,1014,,,1
 1964,842,field,Cuale Mission,Angola Union Mission,Southern European Division,1,,2298,350,,,,2595,,,1
-1964,841,field,Bongo Mission,Angola Union Mission,Southern European Division,233,,5333,374,,,,5501,,,1
+1964,841,field,Bongo Mission,Angola Union Mission,Southern European Division,23,,5333,374,,,,5501,,,1
 1964,482,union,Angola Union Mission,Angola Union Mission,Southern European Division,63,,15889,1536,,,,17071,,,1
 1964,1963,field,Danube Conference,Austrian Union Conference,Southern European Division,32,,1455,51,,,,1452,,,1
 1964,804,field,Alpine Conference,Austrian Union Conference,Southern European Division,9,,1203,45,,,,1197,,,1
@@ -19321,7 +19321,7 @@
 1965,529,union,East African Union,East African Union,Trans-Africa Division,313,,53988,7065,,,,57014,,,1
 1965,631,field,Good Hope Conference,South African Union,Trans-Africa Division,44,,2582,113,,,,2568,,,1
 1965,91,field,Cape Conference,South African Union,Trans-Africa Division,29,,2707,115,,,,2727,,,1
-1965,730,field,Indian Field,South African Union,Trans-Africa Division,6,,221,90,,,,232,,,1
+1965,730,field,Indian Field,South African Union,Trans-Africa Division,6,,221,13,,,,232,,,1
 1965,961,field,Oranje-Natal Conference,South African Union,Trans-Africa Division,18,,1432,99,,,,1484,,,1
 1965,917,field,South West Africa Field,South African Union,Trans-Africa Division,3,,183,18,,,,200,,,1
 1965,113,field,Transvaal Conference,South African Union,Trans-Africa Division,38,,3446,294,,,,3559,,,1
@@ -24939,10 +24939,10 @@
 1978,795,field,Central Papua Mission,Papua New Guinea Union Mission,Australasian Division,64,,8825,386,,,31,9166,,,1
 1978,811,union,Papua New Guinea Union Mission,Papua New Guinea Union Mission,Australasian Division,386,,52299,3137,,,487,54581,,,1
 1978,55,field,Western Australian Conference,Trans-Australian Union Conference,Australasian Division,42,,3991,157,,,56,4039,,,1
-1978,327,field,Victorian Conference,Trans-Australian Union Conference,Australasian Division,80,,7289,240,,,62,7429,,,1
+1978,327,field,Victorian Conference,Trans-Australian Union Conference,Australasian Division,60,,7289,240,,,62,7429,,,1
 1978,326,field,Tasmanian Conference,Trans-Australian Union Conference,Australasian Division,14,,1403,35,,,7,1406,,,1
 1978,814,field,South New South Wales Conference,Trans-Australian Union Conference,Australasian Division,33,,2274,73,,,20,2322,,,1
-1978,54,field,South Australian Conference,Trans-Australian Union Conference,Australasian Division,13,,3053,242,,,70,3220,,,1
+1978,54,field,South Australian Conference,Trans-Australian Union Conference,Australasian Division,33,,3053,242,,,70,3220,,,1
 1978,813,union,Trans-Australian Union Conference,Trans-Australian Union Conference,Australasian Division,182,,18010,747,,,215,18416,,,1
 1978,53,field,South Queensland Conference,Trans-Tasman Union Conference,Australasian Division,49,,5455,228,,,80,5540,,,1
 1978,325,field,South New Zealand Conference,Trans-Tasman Union Conference,Australasian Division,18,,1993,73,,,20,2002,,,1
@@ -31896,8 +31896,8 @@
 1991,1342,field,Zaire Equatorial Field,West Zaire Union Mission,Africa-Indian Ocean Division,0,,124,22,,,14,112,,,1
 1991,1003,field,West Zaire Field,West Zaire Union Mission,Africa-Indian Ocean Division,4,,4941,206,,,147,4991,,,1
 1991,1181,field,Upper Zaire Field,West Zaire Union Mission,Africa-Indian Ocean Division,46,,9296,749,,,103,9888,,,1
-1991,1180,field,South Shaba Field,West Zaire Union Mission,Africa-Indian Ocean Division,119,,13208,663,,,75,13817,,,1
-1991,1324,field,South Kivu Field,West Zaire Union Mission,Africa-Indian Ocean Division,39,,17809,1403,,,537,18631,,,1
+1991,1180,field,South Shaba Field,West Zaire Union Mission,Africa-Indian Ocean Division,39,,13208,663,,,75,13817,,,1
+1991,1324,field,South Kivu Field,West Zaire Union Mission,Africa-Indian Ocean Division,119,,17809,1403,,,537,18631,,,1
 1991,944,field,North Zaire Field,West Zaire Union Mission,Africa-Indian Ocean Division,126,,25407,3051,,,563,27520,,,1
 1991,1179,field,North Shaba Field,West Zaire Union Mission,Africa-Indian Ocean Division,56,,21235,1124,,,106,22118,,,1
 1991,972,field,East Zaire Field,West Zaire Union Mission,Africa-Indian Ocean Division,358,,57897,4895,,,1320,60464,,,1

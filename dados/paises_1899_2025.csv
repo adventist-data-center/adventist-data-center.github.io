@@ -3177,7 +3177,7 @@
 1959;Canadá;Canada;NAD;164;;14347;soma dos campos;17516
 1959;Chile;Chile;SAD;62;;7324;soma dos campos;7983
 1959;China;China;CHI;278;;21168;soma dos campos;652708
-1959;Chipre;Cyprus;MED;;;23;soma dos campos;575
+1959;Chipre;Cyprus;MED;1;;23;soma dos campos;575
 1959;Colômbia;Colombia;IAD;61;;10496;soma dos campos;15136
 1959;Coreia do Norte;North Korea;FED;26;;866;soma dos campos;11453
 1959;Coreia do Sul;South Korea;FED;85;;10509;soma dos campos;25298
@@ -3253,7 +3253,7 @@
 1959;Tailândia;Thailand;FED;6;;616;soma dos campos;26088
 1959;Taiwan;Taiwan;FED;10;;1938;soma dos campos;10644
 1959;Tanzânia;Tanzania;AFR;61;;13103;soma dos campos, aproximada;9629
-1959;Turquia;Turkey;MED;3;;63;soma dos campos;27526
+1959;Turquia;Turkey;MED;1;;63;soma dos campos;27526
 1959;Uganda;Uganda;AFR;30;;4112;soma dos campos, aproximada;7423
 1959;Uruguai;Uruguay;SAD;17;;2122;soma dos campos;2497
 1959;Vanuatu;Vanuatu;SPD;12;;1447;soma dos campos;63
@@ -3270,7 +3270,7 @@
 1960;Belize;Belize;IAD;17;;959;soma dos campos;91
 1960;Bermudas;Bermuda;NAD;3;;816;soma dos campos;42
 1960;Bolívia;Bolivia;SAD;19;;8324;soma dos campos;3702
-1960;Brasil;Brazil;SAD;;;59759;soma dos campos;72388
+1960;Brasil;Brazil;SAD;279;;59759;soma dos campos;72388
 1960;Bulgária;Bulgaria;EUD;39;;3197;soma dos campos;7863
 1960;Bélgica;Belgium;EUD;16;;1016;soma dos campos;9102
 1960;Camboja;Cambodia;FED;1;;16;soma dos campos;5450
@@ -3688,7 +3688,7 @@
 1963;Áustria;Austria;EUD;40;;2658;soma dos campos;7176
 1963;Índia;India;SUD;291;;21631;soma dos campos, aproximada;468139
 1964;Alemanha;Germany;CED;828;;40218;soma dos campos;75313
-1964;Angola;Angola;EUD;;;16765;soma dos campos;5464
+1964;Angola;Angola;EUD;62;;16765;soma dos campos;5464
 1964;Argentina;Argentina;SAD;90;;14634;soma dos campos;21769
 1964;Austrália;Australia;SPD;306;;28458;soma dos campos, aproximada;11128
 1964;Bahamas;Bahamas;IAD;29;;1172;soma dos campos;142

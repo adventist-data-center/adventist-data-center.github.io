@@ -3182,7 +3182,7 @@
 1959,Cook Islands,SPD,14,,398,sum of fields,17
 1959,Costa Rica,IAD,26,,1886,sum of fields,1279
 1959,Cuba,IAD,74,,5464,sum of fields,7092
-1959,Cyprus,MED,,,23,sum of fields,575
+1959,Cyprus,MED,1,,23,sum of fields,575
 1959,Dominican Republic,IAD,30,,3381,sum of fields,3165
 1959,Ecuador,SAD,8,,1319,sum of fields,4465
 1959,Egypt,MED,22,,776,sum of fields,26227
@@ -3253,7 +3253,7 @@
 1959,Taiwan,FED,10,,1938,sum of fields,10644
 1959,Tanzania,AFR,61,,13103,"sum of fields, approximate",9629
 1959,Thailand,FED,6,,616,sum of fields,26088
-1959,Turkey,MED,3,,63,sum of fields,27526
+1959,Turkey,MED,1,,63,sum of fields,27526
 1959,Uganda,AFR,30,,4112,"sum of fields, approximate",7423
 1959,United Kingdom,TED,111,,8921,"sum of fields, approximate",52226
 1959,United States,NAD,3000,,310746,sum of fields,177146
@@ -3271,7 +3271,7 @@
 1960,Belize,IAD,17,,959,sum of fields,91
 1960,Bermuda,NAD,3,,816,sum of fields,42
 1960,Bolivia,SAD,19,,8324,sum of fields,3702
-1960,Brazil,SAD,,,59759,sum of fields,72388
+1960,Brazil,SAD,279,,59759,sum of fields,72388
 1960,Bulgaria,EUD,39,,3197,sum of fields,7863
 1960,Cambodia,FED,1,,16,sum of fields,5450
 1960,Canada,NAD,165,,14512,sum of fields,17899
@@ -3687,7 +3687,7 @@
 1963,Vanuatu,SPD,13,,2058,sum of fields,70
 1963,Venezuela,IAD,38,,4514,sum of fields,9064
 1963,Vietnam,FED,12,,1183,sum of fields,35249
-1964,Angola,EUD,,,16765,sum of fields,5464
+1964,Angola,EUD,62,,16765,sum of fields,5464
 1964,Argentina,SAD,90,,14634,sum of fields,21769
 1964,Australia,SPD,306,,28458,"sum of fields, approximate",11128
 1964,Austria,EUD,41,,2649,sum of fields,7223
