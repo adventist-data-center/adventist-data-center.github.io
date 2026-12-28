@@ -27,18 +27,18 @@
 1920,AFR,African Division,African / Trans-Africa,Africa,52,,2705,,435,,,,62552,24663,,,no
 1920,EUR,European Division,European,Europe,1572,,54412,,8289,,,,2689936,645038,,,no
 1920,FED,Far Eastern Division,Far Eastern,Asia and Pacific,171,,7705,,1538,,,,48790,636046,,,no
-1920,GC,Attached to the General Conference,Attached to the General Conference,Other,167,,6920,,773,,,,79962,47375,,,no
+1920,GC,Attached to the General Conference,Attached to the General Conference,Other,167,,6920,,773,,,,79962,39860,,,no
 1920,NAD,North American Division,North American,North America,2217,,95877,,6668,,,,3918515,112474,,,no
 1920,SAD,South American Division,South American,Latin America,137,,8687,,1256,,,,104367,51488,,,no
-1920,SPD,Australasian Union Conference,South Pacific,Asia and Pacific,192,,8061,,624,,,,268585,,,,no
+1920,SPD,Australasian Union Conference,South Pacific,Asia and Pacific,192,,8061,,624,,,,268585,7515,,,no
 1920,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,33,,1083,,100,,,,22754,374152,,,no
 1921,AFR,African Division,African / Trans-Africa,Africa,32,,3411,,595,,,,57553,24939,,,no
 1921,EUR,European Division,European,Europe,1662,,58635,,7654,,,,430146,649002,,,no
 1921,FED,Far Eastern Division,Far Eastern,Asia and Pacific,201,,9740,,2126,,,,57500,641045,,,no
-1921,GC,Attached to the General Conference,Attached to the General Conference,Other,205,,7544,,916,,,,82687,46160,,,no
+1921,GC,Attached to the General Conference,Attached to the General Conference,Other,205,,7544,,916,,,,82687,38527,,,no
 1921,NAD,North American Division,North American,North America,2235,,98715,,7498,,,,3222055,114160,,,no
 1921,SAD,South American Division,South American,Latin America,147,,10169,,1771,,,,101393,52527,,,no
-1921,SPD,Australasian Division,South Pacific,Asia and Pacific,215,,8436,,501,,,,261762,,,,no
+1921,SPD,Australasian Division,South Pacific,Asia and Pacific,215,,8436,,501,,,,261762,7633,,,no
 1921,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,33,,1438,,,,,,24647,376680,,,no
 1922,AFR,African Division,African / Trans-Africa,Africa,68,,4423,,684,,,,55443,25288,,,no
 1922,EUR,European Division,European,Europe,1755,,62831,,7401,,,,426353,653833,,,no
@@ -313,10 +313,10 @@
 1946,AFR,Southern African Division,African / Trans-Africa,Africa,423,,50310,,6293,,,,354836,66558,,,no
 1946,CED,Central European Division,Central European,Europe,707,,31278,,3014,,,,819646,71226,,,no
 1946,CHI,China Division,China,Asia and Pacific,292,,21769,,1590,,,,143879,530326,,,no
-1946,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,174188,,,no
+1946,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,168653,,,no
 1946,EUD,Southern European Division,Inter-European,Europe,1247,,46148,,7319,,,,815115,239972,,,no
 1946,FED,Far Eastern Division,Far Eastern,Asia and Pacific,749,,38743,,3742,,,,350583,249655,,,no
-1946,GC,Attached to the General Conference,Attached to the General Conference,Other,286,,20807,,1328,,,,328968,221715,,,no
+1946,GC,Attached to the General Conference,Attached to the General Conference,Other,286,,20807,,1328,,,,328968,227250,,,no
 1946,IAD,Inter-American Division,Inter-American,Latin America,817,,59378,,7051,,,,691883,62467,,,no
 1946,NAD,North American Division,North American,North America,2740,,220122,,15310,,,,16356618,152747,,,no
 1946,SAD,South American Division,South American,Latin America,305,,43076,,3227,,,,505168,87141,,,no
@@ -326,10 +326,10 @@
 1947,AFR,Southern African Division,African / Trans-Africa,Africa,465,,54498,,6605,,,,365064,67717,,,no
 1947,CED,Central European Division,Central European,Europe,757,,36962,,5573,,,,1087282,71076,,,no
 1947,CHI,China Division,China,Asia and Pacific,296,,20540,,1544,,,,170336,539544,,,no
-1947,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,175749,,,no
+1947,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,170206,,,no
 1947,EUD,Southern European Division,Inter-European,Europe,1275,,50830,,7905,,,,976126,240861,,,no
 1947,FED,Far Eastern Division,Far Eastern,Asia and Pacific,779,,38225,,4897,,,,518478,247942,,,no
-1947,GC,Attached to the General Conference,Attached to the General Conference,Other,279,,21431,,1482,,,,363033,224609,,,no
+1947,GC,Attached to the General Conference,Attached to the General Conference,Other,279,,21431,,1482,,,,363033,230152,,,no
 1947,IAD,Inter-American Division,Inter-American,Latin America,841,,62706,,6751,,,,787862,64193,,,no
 1947,NAD,North American Division,North American,North America,2750,,228179,,15898,,,,17221746,154926,,,no
 1947,SAD,South American Division,South American,Latin America,319,,46144,,4025,,,,681506,89141,,,no
@@ -339,10 +339,10 @@
 1948,AFR,Southern African Division,African / Trans-Africa,Africa,470,,60883,,8868,,,,455069,66446,,,no
 1948,CED,Central European Division,Central European,Europe,821,,41996,,5927,,,,512972,70926,,,no
 1948,CHI,China Division,China,Asia and Pacific,300,,22088,,2472,,,,43543,542688,,,no
-1948,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,177324,,,no
+1948,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,171774,,,no
 1948,EUD,Southern European Division,Inter-European,Europe,1309,,57551,,8744,,,,1026555,242588,,,no
 1948,FED,Far Eastern Division,Far Eastern,Asia and Pacific,751,,42909,,6438,,,,585190,252782,,,no
-1948,GC,Attached to the General Conference,Attached to the General Conference,Other,286,,22558,,1436,,,,430751,230010,,,no
+1948,GC,Attached to the General Conference,Attached to the General Conference,Other,286,,22558,,1436,,,,430751,235560,,,no
 1948,IAD,Inter-American Division,Inter-American,Latin America,874,,66571,,6851,,,,869542,65976,,,no
 1948,NAD,North American Division,North American,North America,2794,,235460,,16286,,,,19298724,157136,,,no
 1948,SAD,South American Division,South American,Latin America,323,,49940,,5140,,,,788593,91189,,,no
@@ -352,10 +352,10 @@
 1949,AFR,Southern African Division,African / Trans-Africa,Africa,511,,70190,,12230,,,,487377,67734,,,no
 1949,CED,Central European Division,Central European,Europe,847,,43570,,3262,,,,749806,70888,,,no
 1949,CHI,China Division,China,Asia and Pacific,300,,23415,,2415,,,,80978,547710,,,no
-1949,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,179075,,,no
+1949,ESD,Soviet Union,Euro-Asia,Europe,753,,16513,,,,,,85000,173509,,,no
 1949,EUD,Southern European Division,Inter-European,Europe,1349,,66873,,9083,,,,1058417,267194,,,no
 1949,FED,Far Eastern Division,Far Eastern,Asia and Pacific,815,,47515,,6543,,,,629522,257726,,,no
-1949,GC,Attached to the General Conference,Attached to the General Conference,Other,276,,21383,,1645,,,,435703,187510,,,no
+1949,GC,Attached to the General Conference,Attached to the General Conference,Other,276,,21383,,1645,,,,435703,193076,,,no
 1949,IAD,Inter-American Division,Inter-American,Latin America,926,,71784,,8401,,,,856993,67842,,,no
 1949,NAD,North American Division,North American,North America,2833,,243193,,16348,,,,19756492,159501,,,no
 1949,SAD,South American Division,South American,Latin America,333,,52982,,5195,,,,877639,93349,,,no
@@ -1326,12 +1326,12 @@
 2023,GC,Attached to the General Conference,Attached to the General Conference,Other,1935,2953,529807,532174,7160,1651,818,,,2107766,27654,52099,no
 2023,IAD,Inter-American Division,Inter-American,Latin America,16237,8445,3705040,3679938,158348,12320,76497,,352236186,308248,772361,3153335,no
 2023,NAD,North American Division,North American,North America,5746,890,1257884,1234397,38667,8575,8092,,1322728892,383228,190119,1257340,no
-2023,NSD,Northern Asia-Pacific Division,Northern Asia-Pacific,Asia and Pacific,1200,680,356203,349747,7695,755,818,,77071560,229287,78391,355337,no
+2023,NSD,Northern Asia-Pacific Division,Northern Asia-Pacific,Asia and Pacific,1200,680,356203,349747,7695,755,818,,77071560,700925,78391,355337,no
 2023,SAD,South American Division,South American,Latin America,15685,14164,2679791,2612639,226199,14745,139983,,586668978,350644,969315,2679783,no
 2023,SID,Southern Africa-Indian Ocean Division,Southern Africa-Indian Ocean,Africa,14404,14383,4213158,4036948,279348,6763,47183,,86804707,235627,1483438,4082787,no
 2023,SPD,South Pacific Division,South Pacific,Asia and Pacific,2395,4586,650632,622985,35098,1486,7988,,115784176,45182,192003,650597,no
-2023,SSD,Southern Asia-Pacific Division,Southern Asia-Pacific,Asia and Pacific,8303,3202,1594150,1815828,118569,3815,17336,,98003860,1132060,787545,1594150,no
-2023,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,4576,4803,1161806,1152372,14903,1072,1758,,12041186,1469077,592608,1161806,no
+2023,SSD,Southern Asia-Pacific Division,Southern Asia-Pacific,Asia and Pacific,8303,3202,1594150,1815828,118569,3815,17336,,98003860,690117,787545,1594150,no
+2023,SUD,Southern Asia Division,Southern Asia,Asia and Pacific,4576,4803,1161806,1152372,14903,1072,1758,,12041186,1439382,592608,1161806,no
 2023,TED,Trans-European Division,Trans-European,Europe,1181,223,90510,89196,2132,909,514,,79104264,209435,21238,78771,no
 2023,WAD,West-Central Africa Division,West-Central Africa,Africa,5271,5385,998383,940203,65136,2909,2718,,24014241,508318,682714,998383,no
 2024,ECD,East-Central Africa Division,East-Central Africa,Africa,21274,13972,5704665,5307907,459544,11421,30937,,73406748,530754,3399875,5671799,no

@@ -792,7 +792,7 @@
 1919,Zambia,GC,no,2,,56,yes,sum of fields,1458
 1919,Zimbabwe,GC,no,3,,401,yes,sum of fields,1502
 1920,Algeria,EUR,no,4,,63,yes,sum of fields,5846
-1920,Australia,GC,no,123,,6010,yes,sum of fields,5274
+1920,Australia,SPD,no,123,,6010,yes,sum of fields,5274
 1920,Austria,EUR,no,18,,560,yes,sum of fields,6486
 1920,Bahamas,GC,no,2,,54,yes,sum of fields,60
 1920,Belgium,EUR,no,8,,291,yes,sum of fields,7551
@@ -820,15 +820,15 @@
 1920,Mauritius,EUR,no,2,,110,yes,sum of fields,406
 1920,Mexico,GC,no,7,,280,yes,sum of fields,14580
 1920,Netherlands,EUR,no,20,,430,yes,sum of fields,6834
-1920,New Zealand,GC,no,24,,1045,yes,sum of fields,1239
-1920,Norfolk Island,GC,no,1,,15,yes,sum of fields,
+1920,New Zealand,SPD,no,24,,1045,yes,sum of fields,1239
+1920,Norfolk Island,SPD,no,1,,15,yes,sum of fields,
 1920,Norway,EUR,no,38,,1686,yes,sum of fields,2642
-1920,Papua New Guinea,GC,no,1,,6,yes,sum of fields,555
+1920,Papua New Guinea,SPD,no,1,,6,yes,sum of fields,555
 1920,Peru,SAD,no,16,,2595,yes,sum of fields,4699
 1920,Philippines,FED,no,42,,2177,yes,sum of fields,9348
 1920,Portugal,EUR,no,3,,112,yes,sum of fields,6054
 1920,Slovakia,EUR,no,5,,186,yes,sum of fields,3082
-1920,Solomon Islands,GC,no,1,,68,yes,sum of fields,144
+1920,Solomon Islands,SPD,no,1,,68,yes,sum of fields,144
 1920,Spain,EUR,no,9,,202,yes,sum of fields,21275
 1920,Sweden,EUR,no,38,,1209,yes,sum of fields,5877
 1920,Switzerland,EUR,no,45,,1867,yes,sum of fields,3870
@@ -836,8 +836,8 @@
 1920,United Kingdom,EUR,no,71,,3487,yes,"sum of fields, approximate",46565
 1920,United States,NAD,no,2083,,90972,yes,sum of fields,103898
 1920,Uruguay,SAD,no,5,,181,yes,sum of fields,1392
-1920,Vanuatu,GC,no,1,,6,yes,sum of fields,59
-1921,Australia,GC,no,133,,6185,yes,sum of fields,5378
+1920,Vanuatu,SPD,no,1,,6,yes,sum of fields,59
+1921,Australia,SPD,no,133,,6185,yes,sum of fields,5378
 1921,Bahamas,GC,no,2,,73,yes,sum of fields,61
 1921,Bermuda,NAD,no,1,,61,yes,sum of fields,20
 1921,Bolivia,SAD,no,3,,174,yes,sum of fields,2385
@@ -851,15 +851,15 @@
 1921,Haiti,GC,no,17,,627,yes,sum of fields,2248
 1921,Japan,FED,no,10,,299,yes,sum of fields,57077
 1921,Mexico,GC,no,8,,372,yes,sum of fields,14702
-1921,New Zealand,GC,no,25,,1157,yes,sum of fields,1262
-1921,Norfolk Island,GC,no,1,,16,yes,sum of fields,
-1921,Papua New Guinea,GC,no,1,,6,yes,sum of fields,546
+1921,New Zealand,SPD,no,25,,1157,yes,sum of fields,1262
+1921,Norfolk Island,SPD,no,1,,16,yes,sum of fields,
+1921,Papua New Guinea,SPD,no,1,,6,yes,sum of fields,546
 1921,Peru,SAD,no,18,,3522,yes,sum of fields,4767
 1921,Philippines,FED,no,53,,2924,yes,sum of fields,9537
-1921,Solomon Islands,GC,no,1,,81,yes,sum of fields,140
+1921,Solomon Islands,SPD,no,1,,81,yes,sum of fields,140
 1921,United States,NAD,no,2091,,93757,yes,sum of fields,105407
 1921,Uruguay,SAD,no,7,,195,yes,sum of fields,1425
-1921,Vanuatu,GC,no,1,,6,yes,sum of fields,59
+1921,Vanuatu,SPD,no,1,,6,yes,sum of fields,59
 1922,Australia,SPD,no,138,,6334,yes,sum of fields,5481
 1922,Bahamas,IAD,no,3,,84,yes,sum of fields,61
 1922,Bermuda,NAD,no,1,,66,yes,sum of fields,
@@ -7515,7 +7515,7 @@
 1994,Japan,FED,no,109,,13694,no,report,125287
 1994,Jordan,GC,no,4,,430,no,report,4561
 1994,Kazakhstan,ESD,no,36,,2515,no,report,17044
-1994,Kenya,ECD,no,1633,,369428,no,report,25857
+1994,Kenya,ECD,no,1633,,369426,no,report,25857
 1994,Kiribati,SPD,no,7,,1247,no,report,80
 1994,Kuwait,GC,no,1,,94,no,report,1664
 1994,Kyrgyzstan,ESD,no,13,,1055,no,report,4649
@@ -7568,7 +7568,7 @@
 1994,Papua New Guinea,SPD,no,657,,157696,no,report,4480
 1994,Paraguay,SAD,no,26,,6434,no,report,4471
 1994,Peru,SAD,no,1009,,340880,no,report,23881
-1994,Philippines,FED,no,3236,,627595,no,report,69019
+1994,Philippines,FED,no,3201,,627595,no,report,69019
 1994,Pitcairn Islands,SPD,no,1,,50,no,report,
 1994,Poland,TED,no,114,,5486,no,report,38344
 1994,Portugal,EUD,no,77,,7684,no,report,9998
@@ -7686,7 +7686,7 @@
 1995,Comoros,AIO,no,0,,8,no,report,491
 1995,Cook Islands,SPD,no,7,,689,no,report,18
 1995,Costa Rica,IAD,no,79,,20274,no,report,3535
-1995,Croatia,TED,no,88,,3413,no,report,4619
+1995,Croatia,TED,no,86,,3413,no,report,4619
 1995,Cuba,IAD,no,140,,13960,no,report,10925
 1995,Cyprus,TED,no,1,,48,no,report,863
 1995,Czechia,EUD,no,138,,7654,no,report,10312
@@ -7705,7 +7705,7 @@
 1995,Eswatini,GC,no,11,,2179,no,report,970
 1995,Ethiopia,ECD,no,440,,110679,no,report,57537
 1995,Falkland Islands,SAD,no,0,,0,no,report,3
-1995,Faroe Islands,TED,no,,,76,no,report,44
+1995,Faroe Islands,TED,no,1,,76,no,report,44
 1995,Fiji,SPD,no,119,,16048,no,report,799
 1995,Finland,TED,no,67,,5890,no,report,5108
 1995,France,EUD,no,113,,9607,no,report,58192
@@ -7829,7 +7829,7 @@
 1995,Solomon Islands,SPD,no,158,,22760,no,report,385
 1995,Somalia,ECD,no,0,,0,no,report,7285
 1995,South Africa,GC,no,503,,55414,no,report,44542
-1995,South Korea,FED,no,587,,129182,no,report,45368
+1995,South Korea,FED,no,587,,129162,no,report,45368
 1995,Spain,EUD,no,59,,6495,no,report,40053
 1995,Sri Lanka,FED,no,28,,2837,no,report,17564
 1995,Sudan,TED,no,28,,5721,no,report,24672
@@ -8042,7 +8042,7 @@
 1996,Réunion,AIO,yes,18,,1329,no,report,721
 1996,Saint Helena,GC,no,1,,78,no,report,6
 1996,Saint Kitts and Nevis,IAD,no,9,,1554,no,report,43
-1996,Saint Lucia,IAD,no,27,,11265,no,report,150
+1996,Saint Lucia,IAD,no,27,,11285,no,report,150
 1996,Saint Pierre and Miquelon,NAD,no,0,,0,no,report,6
 1996,Saint Vincent and the Grenadines,IAD,no,27,,8170,no,report,113
 1996,Samoa,SPD,no,16,,2834,no,report,176
@@ -8327,7 +8327,7 @@
 1997,Wallis and Futuna,SPD,no,0,,0,no,report,14
 1997,Western Sahara,EUD,no,0,,0,no,report,234
 1997,Yemen,TED,no,0,,0,no,report,17874
-1997,Zambia,ECD,no,975,,283739,no,report,9237
+1997,Zambia,ECD,no,975,,283738,no,report,9237
 1997,Zimbabwe,ECD,no,545,,265154,no,report,11370
 1998,Afghanistan,EUD,no,0,,0,no,report,19160
 1998,Albania,TED,no,2,,170,no,report,3210
@@ -8583,7 +8583,7 @@
 1999,Benin,AIO,no,9,,1673,no,report,7003
 1999,Bermuda,NAD,no,9,,3346,no,report,61
 1999,Bhutan,SUD,no,1,,32,no,report,583
-1999,Bolivia,SAD,no,238,,88365,no,report,8460
+1999,Bolivia,SAD,no,238,,88366,no,report,8460
 1999,Bosnia and Herzegovina,TED,no,19,,654,no,report,4130
 1999,Botswana,ECD,no,52,,19323,no,report,1642
 1999,Brazil,SAD,no,3599,,936575,no,report,171642
@@ -8730,13 +8730,13 @@
 1999,Russia,ESD,no,588,,52512,no,report,147242
 1999,Rwanda,AIO,no,1020,,342664,no,report,8148
 1999,Réunion,AIO,no,16,,1231,no,report,754
-1999,Saint Helena,GC,no,,,83,no,report,6
+1999,Saint Helena,GC,no,1,,83,no,report,6
 1999,Saint Kitts and Nevis,IAD,no,9,,1681,no,report,45
 1999,Saint Lucia,IAD,no,33,,11737,no,report,157
 1999,Saint Pierre and Miquelon,NAD,no,0,,0,no,report,6
 1999,Saint Vincent and the Grenadines,IAD,no,28,,10055,no,report,113
 1999,Samoa,SPD,no,18,,3667,no,report,180
-1999,San Marino,EUD,no,,,0,no,report,26
+1999,San Marino,EUD,no,0,,0,no,report,26
 1999,Saudi Arabia,TED,no,0,,0,no,report,15472
 1999,Senegal,AIO,no,3,,293,no,report,9731
 1999,Serbia,TED,no,180,,7062,no,report,7734
@@ -8757,7 +8757,7 @@
 1999,Sweden,TED,no,44,,2892,no,report,8858
 1999,Switzerland,EUD,no,57,,4057,no,report,7144
 1999,Syria,TED,no,0,,0,no,report,16228
-1999,São Tomé and Príncipe,EUD,no,0,,1312,no,report,142
+1999,São Tomé and Príncipe,EUD,no,6,,1312,no,report,142
 1999,Taiwan,NSD,no,46,,7788,no,report,22204
 1999,Tajikistan,ESD,no,6,,533,no,report,6208
 1999,Tanzania,ECD,no,1022,,226369,no,report,33300
@@ -8938,7 +8938,7 @@
 2000,Nigeria,AIO,no,647,,186638,no,report,126382
 2000,Niue,SPD,no,1,,25,no,report,2
 2000,Norfolk Island,SPD,no,1,,29,no,report,
-2000,North Korea,NSD,no,26,,,no,report,23666
+2000,North Korea,NSD,no,26,,866,no,report,23666
 2000,North Macedonia,TED,no,16,,433,no,report,2057
 2000,Northern Mariana Islands,SSD,no,1,,158,no,report,68
 2000,Norway,TED,no,71,,4932,no,report,4491
@@ -9840,6 +9840,7 @@
 2004,Nigeria,WAD,no,747,1098,228705,no,report,141057
 2004,Niue,SPD,no,1,0,16,no,report,2
 2004,Norfolk Island,SPD,no,1,0,41,no,report,
+2004,North Korea,NSD,no,26,0,866,no,report,24255
 2004,North Macedonia,TED,no,16,0,609,no,report,2087
 2004,Northern Mariana Islands,SSD,no,1,2,176,no,report,64
 2004,Norway,TED,no,71,2,4697,no,report,4592
@@ -12869,6 +12870,7 @@
 2017,Niger,WAD,no,2,12,385,no,report,21435
 2017,Nigeria,WAD,no,1183,1410,244103,no,report,200255
 2017,Niue,SPD,no,1,0,18,no,report,2
+2017,North Korea,NSD,no,26,,866,no,report,25818
 2017,North Macedonia,TED,no,15,6,519,no,report,1941
 2017,Northern Mariana Islands,NAD,no,1,4,343,no,report,50
 2017,Norway,TED,no,62,2,4535,no,report,5277
@@ -13106,6 +13108,7 @@
 2018,Niger,WAD,no,2,13,959,no,report,22188
 2018,Nigeria,WAD,no,1214,1488,263356,no,report,204939
 2018,Niue,SPD,no,1,0,23,no,report,2
+2018,North Korea,NSD,no,26,,866,no,report,25931
 2018,North Macedonia,TED,no,15,6,546,no,report,1920
 2018,Northern Mariana Islands,NAD,no,1,4,347,no,report,49
 2018,Norway,TED,no,62,2,4536,no,report,5312
@@ -13343,6 +13346,7 @@
 2019,Niger,WAD,no,2,27,1230,no,report,22948
 2019,Nigeria,WAD,no,1239,1477,272288,no,report,209486
 2019,Niue,SPD,no,1,0,27,no,report,2
+2019,North Korea,NSD,no,26,,866,no,report,26038
 2019,North Macedonia,TED,no,15,6,548,no,report,1898
 2019,Northern Mariana Islands,NAD,no,1,4,351,no,report,48
 2019,Norway,TED,no,62,2,4535,no,report,5348
@@ -13580,6 +13584,7 @@
 2020,Niger,WAD,no,2,28,1068,no,report,23718
 2020,Nigeria,WAD,no,1289,1515,280852,no,report,213996
 2020,Niue,SPD,no,0,1,34,no,report,2
+2020,North Korea,NSD,no,26,,866,no,report,26136
 2020,North Macedonia,TED,no,15,6,540,no,report,1872
 2020,Northern Mariana Islands,NAD,no,1,4,351,no,report,48
 2020,Norway,TED,no,59,2,4504,no,report,5379
@@ -13817,6 +13822,7 @@
 2021,Niger,WAD,no,2,29,986,no,report,24502
 2021,Nigeria,WAD,no,1316,1566,288695,no,report,218529
 2021,Niue,SPD,no,0,1,34,no,report,2
+2021,North Korea,NSD,no,26,,866,no,report,26233
 2021,North Macedonia,TED,no,15,6,529,no,report,1851
 2021,Northern Mariana Islands,NAD,no,1,3,327,no,report,47
 2021,Norway,TED,no,59,2,4488,no,report,5408
@@ -14054,7 +14060,7 @@
 2022,Niger,WAD,no,2,29,1310,no,report,25312
 2022,Nigeria,WAD,no,1363,1592,298165,no,report,223151
 2022,Niue,SPD,no,0,1,34,no,report,2
-2022,North Korea,NSD,no,,,866,no,report,26329
+2022,North Korea,NSD,no,26,,866,no,report,26329
 2022,North Macedonia,TED,no,15,6,515,no,report,1840
 2022,Northern Mariana Islands,NAD,no,1,3,334,no,report,46
 2022,Norway,TED,no,59,2,4469,no,report,5457
@@ -14156,7 +14162,7 @@
 2023,Azerbaijan,ESD,no,5,6,486,no,report,10318
 2023,Bahamas,IAD,no,61,3,16252,no,report,399
 2023,Bahrain,GC,no,,,111,no,report,1570
-2023,Bangladesh,SSD,no,127,288,33603,no,report,171467
+2023,Bangladesh,NSD,no,127,288,33603,no,report,171467
 2023,Barbados,IAD,no,58,1,13962,no,report,282
 2023,Belarus,ESD,no,66,28,3580,no,report,9116
 2023,Belgium,EUD,no,33,1,2964,no,report,11713
@@ -14284,7 +14290,7 @@
 2023,Myanmar,SSD,no,248,92,38313,no,report,54134
 2023,Namibia,SID,no,135,41,17850,no,report,2963
 2023,Nauru,SPD,no,1,0,136,no,report,12
-2023,Nepal,SUD,no,41,30,9439,no,report,29695
+2023,Nepal,NSD,no,41,30,9439,no,report,29695
 2023,Netherlands,TED,no,59,15,6191,no,report,18093
 2023,New Caledonia,SPD,no,6,2,1109,no,report,290
 2023,New Zealand,SPD,no,90,24,14396,no,report,5173
@@ -14292,12 +14298,12 @@
 2023,Niger,WAD,no,2,34,1794,no,report,26160
 2023,Nigeria,WAD,no,1405,1560,324385,no,report,227883
 2023,Niue,SPD,no,0,1,34,no,report,2
-2023,North Korea,NSD,no,,,866,no,report,26418
+2023,North Korea,NSD,no,26,,866,no,report,26418
 2023,North Macedonia,TED,no,15,6,526,no,report,1832
 2023,Northern Mariana Islands,NAD,no,1,3,334,no,report,45
 2023,Norway,TED,no,59,2,4511,no,report,5519
 2023,Oman,GC,no,,,75,no,report,5049
-2023,Pakistan,SSD,no,135,127,19253,no,report,247505
+2023,Pakistan,NSD,no,135,127,19253,no,report,247505
 2023,Palau,NAD,no,4,2,1047,no,report,18
 2023,Palestine,,no,,,0,no,report,5409
 2023,Panama,IAD,no,419,183,106176,no,report,4459
@@ -14339,7 +14345,7 @@
 2023,South Korea,NSD,no,675,132,263991,no,report,51749
 2023,South Sudan,ECD,no,128,228,77551,no,report,11483
 2023,Spain,EUD,no,121,40,18629,no,report,47912
-2023,Sri Lanka,SSD,no,35,21,3934,no,report,22972
+2023,Sri Lanka,NSD,no,35,21,3934,no,report,22972
 2023,Sudan,GC,no,,,1156,no,report,50043
 2023,Suriname,IAD,no,17,3,3294,no,report,629
 2023,Sweden,TED,no,32,7,2949,no,report,10551
@@ -14530,6 +14536,7 @@
 2024,Niger,WAD,no,2,34,2158,no,report,27032
 2024,Nigeria,WAD,no,1437,1582,335019,no,report,232679
 2024,Niue,SPD,no,0,1,34,no,report,2
+2024,North Korea,NSD,no,26,,866,no,report,26499
 2024,North Macedonia,TED,no,15,6,519,no,report,1823
 2024,Northern Mariana Islands,NAD,no,1,3,334,no,report,44
 2024,Norway,TED,no,59,2,4535,no,report,5577
@@ -14757,6 +14764,7 @@
 2025,Niger,WAD,no,2,34,2262,yes,sum of fields,27918
 2025,Nigeria,WAD,no,1472,1597,354820,yes,sum of fields,237528
 2025,Niue,SPD,no,0,1,29,yes,sum of fields,2
+2025,North Korea,NSD,no,26,,866,yes,sum of fields,26571
 2025,North Macedonia,TED,no,15,6,534,yes,sum of fields,1814
 2025,Northern Mariana Islands,NAD,yes,1,3,334,yes,same as 2024,44
 2025,Norway,TED,no,59,2,4572,yes,sum of fields,5623

@@ -27,18 +27,18 @@
 1920;AFR;Divisão Africana;Africana / Trans-África;África;52;;2705;;435;;;;62552;24663;;;não
 1920;EUR;Divisão Europeia;Europeia;Europa;1572;;54412;;8289;;;;2689936;645038;;;não
 1920;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;171;;7705;;1538;;;;48790;636046;;;não
-1920;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;167;;6920;;773;;;;79962;47375;;;não
+1920;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;167;;6920;;773;;;;79962;39860;;;não
 1920;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2217;;95877;;6668;;;;3918515;112474;;;não
 1920;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;137;;8687;;1256;;;;104367;51488;;;não
-1920;SPD;União Australasiana;Pacífico Sul;Ásia e Pacífico;192;;8061;;624;;;;268585;;;;não
+1920;SPD;União Australasiana;Pacífico Sul;Ásia e Pacífico;192;;8061;;624;;;;268585;7515;;;não
 1920;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;33;;1083;;100;;;;22754;374152;;;não
 1921;AFR;Divisão Africana;Africana / Trans-África;África;32;;3411;;595;;;;57553;24939;;;não
 1921;EUR;Divisão Europeia;Europeia;Europa;1662;;58635;;7654;;;;430146;649002;;;não
 1921;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;201;;9740;;2126;;;;57500;641045;;;não
-1921;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;205;;7544;;916;;;;82687;46160;;;não
+1921;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;205;;7544;;916;;;;82687;38527;;;não
 1921;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2235;;98715;;7498;;;;3222055;114160;;;não
 1921;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;147;;10169;;1771;;;;101393;52527;;;não
-1921;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;215;;8436;;501;;;;261762;;;;não
+1921;SPD;Divisão Australasiana;Pacífico Sul;Ásia e Pacífico;215;;8436;;501;;;;261762;7633;;;não
 1921;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;33;;1438;;;;;;24647;376680;;;não
 1922;AFR;Divisão Africana;Africana / Trans-África;África;68;;4423;;684;;;;55443;25288;;;não
 1922;EUR;Divisão Europeia;Europeia;Europa;1755;;62831;;7401;;;;426353;653833;;;não
@@ -313,10 +313,10 @@
 1946;AFR;Divisão África Austral;Africana / Trans-África;África;423;;50310;;6293;;;;354836;66558;;;não
 1946;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;707;;31278;;3014;;;;819646;71226;;;não
 1946;CHI;Divisão da China;China;Ásia e Pacífico;292;;21769;;1590;;;;143879;530326;;;não
-1946;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;174188;;;não
+1946;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;168653;;;não
 1946;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1247;;46148;;7319;;;;815115;239972;;;não
 1946;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;749;;38743;;3742;;;;350583;249655;;;não
-1946;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;286;;20807;;1328;;;;328968;221715;;;não
+1946;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;286;;20807;;1328;;;;328968;227250;;;não
 1946;IAD;Divisão Interamericana;Interamericana;América Latina;817;;59378;;7051;;;;691883;62467;;;não
 1946;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2740;;220122;;15310;;;;16356618;152747;;;não
 1946;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;305;;43076;;3227;;;;505168;87141;;;não
@@ -326,10 +326,10 @@
 1947;AFR;Divisão África Austral;Africana / Trans-África;África;465;;54498;;6605;;;;365064;67717;;;não
 1947;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;757;;36962;;5573;;;;1087282;71076;;;não
 1947;CHI;Divisão da China;China;Ásia e Pacífico;296;;20540;;1544;;;;170336;539544;;;não
-1947;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;175749;;;não
+1947;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;170206;;;não
 1947;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1275;;50830;;7905;;;;976126;240861;;;não
 1947;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;779;;38225;;4897;;;;518478;247942;;;não
-1947;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;279;;21431;;1482;;;;363033;224609;;;não
+1947;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;279;;21431;;1482;;;;363033;230152;;;não
 1947;IAD;Divisão Interamericana;Interamericana;América Latina;841;;62706;;6751;;;;787862;64193;;;não
 1947;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2750;;228179;;15898;;;;17221746;154926;;;não
 1947;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;319;;46144;;4025;;;;681506;89141;;;não
@@ -339,10 +339,10 @@
 1948;AFR;Divisão África Austral;Africana / Trans-África;África;470;;60883;;8868;;;;455069;66446;;;não
 1948;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;821;;41996;;5927;;;;512972;70926;;;não
 1948;CHI;Divisão da China;China;Ásia e Pacífico;300;;22088;;2472;;;;43543;542688;;;não
-1948;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;177324;;;não
+1948;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;171774;;;não
 1948;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1309;;57551;;8744;;;;1026555;242588;;;não
 1948;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;751;;42909;;6438;;;;585190;252782;;;não
-1948;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;286;;22558;;1436;;;;430751;230010;;;não
+1948;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;286;;22558;;1436;;;;430751;235560;;;não
 1948;IAD;Divisão Interamericana;Interamericana;América Latina;874;;66571;;6851;;;;869542;65976;;;não
 1948;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2794;;235460;;16286;;;;19298724;157136;;;não
 1948;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;323;;49940;;5140;;;;788593;91189;;;não
@@ -352,10 +352,10 @@
 1949;AFR;Divisão África Austral;Africana / Trans-África;África;511;;70190;;12230;;;;487377;67734;;;não
 1949;CED;Divisão Centro-Europeia;Centro-Europeia;Europa;847;;43570;;3262;;;;749806;70888;;;não
 1949;CHI;Divisão da China;China;Ásia e Pacífico;300;;23415;;2415;;;;80978;547710;;;não
-1949;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;179075;;;não
+1949;ESD;União Soviética;Euro-Ásia;Europa;753;;16513;;;;;;85000;173509;;;não
 1949;EUD;Divisão Sul-Europeia;Intereuropeia;Europa;1349;;66873;;9083;;;;1058417;267194;;;não
 1949;FED;Divisão do Extremo Oriente;Extremo Oriente;Ásia e Pacífico;815;;47515;;6543;;;;629522;257726;;;não
-1949;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;276;;21383;;1645;;;;435703;187510;;;não
+1949;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;276;;21383;;1645;;;;435703;193076;;;não
 1949;IAD;Divisão Interamericana;Interamericana;América Latina;926;;71784;;8401;;;;856993;67842;;;não
 1949;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;2833;;243193;;16348;;;;19756492;159501;;;não
 1949;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;333;;52982;;5195;;;;877639;93349;;;não
@@ -1326,12 +1326,12 @@
 2023;GC;Ligados à Associação Geral;Ligados à Associação Geral;Outros;1935;2953;529807;532174;7160;1651;818;;;2107766;27654;52099;não
 2023;IAD;Divisão Interamericana;Interamericana;América Latina;16237;8445;3705040;3679938;158348;12320;76497;;352236186;308248;772361;3153335;não
 2023;NAD;Divisão Norte-Americana;Norte-Americana;América do Norte;5746;890;1257884;1234397;38667;8575;8092;;1322728892;383228;190119;1257340;não
-2023;NSD;Divisão Ásia-Pacífico Norte;Ásia-Pacífico Norte;Ásia e Pacífico;1200;680;356203;349747;7695;755;818;;77071560;229287;78391;355337;não
+2023;NSD;Divisão Ásia-Pacífico Norte;Ásia-Pacífico Norte;Ásia e Pacífico;1200;680;356203;349747;7695;755;818;;77071560;700925;78391;355337;não
 2023;SAD;Divisão Sul-Americana;Sul-Americana;América Latina;15685;14164;2679791;2612639;226199;14745;139983;;586668978;350644;969315;2679783;não
 2023;SID;Divisão África Austral e Oceano Índico;África Austral e Oceano Índico;África;14404;14383;4213158;4036948;279348;6763;47183;;86804707;235627;1483438;4082787;não
 2023;SPD;Divisão do Pacífico Sul;Pacífico Sul;Ásia e Pacífico;2395;4586;650632;622985;35098;1486;7988;;115784176;45182;192003;650597;não
-2023;SSD;Divisão Ásia-Pacífico Sul;Ásia-Pacífico Sul;Ásia e Pacífico;8303;3202;1594150;1815828;118569;3815;17336;;98003860;1132060;787545;1594150;não
-2023;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;4576;4803;1161806;1152372;14903;1072;1758;;12041186;1469077;592608;1161806;não
+2023;SSD;Divisão Ásia-Pacífico Sul;Ásia-Pacífico Sul;Ásia e Pacífico;8303;3202;1594150;1815828;118569;3815;17336;;98003860;690117;787545;1594150;não
+2023;SUD;Divisão Sul-Asiática;Sul-Asiática;Ásia e Pacífico;4576;4803;1161806;1152372;14903;1072;1758;;12041186;1439382;592608;1161806;não
 2023;TED;Divisão Transeuropeia;Transeuropeia;Europa;1181;223;90510;89196;2132;909;514;;79104264;209435;21238;78771;não
 2023;WAD;Divisão África Centro-Ocidental;África Centro-Ocidental;África;5271;5385;998383;940203;65136;2909;2718;;24014241;508318;682714;998383;não
 2024;ECD;Divisão África Centro-Oriental;África Centro-Oriental;África;21274;13972;5704665;5307907;459544;11421;30937;;73406748;530754;3399875;5671799;não

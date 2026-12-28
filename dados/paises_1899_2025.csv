@@ -792,7 +792,7 @@
 1919;Zâmbia;Zambia;GC;não;2;;56;sim;soma dos campos;1458
 1919;África do Sul;South Africa;GC;não;32;;1059;sim;soma dos campos;7043
 1920;Argélia;Algeria;EUR;não;4;;63;sim;soma dos campos;5846
-1920;Austrália;Australia;GC;não;123;;6010;sim;soma dos campos;5274
+1920;Austrália;Australia;SPD;não;123;;6010;sim;soma dos campos;5274
 1920;Bahamas;Bahamas;GC;não;2;;54;sim;soma dos campos;60
 1920;Bermudas;Bermuda;NAD;não;1;;58;sim;soma dos campos;
 1920;Bolívia;Bolivia;SAD;não;1;;25;sim;soma dos campos;2354
@@ -815,8 +815,8 @@
 1920;Haiti;Haiti;GC;não;15;;617;sim;soma dos campos;2216
 1920;Holanda;Netherlands;EUR;não;20;;430;sim;soma dos campos;6834
 1920;Hungria;Hungary;EUR;não;23;;611;sim;soma dos campos;7942
-1920;Ilha Norfolk;Norfolk Island;GC;não;1;;15;sim;soma dos campos;
-1920;Ilhas Salomão;Solomon Is.;GC;não;1;;68;sim;soma dos campos;144
+1920;Ilha Norfolk;Norfolk Island;SPD;não;1;;15;sim;soma dos campos;
+1920;Ilhas Salomão;Solomon Is.;SPD;não;1;;68;sim;soma dos campos;144
 1920;Indonésia;Indonesia;FED;não;4;;164;sim;soma dos campos;47304
 1920;Irã;Iran;EUR;não;1;;20;sim;soma dos campos;9456
 1920;Islândia;Iceland;EUR;não;5;;137;sim;soma dos campos;98
@@ -826,8 +826,8 @@
 1920;Maurício;Mauritius;EUR;não;2;;110;sim;soma dos campos;406
 1920;México;Mexico;GC;não;7;;280;sim;soma dos campos;14580
 1920;Noruega;Norway;EUR;não;38;;1686;sim;soma dos campos;2642
-1920;Nova Zelândia;New Zealand;GC;não;24;;1045;sim;soma dos campos;1239
-1920;Papua-Nova Guiné;Papua New Guinea;GC;não;1;;6;sim;soma dos campos;555
+1920;Nova Zelândia;New Zealand;SPD;não;24;;1045;sim;soma dos campos;1239
+1920;Papua-Nova Guiné;Papua New Guinea;SPD;não;1;;6;sim;soma dos campos;555
 1920;Peru;Peru;SAD;não;16;;2595;sim;soma dos campos;4699
 1920;Portugal;Portugal;EUR;não;3;;112;sim;soma dos campos;6054
 1920;Reino Unido;United Kingdom;EUR;não;71;;3487;sim;soma dos campos, aproximada;46565
@@ -835,9 +835,9 @@
 1920;Suíça;Switzerland;EUR;não;45;;1867;sim;soma dos campos;3870
 1920;Turquia;Turkey;EUR;não;15;;174;sim;soma dos campos;13801
 1920;Uruguai;Uruguay;SAD;não;5;;181;sim;soma dos campos;1392
-1920;Vanuatu;Vanuatu;GC;não;1;;6;sim;soma dos campos;59
+1920;Vanuatu;Vanuatu;SPD;não;1;;6;sim;soma dos campos;59
 1920;Áustria;Austria;EUR;não;18;;560;sim;soma dos campos;6486
-1921;Austrália;Australia;GC;não;133;;6185;sim;soma dos campos;5378
+1921;Austrália;Australia;SPD;não;133;;6185;sim;soma dos campos;5378
 1921;Bahamas;Bahamas;GC;não;2;;73;sim;soma dos campos;61
 1921;Bermudas;Bermuda;NAD;não;1;;61;sim;soma dos campos;20
 1921;Bolívia;Bolivia;SAD;não;3;;174;sim;soma dos campos;2385
@@ -851,15 +851,15 @@
 1921;Filipinas;Philippines;FED;não;53;;2924;sim;soma dos campos;9537
 1921;Guatemala;Guatemala;GC;não;1;;35;sim;soma dos campos;1681
 1921;Haiti;Haiti;GC;não;17;;627;sim;soma dos campos;2248
-1921;Ilha Norfolk;Norfolk Island;GC;não;1;;16;sim;soma dos campos;
-1921;Ilhas Salomão;Solomon Is.;GC;não;1;;81;sim;soma dos campos;140
+1921;Ilha Norfolk;Norfolk Island;SPD;não;1;;16;sim;soma dos campos;
+1921;Ilhas Salomão;Solomon Is.;SPD;não;1;;81;sim;soma dos campos;140
 1921;Japão;Japan;FED;não;10;;299;sim;soma dos campos;57077
 1921;México;Mexico;GC;não;8;;372;sim;soma dos campos;14702
-1921;Nova Zelândia;New Zealand;GC;não;25;;1157;sim;soma dos campos;1262
-1921;Papua-Nova Guiné;Papua New Guinea;GC;não;1;;6;sim;soma dos campos;546
+1921;Nova Zelândia;New Zealand;SPD;não;25;;1157;sim;soma dos campos;1262
+1921;Papua-Nova Guiné;Papua New Guinea;SPD;não;1;;6;sim;soma dos campos;546
 1921;Peru;Peru;SAD;não;18;;3522;sim;soma dos campos;4767
 1921;Uruguai;Uruguay;SAD;não;7;;195;sim;soma dos campos;1425
-1921;Vanuatu;Vanuatu;GC;não;1;;6;sim;soma dos campos;59
+1921;Vanuatu;Vanuatu;SPD;não;1;;6;sim;soma dos campos;59
 1922;Austrália;Australia;SPD;não;138;;6334;sim;soma dos campos;5481
 1922;Bahamas;Bahamas;IAD;não;3;;84;sim;soma dos campos;61
 1922;Bermudas;Bermuda;NAD;não;1;;66;sim;soma dos campos;
@@ -7477,7 +7477,7 @@
 1994;Estônia;Estonia;TED;não;18;;1990;não;relatorio;1476
 1994;Etiópia;Ethiopia;ECD;não;358;;97924;não;relatorio;55612
 1994;Fiji;Fiji;SPD;não;119;;15033;não;relatorio;795
-1994;Filipinas;Philippines;FED;não;3236;;627595;não;relatorio;69019
+1994;Filipinas;Philippines;FED;não;3201;;627595;não;relatorio;69019
 1994;Finlândia;Finland;TED;não;67;;5972;não;relatorio;5088
 1994;França;France;EUD;não;114;;9504;não;relatorio;58000
 1994;Gabão;Gabon;AIO;não;2;;1230;não;relatorio;1095
@@ -7578,7 +7578,7 @@
 1994;Portugal;Portugal;EUD;não;77;;7684;não;relatorio;9998
 1994;Quirguistão;Kyrgyzstan;ESD;não;13;;1055;não;relatorio;4649
 1994;Quiribati;Kiribati;SPD;não;7;;1247;não;relatorio;80
-1994;Quênia;Kenya;ECD;não;1633;;369428;não;relatorio;25857
+1994;Quênia;Kenya;ECD;não;1633;;369426;não;relatorio;25857
 1994;Reino Unido;United Kingdom;TED;não;208;;18473;não;relatorio;58003
 1994;República Centro-Africana;Central African Rep.;AIO;não;44;;4060;não;relatorio;3258
 1994;República Dominicana;Dominican Rep.;IAD;não;432;;89516;não;relatorio;7742
@@ -7685,10 +7685,10 @@
 1995;Congo (Rep. Democrática);Dem. Rep. Congo;AIO;não;1120;;289883;não;relatorio;44434
 1995;Congo (República);Congo;AIO;não;1;;32;não;relatorio;2749
 1995;Coreia do Norte;North Korea;FED;não;26;;866;não;relatorio;22669
-1995;Coreia do Sul;South Korea;FED;não;587;;129182;não;relatorio;45368
+1995;Coreia do Sul;South Korea;FED;não;587;;129162;não;relatorio;45368
 1995;Costa Rica;Costa Rica;IAD;não;79;;20274;não;relatorio;3535
 1995;Costa do Marfim;Côte d'Ivoire;AIO;não;34;;4709;não;relatorio;14856
-1995;Croácia;Croatia;TED;não;88;;3413;não;relatorio;4619
+1995;Croácia;Croatia;TED;não;86;;3413;não;relatorio;4619
 1995;Cuba;Cuba;IAD;não;140;;13960;não;relatorio;10925
 1995;Dinamarca;Denmark;TED;não;49;;2867;não;relatorio;5233
 1995;Djibuti;Djibouti;ECD;não;0;;8;não;relatorio;633
@@ -7735,7 +7735,7 @@
 1995;Ilhas Cayman;Cayman Is.;IAD;não;9;;1528;não;relatorio;33
 1995;Ilhas Cocos (Keeling);Cocos Islands;SPD;sim;0;;0;não;relatorio;
 1995;Ilhas Cook;Cook Is.;SPD;não;7;;689;não;relatorio;18
-1995;Ilhas Faroé;Faeroe Is.;TED;não;;;76;não;relatorio;44
+1995;Ilhas Faroé;Faeroe Is.;TED;não;1;;76;não;relatorio;44
 1995;Ilhas Malvinas;Falkland Is.;SAD;não;0;;0;não;relatorio;3
 1995;Ilhas Marianas do Norte;N. Mariana Is.;FED;não;1;;99;não;relatorio;48
 1995;Ilhas Marshall;Marshall Is.;FED;não;3;;505;não;relatorio;48
@@ -8053,7 +8053,7 @@
 1996;Samoa Americana;American Samoa;SPD;não;7;;973;não;relatorio;53
 1996;San Marino;San Marino;EUD;não;0;;0;não;relatorio;26
 1996;Santa Helena;Saint Helena;GC;não;1;;78;não;relatorio;6
-1996;Santa Lúcia;Saint Lucia;IAD;não;27;;11265;não;relatorio;150
+1996;Santa Lúcia;Saint Lucia;IAD;não;27;;11285;não;relatorio;150
 1996;Seicheles;Seychelles;AIO;não;4;;492;não;relatorio;79
 1996;Senegal;Senegal;AIO;não;3;;211;não;relatorio;9067
 1996;Serra Leoa;Sierra Leone;AIO;não;51;;11141;não;relatorio;4199
@@ -8325,7 +8325,7 @@
 1997;Vietnã;Vietnam;SSD;não;7;;5524;não;relatorio;74227
 1997;Wallis e Futuna;Wallis and Futuna Is.;SPD;não;0;;0;não;relatorio;14
 1997;Zimbábue;Zimbabwe;ECD;não;545;;265154;não;relatorio;11370
-1997;Zâmbia;Zambia;ECD;não;975;;283739;não;relatorio;9237
+1997;Zâmbia;Zambia;ECD;não;975;;283738;não;relatorio;9237
 1997;África do Sul;South Africa;GC;não;545;;54399;não;relatorio;45667
 1997;Áustria;Austria;EUD;não;47;;3542;não;relatorio;7970
 1997;Índia;India;SUD;não;1048;;264122;não;relatorio;999134
@@ -8582,7 +8582,7 @@
 1999;Benin;Benin;AIO;não;9;;1673;não;relatorio;7003
 1999;Bermudas;Bermuda;NAD;não;9;;3346;não;relatorio;61
 1999;Bielorrússia;Belarus;ESD;não;45;;3905;não;relatorio;10039
-1999;Bolívia;Bolivia;SAD;não;238;;88365;não;relatorio;8460
+1999;Bolívia;Bolivia;SAD;não;238;;88366;não;relatorio;8460
 1999;Botsuana;Botswana;ECD;não;52;;19323;não;relatorio;1642
 1999;Brasil;Brazil;SAD;não;3599;;936575;não;relatorio;171642
 1999;Brunei;Brunei;SSD;não;0;;0;não;relatorio;319
@@ -8741,8 +8741,8 @@
 1999;Saara Ocidental;W. Sahara;EUD;não;0;;0;não;relatorio;259
 1999;Samoa;Samoa;SPD;não;18;;3667;não;relatorio;180
 1999;Samoa Americana;American Samoa;SPD;não;9;;855;não;relatorio;56
-1999;San Marino;San Marino;EUD;não;;;0;não;relatorio;26
-1999;Santa Helena;Saint Helena;GC;não;;;83;não;relatorio;6
+1999;San Marino;San Marino;EUD;não;0;;0;não;relatorio;26
+1999;Santa Helena;Saint Helena;GC;não;1;;83;não;relatorio;6
 1999;Santa Lúcia;Saint Lucia;IAD;não;33;;11737;não;relatorio;157
 1999;Seicheles;Seychelles;AIO;não;4;;656;não;relatorio;82
 1999;Senegal;Senegal;AIO;não;3;;293;não;relatorio;9731
@@ -8757,7 +8757,7 @@
 1999;Svalbard;Svalbard;TED;não;0;;0;não;relatorio;2
 1999;São Cristóvão e Névis;St. Kitts and Nevis;IAD;não;9;;1681;não;relatorio;45
 1999;São Pedro e Miquelão;St. Pierre and Miquelon;NAD;não;0;;0;não;relatorio;6
-1999;São Tomé e Príncipe;São Tomé and Principe;EUD;não;0;;1312;não;relatorio;142
+1999;São Tomé e Príncipe;São Tomé and Principe;EUD;não;6;;1312;não;relatorio;142
 1999;São Vicente e Granadinas;St. Vin. and Gren.;IAD;não;28;;10055;não;relatorio;113
 1999;Sérvia;Serbia;TED;não;180;;7062;não;relatorio;7734
 1999;Síria;Syria;TED;não;0;;0;não;relatorio;16228
@@ -8836,7 +8836,7 @@
 2000;Comores;Comoros;AIO;não;1;;6;não;relatorio;536
 2000;Congo (Rep. Democrática);Dem. Rep. Congo;AIO;não;1201;;407284;não;relatorio;50507
 2000;Congo (República);Congo;AIO;não;2;;242;não;relatorio;3151
-2000;Coreia do Norte;North Korea;NSD;não;26;;;não;relatorio;23666
+2000;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;23666
 2000;Coreia do Sul;South Korea;NSD;não;652;;158930;não;relatorio;46767
 2000;Costa Rica;Costa Rica;IAD;não;87;;33793;não;relatorio;3938
 2000;Costa do Marfim;Côte d'Ivoire;AIO;não;37;;7286;não;relatorio;17699
@@ -9736,6 +9736,7 @@
 2004;Comores;Comoros;SID;não;0;0;0;não;relatorio;581
 2004;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;1375;1412;476415;não;relatorio;56998
 2004;Congo (República);Congo;WAD;não;11;6;640;não;relatorio;3566
+2004;Coreia do Norte;North Korea;NSD;não;26;0;866;não;relatorio;24255
 2004;Coreia do Sul;South Korea;NSD;não;670;196;182070;não;relatorio;47697
 2004;Costa Rica;Costa Rica;IAD;não;154;0;44022;não;relatorio;4200
 2004;Costa do Marfim;Côte d'Ivoire;WAD;não;45;102;9490;não;relatorio;19595
@@ -12764,6 +12765,7 @@
 2017;Comores;Comoros;SID;não;0;0;0;não;relatorio;757
 2017;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2059;1778;604451;não;relatorio;87083
 2017;Congo (República);Congo;WAD;não;15;2;882;não;relatorio;5351
+2017;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;25818
 2017;Coreia do Sul;South Korea;NSD;não;677;144;252502;não;relatorio;51486
 2017;Costa Rica;Costa Rica;IAD;não;239;69;75872;não;relatorio;4913
 2017;Costa do Marfim;Côte d'Ivoire;WAD;não;72;76;8369;não;relatorio;26733
@@ -13001,6 +13003,7 @@
 2018;Comores;Comoros;SID;não;0;0;0;não;relatorio;772
 2018;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2123;1816;656062;não;relatorio;90048
 2018;Congo (República);Congo;WAD;não;16;4;1055;não;relatorio;5483
+2018;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;25931
 2018;Coreia do Sul;South Korea;NSD;não;677;136;256617;não;relatorio;51641
 2018;Costa Rica;Costa Rica;IAD;não;243;69;58801;não;relatorio;4958
 2018;Costa do Marfim;Côte d'Ivoire;WAD;não;92;90;9343;não;relatorio;27464
@@ -13238,6 +13241,7 @@
 2019;Comores;Comoros;SID;não;0;0;0;não;relatorio;787
 2019;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2172;1837;686387;não;relatorio;92947
 2019;Congo (República);Congo;WAD;não;16;7;1257;não;relatorio;5617
+2019;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26038
 2019;Coreia do Sul;South Korea;NSD;não;673;134;259863;não;relatorio;51768
 2019;Costa Rica;Costa Rica;IAD;não;250;65;50125;não;relatorio;5000
 2019;Costa do Marfim;Côte d'Ivoire;WAD;não;92;108;10224;não;relatorio;28193
@@ -13475,6 +13479,7 @@
 2020;Comores;Comoros;SID;não;0;0;0;não;relatorio;802
 2020;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2220;1847;706013;não;relatorio;95990
 2020;Congo (República);Congo;WAD;não;16;7;1316;não;relatorio;5753
+2020;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26136
 2020;Coreia do Sul;South Korea;NSD;não;673;134;261300;não;relatorio;51858
 2020;Costa Rica;Costa Rica;IAD;não;250;65;42377;não;relatorio;5034
 2020;Costa do Marfim;Côte d'Ivoire;WAD;não;96;121;9900;não;relatorio;28915
@@ -13712,6 +13717,7 @@
 2021;Comores;Comoros;SID;não;0;0;0;não;relatorio;818
 2021;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2272;1887;736014;não;relatorio;99149
 2021;Congo (República);Congo;WAD;não;16;7;1359;não;relatorio;5892
+2021;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26233
 2021;Coreia do Sul;South Korea;NSD;não;670;137;259625;não;relatorio;51848
 2021;Costa Rica;Costa Rica;IAD;não;250;68;39337;não;relatorio;5060
 2021;Costa do Marfim;Côte d'Ivoire;WAD;não;97;122;10491;não;relatorio;29640
@@ -13949,7 +13955,7 @@
 2022;Comores;Comoros;SID;não;0;0;0;não;relatorio;834
 2022;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2314;1915;766577;não;relatorio;102397
 2022;Congo (República);Congo;WAD;não;16;8;1582;não;relatorio;6035
-2022;Coreia do Norte;North Korea;NSD;não;;;866;não;relatorio;26329
+2022;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26329
 2022;Coreia do Sul;South Korea;NSD;não;673;131;261395;não;relatorio;51783
 2022;Costa Rica;Costa Rica;IAD;não;251;67;39362;não;relatorio;5082
 2022;Costa do Marfim;Côte d'Ivoire;WAD;não;98;124;11221;não;relatorio;30395
@@ -14156,7 +14162,7 @@
 2023;Azerbaijão;Azerbaijan;ESD;não;5;6;486;não;relatorio;10318
 2023;Bahamas;Bahamas;IAD;não;61;3;16252;não;relatorio;399
 2023;Bahrein;Bahrain;GC;não;;;111;não;relatorio;1570
-2023;Bangladesh;Bangladesh;SSD;não;127;288;33603;não;relatorio;171467
+2023;Bangladesh;Bangladesh;NSD;não;127;288;33603;não;relatorio;171467
 2023;Barbados;Barbados;IAD;não;58;1;13962;não;relatorio;282
 2023;Belize;Belize;IAD;não;106;36;51222;não;relatorio;411
 2023;Benin;Benin;WAD;não;38;57;7271;não;relatorio;14111
@@ -14187,7 +14193,7 @@
 2023;Comores;Comoros;SID;não;0;0;0;não;relatorio;850
 2023;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2389;1951;799625;não;relatorio;105790
 2023;Congo (República);Congo;WAD;não;17;8;1651;não;relatorio;6183
-2023;Coreia do Norte;North Korea;NSD;não;;;866;não;relatorio;26418
+2023;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26418
 2023;Coreia do Sul;South Korea;NSD;não;675;132;263991;não;relatorio;51749
 2023;Costa Rica;Costa Rica;IAD;não;256;67;41181;não;relatorio;5106
 2023;Costa do Marfim;Côte d'Ivoire;WAD;não;99;136;12059;não;relatorio;31166
@@ -14294,7 +14300,7 @@
 2023;Mônaco;Monaco;EUD;não;0;0;0;não;relatorio;39
 2023;Namíbia;Namibia;SID;não;135;41;17850;não;relatorio;2963
 2023;Nauru;Nauru;SPD;não;1;0;136;não;relatorio;12
-2023;Nepal;Nepal;SUD;não;41;30;9439;não;relatorio;29695
+2023;Nepal;Nepal;NSD;não;41;30;9439;não;relatorio;29695
 2023;Nicarágua;Nicaragua;IAD;não;326;176;38369;não;relatorio;6824
 2023;Nigéria;Nigeria;WAD;não;1405;1560;324385;não;relatorio;227883
 2023;Niue;Niue;SPD;não;0;1;34;não;relatorio;2
@@ -14307,7 +14313,7 @@
 2023;Palestina;Palestine;;não;;;0;não;relatorio;5409
 2023;Panamá;Panama;IAD;não;419;183;106176;não;relatorio;4459
 2023;Papua-Nova Guiné;Papua New Guinea;SPD;não;1203;3662;422756;não;relatorio;10390
-2023;Paquistão;Pakistan;SSD;não;135;127;19253;não;relatorio;247505
+2023;Paquistão;Pakistan;NSD;não;135;127;19253;não;relatorio;247505
 2023;Paraguai;Paraguay;SAD;não;84;95;15046;não;relatorio;6844
 2023;Peru;Peru;SAD;não;2769;3198;432120;não;relatorio;33846
 2023;Polinésia Francesa;Fr. Polynesia;SPD;não;44;21;5306;não;relatorio;281
@@ -14336,7 +14342,7 @@
 2023;Singapura;Singapore;SSD;não;7;0;3447;não;relatorio;5789
 2023;Sint Maarten;Sint Maarten;IAD;não;6;1;3233;não;relatorio;43
 2023;Somália;Somalia;ECD;não;0;0;0;não;relatorio;18359
-2023;Sri Lanka;Sri Lanka;SSD;não;35;21;3934;não;relatorio;22972
+2023;Sri Lanka;Sri Lanka;NSD;não;35;21;3934;não;relatorio;22972
 2023;Sudão;Sudan;GC;não;;;1156;não;relatorio;50043
 2023;Sudão do Sul;S. Sudan;ECD;não;128;228;77551;não;relatorio;11483
 2023;Suriname;Suriname;IAD;não;17;3;3294;não;relatorio;629
@@ -14425,6 +14431,7 @@
 2024;Comores;Comoros;SID;não;0;0;0;não;relatorio;867
 2024;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2458;2002;850099;não;relatorio;109276
 2024;Congo (República);Congo;WAD;não;17;8;1736;não;relatorio;6333
+2024;Coreia do Norte;North Korea;NSD;não;26;;866;não;relatorio;26499
 2024;Coreia do Sul;South Korea;NSD;não;674;131;266651;não;relatorio;51718
 2024;Costa Rica;Costa Rica;IAD;não;259;59;40904;não;relatorio;5130
 2024;Costa do Marfim;Côte d'Ivoire;WAD;não;105;143;13035;não;relatorio;31934
@@ -14659,6 +14666,7 @@
 2025;Colômbia;Colombia;IAD;não;2033;888;273983;sim;soma dos campos;53426
 2025;Congo (Rep. Democrática);Dem. Rep. Congo;ECD;não;2495;2019;890821;sim;soma dos campos;112832
 2025;Congo (República);Congo;WAD;não;17;8;1945;sim;soma dos campos;6484
+2025;Coreia do Norte;North Korea;NSD;não;26;;866;sim;soma dos campos;26571
 2025;Coreia do Sul;South Korea;NSD;não;674;123;269092;sim;soma dos campos;51667
 2025;Costa Rica;Costa Rica;IAD;não;259;62;41468;sim;soma dos campos;5153
 2025;Costa do Marfim;Côte d'Ivoire;WAD;não;105;147;13685;sim;soma dos campos;32712
